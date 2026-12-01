@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add roku_espanol.m3u super_lista.m3u
+          git add roku_espanol.m3u super_lista.m3u epg.xml
           if ! git diff --cached --quiet; then
             git commit -m "chore: actualizar listas M3U automaticamente"
             git push

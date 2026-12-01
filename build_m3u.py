@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Generador de listas M3U limpias y deduplicadas para Roku (Kwick Player)."""
 
+import gzip
 from pathlib import Path
 import re
 import ssl
 import urllib.request
 from urllib.error import HTTPError, URLError
+import xml.etree.ElementTree as ET
 
-EPG_URL = "https://www.tdtchannels.com/epg/TV.xml.gz"
+EPG_URL = "https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/epg.xml"
+EPG_SOURCE_URL = "https://www.tdtchannels.com/epg/TV.xml.gz"
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 TIMEOUT_SECONDS = 25
 
@@ -47,17 +50,23 @@ FUENTES_EXTRA = [
 ]
 
 HTTP_URL_RE = re.compile(r"^https?://\S+$", re.IGNORECASE)
+TVG_ID_RE = re.compile(r'tvg-id=["\']([^"\']+)["\']', re.IGNORECASE)
 
 
-def descargar_texto(url: str) -> str | None:
+def descargar_bytes(url: str) -> bytes | None:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     ctx = ssl.create_default_context()
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS, context=ctx) as resp:
-            return resp.read().decode("utf-8", errors="replace")
+            return resp.read()
     except (HTTPError, URLError, TimeoutError, OSError) as exc:
         print(f"  [OMITIDA] {url} -> {exc}")
         return None
+
+
+def descargar_texto(url: str) -> str | None:
+    datos = descargar_bytes(url)
+    return datos.decode("utf-8", errors="replace") if datos is not None else None
 
 
 def asegurar_grupo(extinf: str, grupo_default: str) -> str:
@@ -121,10 +130,45 @@ def construir_playlist(fuentes: list[tuple[str, str]], archivo_salida: Path) -> 
     return total
 
 
+def generar_epg(archivo_m3u: Path, archivo_salida: Path) -> None:
+    """Descarga TV.xml.gz, filtra por tvg-id de roku_espanol.m3u y guarda XML plano."""
+    print(f"\n=== Generando {archivo_salida.name} ===")
+    tvg_ids = {
+        tvg_id.strip()
+        for tvg_id in TVG_ID_RE.findall(archivo_m3u.read_text(encoding="utf-8"))
+        if tvg_id.strip()
+    }
+    gz_bytes = descargar_bytes(EPG_SOURCE_URL)
+    if gz_bytes is None:
+        return
+    try:
+        xml_bytes = gzip.decompress(gz_bytes)
+        root = ET.fromstring(xml_bytes)
+    except (gzip.BadGzipFile, OSError, ET.ParseError) as exc:
+        print(f"  [OMITIDA] {EPG_SOURCE_URL} -> {exc}")
+        return
+
+    nuevo_root = ET.Element(root.tag, root.attrib)
+    canales = 0
+    programas = 0
+    for elem in root:
+        if elem.tag == "channel" and elem.get("id") in tvg_ids:
+            nuevo_root.append(elem)
+            canales += 1
+        elif elem.tag == "programme" and elem.get("channel") in tvg_ids:
+            nuevo_root.append(elem)
+            programas += 1
+
+    ET.ElementTree(nuevo_root).write(archivo_salida, encoding="utf-8", xml_declaration=True)
+    print(f"--> Guardado {archivo_salida.name}: {canales} canales, {programas} programas.")
+
+
 def main() -> None:
     raiz = Path(__file__).resolve().parent
-    construir_playlist(FUENTES_ESPANOL, raiz / "roku_espanol.m3u")
+    roku_m3u = raiz / "roku_espanol.m3u"
+    construir_playlist(FUENTES_ESPANOL, roku_m3u)
     construir_playlist(FUENTES_ESPANOL + FUENTES_EXTRA, raiz / "super_lista.m3u")
+    generar_epg(roku_m3u, raiz / "epg.xml")
 
 
 if __name__ == "__main__":
