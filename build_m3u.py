@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generador de listas M3U limpias y deduplicadas para Roku (Kwick Player)."""
 
+from functools import lru_cache
 import gzip
 from pathlib import Path
 import re
@@ -49,8 +50,26 @@ FUENTES_EXTRA = [
     ("Free-TV HD", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"),
 ]
 
+# Fuentes deportivas y EE. UU. para filtrar NBA, baloncesto y deportes en vivo
+FUENTES_DEPORTES = [
+    ("Deportes IPTV", "https://iptv-org.github.io/iptv/categories/sports.m3u"),
+    ("Pluto TV US", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_us.m3u"),
+    ("Plex TV US", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_us.m3u"),
+    ("Samsung TV Plus US", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_us.m3u"),
+]
+
 HTTP_URL_RE = re.compile(r"^https?://\S+$", re.IGNORECASE)
 TVG_ID_RE = re.compile(r'tvg-id=["\']([^"\']+)["\']', re.IGNORECASE)
+TVG_LOGO_RE = re.compile(r'tvg-logo=(["\']).*?\1', re.IGNORECASE)
+GROUP_TITLE_RE = re.compile(r'group-title=(["\']).*?\1', re.IGNORECASE)
+
+PALABRAS_NBA = ("nba", "basketball", "baloncesto", "wnba", "g league", "fiba", "hoops", "bball")
+PALABRAS_DEPORTES = (
+    "espn", "fox sports", "cbs sports", "tnt", "bein", "tudn",
+    "tyc", "directv sports", "win sports", "gol", "dazn", "sport",
+)
+NBA_RE = re.compile(r"\b(?:" + "|".join(re.escape(k) for k in PALABRAS_NBA) + r")\b", re.IGNORECASE)
+DEPORTES_RE = re.compile("|".join(re.escape(k) for k in PALABRAS_DEPORTES), re.IGNORECASE)
 
 
 def descargar_bytes(url: str) -> bytes | None:
@@ -64,6 +83,7 @@ def descargar_bytes(url: str) -> bytes | None:
         return None
 
 
+@lru_cache(maxsize=64)
 def descargar_texto(url: str) -> str | None:
     datos = descargar_bytes(url)
     return datos.decode("utf-8", errors="replace") if datos is not None else None
@@ -77,6 +97,13 @@ def asegurar_grupo(extinf: str, grupo_default: str) -> str:
     if idx == -1:
         return extinf
     return f'{extinf[:idx]} group-title="{grupo_default}"{extinf[idx:]}'
+
+
+def asignar_grupo(extinf: str, grupo: str) -> str:
+    """Fuerza el group-title de la linea #EXTINF al grupo indicado."""
+    if GROUP_TITLE_RE.search(extinf):
+        return GROUP_TITLE_RE.sub(f'group-title="{grupo}"', extinf, count=1)
+    return asegurar_grupo(extinf, grupo)
 
 
 def parsear_canales(contenido: str, grupo_default: str) -> list[tuple[str, str]]:
@@ -102,12 +129,34 @@ def parsear_canales(contenido: str, grupo_default: str) -> list[tuple[str, str]]
     return canales
 
 
-def construir_playlist(fuentes: list[tuple[str, str]], archivo_salida: Path) -> int:
-    vistos: set[str] = set()
+def escribir_playlist(archivo_salida: Path, canales: list[tuple[str, str]]) -> int:
     lineas_salida: list[str] = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
-    total = 0
+    for extinf, stream_url in canales:
+        lineas_salida.append(extinf)
+        lineas_salida.append(stream_url)
+    archivo_salida.write_text("\n".join(lineas_salida) + "\n", encoding="utf-8", newline="\n")
+    print(f"--> Guardado {archivo_salida.name} con {len(canales)} canales unicos.")
+    return len(canales)
+
+
+def construir_playlist(
+    fuentes: list[tuple[str, str]],
+    archivo_salida: Path,
+    canales_iniciales: list[tuple[str, str]] | None = None,
+) -> int:
+    vistos: set[str] = set()
+    canales_salida: list[tuple[str, str]] = []
 
     print(f"\n=== Generando {archivo_salida.name} ===")
+    for extinf, stream_url in canales_iniciales or ():
+        clave = stream_url.strip()
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        canales_salida.append((extinf, clave))
+    if canales_iniciales:
+        print(f"  [OK] Inyectados al inicio: +{len(canales_salida)} canales NBA y Baloncesto")
+
     for etiqueta, url in fuentes:
         texto = descargar_texto(url)
         if not texto:
@@ -119,15 +168,46 @@ def construir_playlist(fuentes: list[tuple[str, str]], archivo_salida: Path) -> 
             if clave in vistos:
                 continue
             vistos.add(clave)
-            lineas_salida.append(extinf)
-            lineas_salida.append(clave)
+            canales_salida.append((extinf, clave))
             agregados += 1
-            total += 1
         print(f"  [OK] {etiqueta}: +{agregados} canales nuevos")
 
-    archivo_salida.write_text("\n".join(lineas_salida) + "\n", encoding="utf-8", newline="\n")
-    print(f"--> Guardado {archivo_salida.name} con {total} canales unicos.")
-    return total
+    return escribir_playlist(archivo_salida, canales_salida)
+
+
+def construir_nba_deportes(
+    fuentes: list[tuple[str, str]],
+    archivo_salida: Path,
+) -> tuple[list[tuple[str, str]], int, int]:
+    """Filtra NBA/Baloncesto (prioridad 1) y Deportes En Vivo (prioridad 2)."""
+    vistos: set[str] = set()
+    canales_nba: list[tuple[str, str]] = []
+    canales_deportes: list[tuple[str, str]] = []
+
+    print(f"\n=== Generando {archivo_salida.name} ===")
+    for etiqueta, url in fuentes:
+        texto = descargar_texto(url)
+        if not texto:
+            continue
+        nba_src = 0
+        dep_src = 0
+        for extinf, stream_url in parsear_canales(texto, etiqueta):
+            clave = stream_url.strip()
+            if clave in vistos:
+                continue
+            texto_busqueda = TVG_LOGO_RE.sub("", extinf)
+            if NBA_RE.search(texto_busqueda):
+                vistos.add(clave)
+                canales_nba.append((asignar_grupo(extinf, "NBA y Baloncesto"), clave))
+                nba_src += 1
+            elif DEPORTES_RE.search(texto_busqueda):
+                vistos.add(clave)
+                canales_deportes.append((asignar_grupo(extinf, "Deportes En Vivo"), clave))
+                dep_src += 1
+        print(f"  [OK] {etiqueta}: +{nba_src} NBA/Baloncesto, +{dep_src} Deportes En Vivo")
+
+    escribir_playlist(archivo_salida, canales_nba + canales_deportes)
+    return canales_nba, len(canales_nba), len(canales_deportes)
 
 
 def generar_epg(archivo_m3u: Path, archivo_salida: Path) -> None:
@@ -166,7 +246,8 @@ def generar_epg(archivo_m3u: Path, archivo_salida: Path) -> None:
 def main() -> None:
     raiz = Path(__file__).resolve().parent
     roku_m3u = raiz / "roku_espanol.m3u"
-    construir_playlist(FUENTES_ESPANOL, roku_m3u)
+    canales_nba, _, _ = construir_nba_deportes(FUENTES_DEPORTES, raiz / "nba_deportes.m3u")
+    construir_playlist(FUENTES_ESPANOL, roku_m3u, canales_iniciales=canales_nba)
     construir_playlist(FUENTES_ESPANOL + FUENTES_EXTRA, raiz / "super_lista.m3u")
     generar_epg(roku_m3u, raiz / "epg.xml")
 
