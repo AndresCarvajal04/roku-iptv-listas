@@ -5,7 +5,7 @@ https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 channel-id="6792c30abc03978b9b8bb832" tvg-id="6792c30abc03978b9b8bb832" tvg-chno="2805" tvg-name="The NBA Channel" tvg-logo="https://images.pluto.tv/channels/6792c30abc03978b9b8bb832/colorLogoPNG_1793984084091.png" group-title="NBA y Baloncesto",The NBA Channel
 https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
-#EXTINF:-1 channel-id="US3600003R7" tvg-id="US3600003R7" tvg-chno="2317" tvg-name="The NBA Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600003R7_20261208T045635SQUARE.png" group-title="NBA y Baloncesto",The NBA Channel
+#EXTINF:-1 channel-id="US3600003R7" tvg-id="US3600003R7" tvg-chno="2318" tvg-name="The NBA Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3600003R7_20261208T045635SQUARE.png" group-title="NBA y Baloncesto",The NBA Channel
 https://jmp2.uk/stvp-US3600003R7
 #EXTINF:-1 tvg-id="5Gold.il@SD" tvg-logo="https://i.imgur.com/zFLRfXh.png" group-title="Deportes En Vivo",5Gold (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
@@ -437,8 +437,6 @@ https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fuel
 https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Futbol.tj@SD" tvg-logo="https://i.imgur.com/RngmCDn.png" group-title="Deportes En Vivo",Futbol (1080p)
 http://185.121.1.163:8083/FootballHD/index.m3u8
-#EXTINF:-1 tvg-id="FutbolTV.uz@HD" tvg-logo="https://i.ibb.co/h1gQSkbB/Futbol-TV.png" group-title="Deportes En Vivo",Futbol TV (1080p)
-http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="FUTV.cr@SD" tvg-logo="https://i.imgur.com/f8BkLql.png" group-title="Deportes En Vivo",FUTV (1080p)
 http://45.228.234.9:8000/play/a06o/index.m3u8
 #EXTINF:-1 tvg-id="GamePlus.ca@SD" tvg-logo="https://i.imgur.com/Lj69WbR.png" group-title="Deportes En Vivo",Game+ (720p)
@@ -550,7 +548,7 @@ https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
 #EXTINF:-1 tvg-id="MMATV.us@SD" tvg-logo="https://i.imgur.com/Qxco1eW.png" group-title="Deportes En Vivo",MMA TV (576p)
 http://31.148.48.15/M1_Global/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru@SD" tvg-logo="https://i.imgur.com/QhdxNsB.png" group-title="Deportes En Vivo",MMA-TV.com (1080p)
-https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="MNBSport.mn@SD" tvg-logo="https://i.imgur.com/z854PC3.png" group-title="Deportes En Vivo",MNB Sport (1080p)
 https://live.mnb.mn/hls/mnb_sport.stream.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us@SD" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="Deportes En Vivo",Monster Jam (1080p)
@@ -805,8 +803,6 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
 #EXTINF:-1 tvg-id="Sport.sk@SD" tvg-logo="https://i.imgur.com/oAtcxNZ.png" group-title="Deportes En Vivo",Sport (Slovakia) (1080p)
 http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="Sport.uz@SD" tvg-logo="https://i.imgur.com/2WJE9CM.png" group-title="Deportes En Vivo",Sport (Uzbekistan) (1080p)
-https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fa/Sport_Extra_horizontal.svg/revision/latest/scale-to-width-down/1000?cb=20220425110755" group-title="Deportes En Vivo",Sport Extra (576p)
 http://91.235.165.117:8001/play/a087/index.m3u8
 #EXTINF:-1 tvg-id="SportTotalFM.ro@SD" tvg-logo="https://sptfm.ro/wp-content/uploads/2021/05/logo-sport-total-fm-01.png" group-title="Deportes En Vivo",Sport Total FM (576i)
@@ -925,8 +921,6 @@ https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
 https://livetr.teleromagna.it/mia/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr@HD" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Deportes En Vivo",Trace Sport Stars (1080p)
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TraceSportStars.fr@Russia" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="Deportes En Vivo",Trace Sport Stars Russia (720p)
-https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr@SD" tvg-logo="https://i.imgur.com/FabFP5A.png" http-referrer="https://trace.plus" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Deportes En Vivo",Trace Sport Stars SD
 https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
 #EXTINF:-1 tvg-id="TRTSpor.tr@SD" tvg-logo="https://i.imgur.com/6tv0zxh.png" group-title="Deportes En Vivo",TRT Spor (720p)
@@ -981,8 +975,8 @@ http://200.32.231.178/USA_NETWORK/index.m3u8
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295
 #EXTINF:-1 tvg-id="VarzeshTV.ir@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/f/f5/Iribvarzesh2022.png/960px-Iribvarzesh2022.png" group-title="Deportes En Vivo",Varzesh TV (1082p)
 https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
-#EXTINF:-1 tvg-id="vijuPlusSport.ru@SD" tvg-logo="https://i.imgur.com/fXESG0l.png" group-title="Deportes En Vivo",viju+ Sport (1080p)
-https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="vijuPlusSport.ru@SD" tvg-logo="https://i.imgur.com/fXESG0l.png" group-title="Deportes En Vivo",viju+ Sport (576p)
+http://31.148.5.241/Viasat_Sport/index.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV4.vn@SD" tvg-logo="https://i.imgur.com/ARhIkvR.png" group-title="Deportes En Vivo",Vinh Long TV 4 (720p)
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Deportes En Vivo",Vinx TV (1080p)
@@ -991,10 +985,6 @@ https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 https://autopilot.catcast.tv/content/37909/index.m3u8
 #EXTINF:-1 tvg-id="Volleyball.ru@SD" tvg-logo="https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png" group-title="Deportes En Vivo",Volleyball (1080p)
 https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-#EXTINF:-1 tvg-id="VoyoEvents.ro@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646" group-title="Deportes En Vivo",Voyo Events [Not 24/7]
-http://89.45.22.101:8011/play/a001/index.m3u8
-#EXTINF:-1 tvg-id="VoyoSport1.ro@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/VoyoSport1.svg" group-title="Deportes En Vivo",Voyo Sport 1 (1080p)
-http://89.45.22.101:8011/play/1/index.m3u8
 #EXTINF:-1 tvg-id="VTV6.vn@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp" group-title="Deportes En Vivo",VTV6 (720p)
 https://dethich.pw/vtv6/index.m3u8
 #EXTINF:-1 tvg-id="WSport.za@SD" tvg-logo="https://i.imgur.com/K4GDwMp.png" group-title="Deportes En Vivo",W-Sport
@@ -1058,49 +1048,49 @@ https://jmp2.uk/plu-686d8dd294a028da3ac59566.m3u8
 #EXTINF:-1 channel-id="5616f9c0ada51f8004c4b091" tvg-id="5616f9c0ada51f8004c4b091" tvg-chno="2930" tvg-name="World Poker Tour" tvg-logo="https://images.pluto.tv/channels/5616f9c0ada51f8004c4b091/colorLogoPNG-1664295222280.png" group-title="Deportes En Vivo",World Poker Tour
 https://jmp2.uk/plu-5616f9c0ada51f8004c4b091.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-60a53634126de9002e694bc4" tvg-id="6a1610bebdf296985fd95603-60a53634126de9002e694bc4" tvg-chno="" tvg-name="beIN SPORTS XTRA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/df24287c-ba1c-461f-b686-b1842ba47857/beIN_SPORTS_XTRA_LOGO.png" group-title="Deportes En Vivo",beIN SPORTS XTRA
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60a53634126de9002e694bc4/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-60a53634126de9002e694bc4/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-64a8903d273b89c4e7396553" tvg-id="6a1610bebdf296985fd95603-64a8903d273b89c4e7396553" tvg-chno="" tvg-name="beIN Sports Xtra en Español" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5e247c07-7b64-422a-87e5-b07091c15702/beIN_SPORTS_XTRA_EN_ESPAN__OL_LOGO.png" group-title="Deportes En Vivo",beIN Sports Xtra en Español
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64a8903d273b89c4e7396553/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64a8903d273b89c4e7396553/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-680ad9f73f3c406c06d7392b" tvg-id="6a1610bebdf296985fd95603-680ad9f73f3c406c06d7392b" tvg-chno="" tvg-name="Cowboy+ Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f9129e12-83ad-45ee-9429-6ad91a9041d6/C_S_WhiteLogo_1500x1000.png" group-title="Deportes En Vivo",Cowboy+ Sports
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-680ad9f73f3c406c06d7392b/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-680ad9f73f3c406c06d7392b/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-65e0c8c6d899afe817b9d224" tvg-id="6a1610bebdf296985fd95603-65e0c8c6d899afe817b9d224" tvg-chno="" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Deportes En Vivo",Cricket Gold
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65e0c8c6d899afe817b9d224/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-65e0c8c6d899afe817b9d224/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-66635e41ca7b22f4c3a2d741" tvg-id="6a1610bebdf296985fd95603-66635e41ca7b22f4c3a2d741" tvg-chno="" tvg-name="CW Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e03763f1-e83b-46f1-aaaa-8052d316bbc9/PLEX_CWGOLD_UPDATEDLOGO_RDX.png" group-title="Deportes En Vivo",CW Gold
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66635e41ca7b22f4c3a2d741/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66635e41ca7b22f4c3a2d741/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6954299e3ea890246dc21520" tvg-id="6a1610bebdf296985fd95603-6954299e3ea890246dc21520" tvg-chno="" tvg-name="DAZN Ringside" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a80e755e-06ee-438a-9b24-628f0ebb1c81/PLEX-Channel_Logos-1500x1000WHITE.png" group-title="Deportes En Vivo",DAZN Ringside
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6954299e3ea890246dc21520/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6954299e3ea890246dc21520/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-659f04ef27ae392d2e204695" tvg-id="6a1610bebdf296985fd95603-659f04ef27ae392d2e204695" tvg-chno="" tvg-name="FOX Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b6bea985-9665-4dca-8ce4-2a8f79c7863c/FXSportsWhite.png" group-title="Deportes En Vivo",FOX Sports
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-659f04ef27ae392d2e204695/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-659f04ef27ae392d2e204695/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-605a309dc5acdc002c7a20aa" tvg-id="6a1610bebdf296985fd95603-605a309dc5acdc002c7a20aa" tvg-chno="" tvg-name="FTF Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa1c5515-a30f-4790-a384-ca23a3ba0740/FTFSportsWHT.png" group-title="Deportes En Vivo",FTF Sports
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-605a309dc5acdc002c7a20aa/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-605a309dc5acdc002c7a20aa/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5fc705f68aba71002d8b7b37" tvg-id="6a1610bebdf296985fd95603-5fc705f68aba71002d8b7b37" tvg-chno="" tvg-name="Fubo Sports Network" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/ac0e90e4853f26cfbcfd401790e7ab28.png" group-title="Deportes En Vivo",Fubo Sports Network
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705f68aba71002d8b7b37/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc705f68aba71002d8b7b37/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5fc706038aba71002d8b7c8e" tvg-id="6a1610bebdf296985fd95603-5fc706038aba71002d8b7c8e" tvg-chno="" tvg-name="GolfPass" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8639a81b-d79c-4a70-8034-26edfb0e13bc/golfpass-fclogo-72-dpi-1500-x-1000-3-2-channel-logo-dark-plex-1.png" group-title="Deportes En Vivo",GolfPass
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc706038aba71002d8b7c8e/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc706038aba71002d8b7c8e/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-631a212e82b744e0309aa56e" tvg-id="6a1610bebdf296985fd95603-631a212e82b744e0309aa56e" tvg-chno="" tvg-name="HBCUGO SPORTS" tvg-logo="https://provider-static.plex.tv/e/epg/channels/logos/gracenote/ef631804cdf478bca5ba96eaee4bc241.png" group-title="Deportes En Vivo",HBCUGO SPORTS
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-631a212e82b744e0309aa56e/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-631a212e82b744e0309aa56e/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-63b5df3f27159bc9de3062aa" tvg-id="6a1610bebdf296985fd95603-63b5df3f27159bc9de3062aa" tvg-chno="" tvg-name="MSG SportsZone" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/6786da65a6db13732b7b580755932165.png" group-title="Deportes En Vivo",MSG SportsZone
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63b5df3f27159bc9de3062aa/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63b5df3f27159bc9de3062aa/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5fc70600598c41002da3dd43" tvg-id="6a1610bebdf296985fd95603-5fc70600598c41002da3dd43" tvg-chno="" tvg-name="NBC Sports NOW" tvg-logo="https://provider-static.plex.tv/c/epg/channels/logos/gracenote/ccdbca6785ac89ad9cb6b6626b891a33.png" group-title="Deportes En Vivo",NBC Sports NOW
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc70600598c41002da3dd43/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5fc70600598c41002da3dd43/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-69b047eed42e70e462105dbb" tvg-id="6a1610bebdf296985fd95603-69b047eed42e70e462105dbb" tvg-chno="" tvg-name="Scripps Sports Network" tvg-logo="https://provider-static.plex.tv/e/epg/channels/logos/gracenote/e8dddc90d079e4fcc8930c345f05ebd1.png" group-title="Deportes En Vivo",Scripps Sports Network
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69b047eed42e70e462105dbb/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69b047eed42e70e462105dbb/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-69b845bb8b510f5b7fff04b2" tvg-id="6a1610bebdf296985fd95603-69b845bb8b510f5b7fff04b2" tvg-chno="" tvg-name="SLVR Sports and Entertainment (SLVR)" tvg-logo="https://provider-static.plex.tv/b/epg/channels/logos/gracenote/bee17a80ac9fa302e4aae1735393d727.png" group-title="Deportes En Vivo",SLVR Sports and Entertainment (SLVR)
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69b845bb8b510f5b7fff04b2/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69b845bb8b510f5b7fff04b2/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-69cab85156654a7a82926dad" tvg-id="6a1610bebdf296985fd95603-69cab85156654a7a82926dad" tvg-chno="" tvg-name="Speed Sport 1" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3897a520-f7e3-44f0-a18c-11687795059f/SPEED_SPORT_1_1500X1000_COLOR_LOGO_FOR_DARK_BACKGROUND.png" group-title="Deportes En Vivo",Speed Sport 1
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69cab85156654a7a82926dad/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-69cab85156654a7a82926dad/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6216ae22c3bbca2de8704f65" tvg-id="6a1610bebdf296985fd95603-6216ae22c3bbca2de8704f65" tvg-chno="" tvg-name="Sports Illustrated TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/61e78adf-40b3-4a6f-9d75-6c9db47248de/SITV_LOGO_PRIMARY_1500X1000.png" group-title="Deportes En Vivo",Sports Illustrated TV
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6216ae22c3bbca2de8704f65/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6216ae22c3bbca2de8704f65/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5ef11485d33ab9004048a1ca" tvg-id="6a1610bebdf296985fd95603-5ef11485d33ab9004048a1ca" tvg-chno="" tvg-name="SportsGrid" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ed88a8cc-a1f4-445a-a2bc-9fbb4c7104de/SG-LIVE-WHITE-ON-ALPHA-1500x1000.png" group-title="Deportes En Vivo",SportsGrid
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5ef11485d33ab9004048a1ca/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-5ef11485d33ab9004048a1ca/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6a109508cd23e9639dc7e94a" tvg-id="6a1610bebdf296985fd95603-6a109508cd23e9639dc7e94a" tvg-chno="" tvg-name="Swerve Women's Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c5d80a41-eddf-465e-8d05-174ad28ea646/Swerve_Womens_Sports_1500X1000_For_Dark_Backgrounds_VerticalRDX.png" group-title="Deportes En Vivo",Swerve Women's Sports
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a109508cd23e9639dc7e94a/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6a109508cd23e9639dc7e94a/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-66fbf9cf128ab3f65b259bcb" tvg-id="6a1610bebdf296985fd95603-66fbf9cf128ab3f65b259bcb" tvg-chno="" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Deportes En Vivo",Willow Sports
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66fbf9cf128ab3f65b259bcb/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66fbf9cf128ab3f65b259bcb/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-630fa9e577ec3866def38fa2" tvg-id="6a1610bebdf296985fd95603-630fa9e577ec3866def38fa2" tvg-chno="" tvg-name="Women's Sports Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5c5587dd-f93b-42db-b0dc-6b7a78801c3d/WSNLogoColor_1500x1000.png" group-title="Deportes En Vivo",Women's Sports Network
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-630fa9e577ec3866def38fa2/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-630fa9e577ec3866def38fa2/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-68b0af6097cf9742e13391a5" tvg-id="6a1610bebdf296985fd95603-68b0af6097cf9742e13391a5" tvg-chno="" tvg-name="Yahoo! Sports Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1c2d21da-e88d-4886-b221-69213fad8260/YSN_1500x1000_logo_for_light_bgd_-_WHITETEXTs.png" group-title="Deportes En Vivo",Yahoo! Sports Network
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68b0af6097cf9742e13391a5/?X-Plex-Token=xG4p1bQh-iyH9A22UJ76
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-68b0af6097cf9742e13391a5/?X-Plex-Token=Z82Ci-sLHWqJXQ5NnJcE
 #EXTINF:-1 channel-id="USBD25000161U" tvg-id="USBD25000161U" tvg-chno="2396" tvg-name="ACC Digital Network" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000161U_20250304T041450SQUARE.png" group-title="Deportes En Vivo",ACC Digital Network
 https://jmp2.uk/stvp-USBD25000161U
 #EXTINF:-1 channel-id="USAJ4300001Q7" tvg-id="USAJ4300001Q7" tvg-chno="2372" tvg-name="beIN SPORTS XTRA" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ4300001Q7_20241105T024240SQUARE.png" group-title="Deportes En Vivo",beIN SPORTS XTRA
