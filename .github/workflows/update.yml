@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: actualizar-listas
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repositorio
         uses: actions/checkout@v4
@@ -20,16 +25,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generar listas M3U
+      - name: Generar listas, guías y addon de Stremio
         run: python build_m3u.py
+
+      - name: Publicar resumen
+        run: cat reporte.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Guardar cambios si hubo actualizaciones
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add roku_espanol.m3u super_lista.m3u nba_deportes.m3u epg.xml
+          git add -A roku_espanol.m3u super_lista.m3u fast_latino.m3u nba_deportes.m3u \
+                    epg.xml epg_fast.xml reporte.md stremio
           if ! git diff --cached --quiet; then
-            git commit -m "chore: actualizar listas M3U automaticamente"
+            git commit -m "chore: actualizar listas automaticamente"
             git push
           else
             echo "Sin cambios en las listas."
