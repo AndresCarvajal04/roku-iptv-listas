@@ -30,12 +30,43 @@ FUENTES_ESPANOL = [
     ("Chile TV", "https://iptv-org.github.io/iptv/countries/cl.m3u"),
     ("Peru TV", "https://iptv-org.github.io/iptv/countries/pe.m3u"),
     ("Ecuador TV", "https://iptv-org.github.io/iptv/countries/ec.m3u"),
+    ("Venezuela TV", "https://iptv-org.github.io/iptv/countries/ve.m3u"),
+    ("Rep. Dominicana TV", "https://iptv-org.github.io/iptv/countries/do.m3u"),
+    ("Bolivia TV", "https://iptv-org.github.io/iptv/countries/bo.m3u"),
+    ("Paraguay TV", "https://iptv-org.github.io/iptv/countries/py.m3u"),
+    ("Uruguay TV", "https://iptv-org.github.io/iptv/countries/uy.m3u"),
+    ("Costa Rica TV", "https://iptv-org.github.io/iptv/countries/cr.m3u"),
+    ("Guatemala TV", "https://iptv-org.github.io/iptv/countries/gt.m3u"),
+    ("Panama TV", "https://iptv-org.github.io/iptv/countries/pa.m3u"),
+    ("Puerto Rico TV", "https://iptv-org.github.io/iptv/countries/pr.m3u"),
+    ("Honduras TV", "https://iptv-org.github.io/iptv/countries/hn.m3u"),
+    ("El Salvador TV", "https://iptv-org.github.io/iptv/countries/sv.m3u"),
+    ("Nicaragua TV", "https://iptv-org.github.io/iptv/countries/ni.m3u"),
+    ("Cuba TV", "https://iptv-org.github.io/iptv/countries/cu.m3u"),
+    ("LG Channels CO", "https://www.apsattv.com/colg.m3u"),
+    ("LG Channels MX", "https://www.apsattv.com/mxlg.m3u"),
+    ("LG Channels AR", "https://www.apsattv.com/arlg.m3u"),
+    ("LG Channels CL", "https://www.apsattv.com/cllg.m3u"),
+    ("LG Channels PE", "https://www.apsattv.com/pelg.m3u"),
+    ("LG Channels ES", "https://www.apsattv.com/eslg.m3u"),
+    ("Rakuten TV ES", "https://www.apsattv.com/rakuten_es.m3u"),
     ("TDT Espana", "https://www.tdtchannels.com/lists/tv.m3u"),
     ("Espanol General", "https://iptv-org.github.io/iptv/languages/spa.m3u"),
 ]
 
+# Plataformas FAST internacionales filtradas a canales en espanol/latino
+FUENTES_FAST_ESPANOL = [
+    ("Pluto TV US Latino", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plutotv_us.m3u"),
+    ("Roku Channel Latino", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u"),
+    ("WhaleTV Latino", "https://www.apsattv.com/whaletvplus_all.m3u"),
+    ("Plex TV US Latino", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/plex_us.m3u"),
+]
+
 # Categorias extra para la mega lista (cine, series, anime, deportes y HD curado)
 FUENTES_EXTRA = [
+    ("The Roku Channel", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/roku_all.m3u"),
+    ("Tubi", "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_all.m3u"),
+    ("WhaleTV Plus", "https://www.apsattv.com/whaletvplus_all.m3u"),
     ("Peliculas", "https://iptv-org.github.io/iptv/categories/movies.m3u"),
     ("Series", "https://iptv-org.github.io/iptv/categories/series.m3u"),
     ("Anime y Animacion", "https://iptv-org.github.io/iptv/categories/animation.m3u"),
@@ -47,6 +78,9 @@ FUENTES_EXTRA = [
     ("Clasicos", "https://iptv-org.github.io/iptv/categories/classic.m3u"),
     ("Musica", "https://iptv-org.github.io/iptv/categories/music.m3u"),
     ("Ciencia", "https://iptv-org.github.io/iptv/categories/science.m3u"),
+    ("Noticias", "https://iptv-org.github.io/iptv/categories/news.m3u"),
+    ("Educacion", "https://iptv-org.github.io/iptv/categories/education.m3u"),
+    ("Cultura", "https://iptv-org.github.io/iptv/categories/culture.m3u"),
     ("Free-TV HD", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"),
 ]
 
@@ -70,6 +104,19 @@ PALABRAS_DEPORTES = (
 )
 NBA_RE = re.compile(r"\b(?:" + "|".join(re.escape(k) for k in PALABRAS_NBA) + r")\b", re.IGNORECASE)
 DEPORTES_RE = re.compile("|".join(re.escape(k) for k in PALABRAS_DEPORTES), re.IGNORECASE)
+ESPANOL_FAST_RE = re.compile(
+    r"\[ES\]|en español|en espanol|\bespanol\b|\bespañol\b|\blatino\b|\bspanish\b"
+    r"|\bvix\b|\bcanela\b|\bestrella\s?(?:tv|news|games)\b"
+    r"|\btelemundo\b|\bunivision\b|\bunimas\b|\bgalavision\b|\bazteca\b|\bwapa\+"
+    r"|\bnovelas?\b|\btelenovelas?\b|\bcuriosity (?:explora|animales|motores)\b"
+    r"|\bcine (?:de oro|retro|romantico|amor|premiere|adrenalina|aventura|comedia|navideño|terror|estrellatv|friki)\b"
+    r"|\b(?:acapulco shore|caso cerrado|casos de la dra|el capo|celia|la fea mas bella|rebelde"
+    r"|el señor de los cielos|como dice el dicho|una familia de diez|40 y 20|las 3 marías|fatmagül"
+    r"|construcciones asombrosas|crímenes imperfectos|misterios sin resolver|vidas extremas|más adrenalina"
+    r"|la familia del barrio|la novia de estambul|sala de emergencias|freetv estelar|galanes|dramon"
+    r"|vevo íconos latinos|vevo regional mexicano|cnn noticias|123go! español|ñ)\b",
+    re.IGNORECASE,
+)
 
 
 def descargar_bytes(url: str) -> bytes | None:
@@ -83,7 +130,7 @@ def descargar_bytes(url: str) -> bytes | None:
         return None
 
 
-@lru_cache(maxsize=64)
+@lru_cache(maxsize=128)
 def descargar_texto(url: str) -> str | None:
     datos = descargar_bytes(url)
     return datos.decode("utf-8", errors="replace") if datos is not None else None
@@ -139,38 +186,69 @@ def escribir_playlist(archivo_salida: Path, canales: list[tuple[str, str]]) -> i
     return len(canales)
 
 
+def _agregar_sin_duplicados(
+    canales: list[tuple[str, str]],
+    vistos: set[str],
+    destino: list[tuple[str, str]],
+) -> int:
+    agregados = 0
+    for extinf, stream_url in canales:
+        clave = stream_url.strip()
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        destino.append((extinf, clave))
+        agregados += 1
+    return agregados
+
+
+def extraer_canales_filtrados(
+    fuentes: list[tuple[str, str]],
+    patron: re.Pattern[str],
+) -> list[tuple[str, str]]:
+    """Extrae canales que coinciden con el patron y fuerza group-title a la etiqueta."""
+    vistos: set[str] = set()
+    canales_filtrados: list[tuple[str, str]] = []
+
+    print("\n=== Filtrando fuentes FAST en espanol/latino ===")
+    for etiqueta, url in fuentes:
+        texto = descargar_texto(url)
+        if not texto:
+            continue
+        coincidencias = [
+            (asignar_grupo(extinf, etiqueta), stream_url)
+            for extinf, stream_url in parsear_canales(texto, etiqueta)
+            if patron.search(TVG_LOGO_RE.sub("", extinf))
+        ]
+        agregados = _agregar_sin_duplicados(coincidencias, vistos, canales_filtrados)
+        print(f"  [OK] {etiqueta}: +{agregados} canales en espanol")
+    return canales_filtrados
+
+
 def construir_playlist(
     fuentes: list[tuple[str, str]],
     archivo_salida: Path,
     canales_iniciales: list[tuple[str, str]] | None = None,
+    canales_finales: list[tuple[str, str]] | None = None,
 ) -> int:
     vistos: set[str] = set()
     canales_salida: list[tuple[str, str]] = []
 
     print(f"\n=== Generando {archivo_salida.name} ===")
-    for extinf, stream_url in canales_iniciales or ():
-        clave = stream_url.strip()
-        if clave in vistos:
-            continue
-        vistos.add(clave)
-        canales_salida.append((extinf, clave))
     if canales_iniciales:
-        print(f"  [OK] Inyectados al inicio: +{len(canales_salida)} canales NBA y Baloncesto")
+        agregados_ini = _agregar_sin_duplicados(canales_iniciales, vistos, canales_salida)
+        print(f"  [OK] Inyectados al inicio: +{agregados_ini} canales")
 
     for etiqueta, url in fuentes:
         texto = descargar_texto(url)
         if not texto:
             continue
-        canales = parsear_canales(texto, etiqueta)
-        agregados = 0
-        for extinf, stream_url in canales:
-            clave = stream_url.strip()
-            if clave in vistos:
-                continue
-            vistos.add(clave)
-            canales_salida.append((extinf, clave))
-            agregados += 1
+        agregados = _agregar_sin_duplicados(parsear_canales(texto, etiqueta), vistos, canales_salida)
         print(f"  [OK] {etiqueta}: +{agregados} canales nuevos")
+
+    if canales_finales:
+        agregados_fin = _agregar_sin_duplicados(canales_finales, vistos, canales_salida)
+        print(f"  [OK] FAST Latino extra: +{agregados_fin} canales nuevos")
 
     return escribir_playlist(archivo_salida, canales_salida)
 
@@ -247,8 +325,18 @@ def main() -> None:
     raiz = Path(__file__).resolve().parent
     roku_m3u = raiz / "roku_espanol.m3u"
     canales_nba, _, _ = construir_nba_deportes(FUENTES_DEPORTES, raiz / "nba_deportes.m3u")
-    construir_playlist(FUENTES_ESPANOL, roku_m3u, canales_iniciales=canales_nba)
-    construir_playlist(FUENTES_ESPANOL + FUENTES_EXTRA, raiz / "super_lista.m3u")
+    canales_fast_esp = extraer_canales_filtrados(FUENTES_FAST_ESPANOL, ESPANOL_FAST_RE)
+    construir_playlist(
+        FUENTES_ESPANOL,
+        roku_m3u,
+        canales_iniciales=canales_nba,
+        canales_finales=canales_fast_esp,
+    )
+    construir_playlist(
+        FUENTES_ESPANOL + FUENTES_EXTRA,
+        raiz / "super_lista.m3u",
+        canales_finales=canales_fast_esp,
+    )
     generar_epg(roku_m3u, raiz / "epg.xml")
 
 
