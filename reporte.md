@@ -2,28 +2,28 @@
 
 | Lista | Canales | Grupos |
 |---|---:|---:|
-| `roku_espanol.m3u` | 679 | 28 |
-| `super_lista.m3u` | 1578 | 28 |
-| `fast_latino.m3u` | 1282 | 8 |
-| `nba_deportes.m3u` | 83 | 3 |
+| `roku_espanol.m3u` | 680 | 28 |
+| `super_lista.m3u` | 1587 | 28 |
+| `fast_latino.m3u` | 1270 | 8 |
+| `nba_deportes.m3u` | 82 | 3 |
 
-**Guía:** `epg.xml` 94 canales, `epg_fast.xml` 829 canales
+**Guía:** `epg.xml` 94 canales, `epg_fast.xml` 817 canales
 
-**Chequeo de enlaces:** ok: 3151, muerto: 476, geo: 176, sin conexion: 269
+**Chequeo de enlaces:** ok: 3141, muerto: 486, geo: 172, sin conexion: 269
 
 ## Canales por grupo (roku_espanol.m3u)
 
 | Grupo | Canales |
 |---|---:|
 | Colombia | 92 |
-| Noticias | 81 |
+| Noticias | 82 |
 | Novelas y Series | 12 |
 | Cine | 27 |
 | Entretenimiento | 92 |
-| Infantil | 21 |
-| Deportes | 33 |
+| Infantil | 22 |
+| Deportes | 34 |
 | Música | 40 |
-| Cultura y Documentales | 54 |
+| Cultura y Documentales | 52 |
 | Institucionales | 17 |
 | Generalistas · Rep. Dominicana | 12 |
 | Generalistas · Chile | 12 |
@@ -32,8 +32,8 @@
 | Generalistas · España | 12 |
 | Generalistas · México | 12 |
 | Generalistas · Bolivia | 12 |
-| Generalistas · Ecuador | 12 |
 | Generalistas · Venezuela | 12 |
+| Generalistas · Ecuador | 12 |
 | Generalistas · Costa Rica | 12 |
 | Generalistas · Paraguay | 12 |
 | Generalistas · EE. UU. | 12 |
