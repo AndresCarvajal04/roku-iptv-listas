@@ -1,0 +1,1 @@
+{"id":"co.andrescarvajal.winplus","version":"1.0.0","name":"Win+ Futbol","description":"Canales del grupo Win+ Futbol (fútbol colombiano). Generado por roku-iptv-listas.","resources":["catalog","meta","stream"],"types":["tv"],"idPrefixes":["wp-"],"catalogs":[{"type":"tv","id":"winplus_co","name":"Win+ Futbol"}],"behaviorHints":{"configurable":false}}

@@ -43,7 +43,7 @@ import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from functools import lru_cache
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -118,6 +118,10 @@ MIN_GENERALISTAS_GRUPO = 8
 TOPES_GRUPO = {"Música": 40, GRUPO_RELIGION: 15}
 
 NBA_RE = re.compile(r"\b(?:nba|wnba|basketball|baloncesto|basquet|básquet|fiba|g league)\b", re.I)
+
+# Grupo "Win+ Futbol": canales de las fuentes que coinciden + los de winplus_manual.m3u.
+GRUPO_WINPLUS = "Win+ Futbol"
+WINPLUS_RE = re.compile(r"win\s*\+|win\s*sports|win\s*f[uú]tbol|liga\s*betplay|bucaramanga|b[uú]caros|rcn\s*nuestra", re.I)
 
 # --- Fuentes FAST (con anuncios) ------------------------------------------------------
 BUDDY = "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists"
@@ -432,6 +436,37 @@ def candidatos_fast() -> list[Canal]:
 
 
 # --------------------------------------------------------------------------------------
+# Grupo Win+ Futbol
+# --------------------------------------------------------------------------------------
+
+def cargar_winplus_manual(archivo: Path) -> list[Canal]:
+    """Canales de winplus_manual.m3u (opcional). Solo entran entradas con URL http(s) válida."""
+    if not archivo.exists():
+        return []
+    salida = []
+    for extinf, url in parsear_m3u(archivo.read_text(encoding="utf-8", errors="replace")):
+        nombre = extinf.rsplit(",", 1)[-1].strip()
+        if nombre:
+            salida.append(Canal(id=f"winplus-{len(salida)}", nombre=nombre, url=url,
+                                grupo=GRUPO_WINPLUS, logo=atributo(extinf, "tvg-logo"),
+                                tvg_id=atributo(extinf, "tvg-id")))
+    print(f"  winplus_manual.m3u: {len(salida)} canales válidos")
+    return salida
+
+
+def con_winplus(canales: list[Canal], manuales: list[Canal]) -> list[Canal]:
+    """Pone al inicio el grupo Win+ Futbol (manuales + coincidencias copiadas), sin URLs repetidas."""
+    coinciden = [c for c in canales if WINPLUS_RE.search(f"{c.nombre} {c.grupo}")]
+    vistos: set[str] = set()
+    win = []
+    for c in manuales + coinciden:
+        if c.url not in vistos:
+            vistos.add(c.url)
+            win.append(replace(c, grupo=GRUPO_WINPLUS))
+    return win + canales
+
+
+# --------------------------------------------------------------------------------------
 # EPG
 # --------------------------------------------------------------------------------------
 
@@ -646,6 +681,7 @@ def main() -> None:
         if c.grupo.startswith("Generalistas") and conteo[c.grupo] < MIN_GENERALISTAS_GRUPO:
             c.grupo = "Generalistas · Otros países"
     fast = [c for c in fast if sirve(c.estado, modo)]
+    manuales = cargar_winplus_manual(raiz / "winplus_manual.m3u")
 
     super_lista = ordenar(libres)
     fast = ordenar(fast)
@@ -666,14 +702,23 @@ def main() -> None:
 
     print()
     epg, epg_fast = f"{REPO_RAW}/epg.xml", f"{REPO_RAW}/epg_fast.xml"
-    escribir_m3u(raiz / "roku_espanol.m3u", principal, epg)
-    escribir_m3u(raiz / "super_lista.m3u", super_lista, epg)
-    escribir_m3u(raiz / "fast_latino.m3u", fast, epg_fast)
+    principal_w = con_winplus(principal, manuales)
+    super_w = con_winplus(super_lista, manuales)
+    fast_w = con_winplus(fast, [])
+    print(f"--> {GRUPO_WINPLUS}: {sum(c.grupo == GRUPO_WINPLUS for c in principal_w)} canales en "
+          f"roku_espanol.m3u ({len(manuales)} manuales), "
+          f"{sum(c.grupo == GRUPO_WINPLUS for c in super_w)} en super_lista.m3u, "
+          f"{sum(c.grupo == GRUPO_WINPLUS for c in fast_w)} en fast_latino.m3u")
+    escribir_m3u(raiz / "roku_espanol.m3u", principal_w, epg)
+    escribir_m3u(raiz / "super_lista.m3u", super_w, epg)
+    escribir_m3u(raiz / "fast_latino.m3u", fast_w, epg_fast)
     escribir_m3u(raiz / "nba_deportes.m3u", deportes, epg)
+    solo_win = [c for c in con_winplus(super_lista + fast, manuales) if c.grupo == GRUPO_WINPLUS]
+    escribir_m3u(raiz / "winplus_futbol.m3u", solo_win, epg)
     escribir_stremio(raiz / "stremio", [("", principal), ("fast-", fast)])
     escribir_reporte(raiz / "reporte.md", {
-        "roku_espanol.m3u": principal, "super_lista.m3u": super_lista,
-        "fast_latino.m3u": fast, "nba_deportes.m3u": deportes,
+        "roku_espanol.m3u": principal_w, "super_lista.m3u": super_w,
+        "fast_latino.m3u": fast_w, "nba_deportes.m3u": deportes,
     }, conteo_estados, guias)
 
 

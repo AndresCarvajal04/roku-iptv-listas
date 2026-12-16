@@ -1,0 +1,10 @@
+#EXTM3U
+# Canales manuales para el grupo "Win+ Futbol" (opcional). Mientras no haya entradas, no se agrega nada.
+# Pon aquí SOLO enlaces que tengas derecho a usar (tu propio servicio o suscripción).
+#
+# Formato: quita el "#" inicial de las dos líneas de abajo y reemplaza <URL_DEL_STREAM>.
+# #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Win+ Futbol",Nombre del canal
+# <URL_DEL_STREAM>
+#
+# Varias entradas con el mismo nombre = señales alternativas del mismo canal
+# (build_stremio.py las junta en un solo item para cambiar de señal si una falla).
