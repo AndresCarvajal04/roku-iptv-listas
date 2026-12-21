@@ -1,6 +1,6 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/epg.xml" url-tvg="https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/epg.xml"
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6b1855a049bc70a6ef3f833c" tvg-name="Locked On NBA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/43272d2e-0aa6-40b9-9289-412cc18a11e4/NBA-Logo_-_Ross_Jackson_color_whiteRDX.png" group-title="NBA y Baloncesto",Locked On NBA
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6b1855a049bc70a6ef3f833c/?X-Plex-Token=_XVMM8X_xT5gpcutu5FQ
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6b1855a049bc70a6ef3f833c/?X-Plex-Token=zTByEGo9Y9xa_-wJNajz
 #EXTINF:-1 tvg-id="6792c30abc03978b9b8bb832" tvg-name="The NBA Channel" tvg-logo="https://images.pluto.tv/channels/6792c30abc03978b9b8bb832/colorLogoPNG_1793984084091.png" group-title="NBA y Baloncesto",The NBA Channel
 https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
 #EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="America Sports" tvg-logo="https://i.imgur.com/GOQ9zOI.png" group-title="Deportes",America Sports
@@ -23,8 +23,6 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
-#EXTINF:-1 tvg-id="ColimdoTV.do" tvg-name="Colimdo TV" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Deportes",Colimdo TV
-https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 #EXTINF:-1 tvg-id="CRTV.cl" tvg-name="CRTV" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="Deportes",CRTV
 https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 #EXTINF:-1 tvg-id="DSports.us" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports
@@ -90,7 +88,7 @@ https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8
 #EXTINF:-1 tvg-id="67a52c8397782f00081879aa" tvg-name="Barça 24H" tvg-logo="https://images.pluto.tv/channels/67a52c8397782f00081879aa/colorLogoPNG_1793619685355.png" group-title="Deportes (con anuncios)",Barça 24H
 https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64fba7b6bb3e0baa5dcc0949" tvg-name="Canela.TV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f345c0b8-c5b8-49a4-82f2-28fa7fcfe7e8/CM-Plex-dark_logo-CanelaTV-deportes_-_Natalia_Rodriguez.png" group-title="Deportes (con anuncios)",Canela.TV Deportes
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64fba7b6bb3e0baa5dcc0949/?X-Plex-Token=_XVMM8X_xT5gpcutu5FQ
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64fba7b6bb3e0baa5dcc0949/?X-Plex-Token=zTByEGo9Y9xa_-wJNajz
 #EXTINF:-1 tvg-id="6320d2755e54db000783fd87" tvg-name="Claro Sports FAST" tvg-logo="https://images.pluto.tv/channels/6320d2755e54db000783fd87/colorLogoPNG_1791496367503.png" group-title="Deportes (con anuncios)",Claro Sports FAST
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="b3c06fdf730b2bc048507d096111d6c5" tvg-name="DEPORTES ESTRELLATV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b3c06fdf730b2bc048507d096111d6c5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787946349723_DETV_260x147_01_horizontal_DB_1CW_.png" group-title="Deportes (con anuncios)",DEPORTES ESTRELLATV
@@ -104,11 +102,11 @@ https://jmp2.uk/plu-6a67825875fd5e3828e83703.m3u8
 #EXTINF:-1 tvg-id="free-live-sports" tvg-name="Free Live Sports" tvg-logo="" group-title="Deportes (con anuncios)",Free Live Sports
 https://amg26268-amg26268c27-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg26268-amg26268c27-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1122&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=212.227.32.194&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=7&ads_rtv_channel_name=free-live-sports_es&ads_rtv_content_id=8050&ads_rtv_content_language=en&ads_rtvid=271859&ads_streaming_id=60f838de-b341-48f2-b26a-98db251bbae5&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-605a309dc5acdc002c7a20aa" tvg-name="FTF Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa1c5515-a30f-4790-a384-ca23a3ba0740/FTFSportsWHT.png" group-title="Deportes (con anuncios)",FTF Sports
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-605a309dc5acdc002c7a20aa/?X-Plex-Token=xdh7SPsVNimLybrxcSKi
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-605a309dc5acdc002c7a20aa/?X-Plex-Token=HKyDfrMDHNeZY63SgmcU
 #EXTINF:-1 tvg-id="global-champions-tour-gctv-eng" tvg-name="Global Champions Tour" tvg-logo="" group-title="Deportes (con anuncios)",Global Champions Tour
 https://amg26268-amg26268c29-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg26268-amg26268c29-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1119&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=212.227.32.194&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=global-champions-tour-gctv-eng_es&ads_rtv_content_id=7563&ads_rtv_content_language=en&ads_rtvid=271859&ads_streaming_id=75b3a221-e431-48b1-9c5f-8d2601ac1ff5&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007" tvg-name="ITV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a158aa7c-26b6-4c00-af9d-6fe52cab555a/iTV_LOGO-DarkBG_-_Alejandro_N.png" group-title="Deportes (con anuncios)",ITV Deportes
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007/?X-Plex-Token=xdh7SPsVNimLybrxcSKi
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007/?X-Plex-Token=HKyDfrMDHNeZY63SgmcU
 #EXTINF:-1 tvg-id="ES1700007B1" tvg-name="Manchester City" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png" group-title="Deportes (con anuncios)",Manchester City
 https://jmp2.uk/stvp-ES1700007B1
 #EXTINF:-1 tvg-id="671645c4529ac900080c9a0b" tvg-name="MODUS Super Series Darts" tvg-logo="https://images.pluto.tv/channels/671645c4529ac900080c9a0b/colorLogoPNG.png" group-title="Deportes (con anuncios)",MODUS Super Series Darts
@@ -146,7 +144,7 @@ https://jmp2.uk/stvp-ES4300004JP
 #EXTINF:-1 tvg-id="6a8d96aa2cfd341eb5809214" tvg-name="SI TV" tvg-logo="https://images.pluto.tv/channels/6a8d96aa2cfd341eb5809214/colorLogoPNG_1790272809808.png" group-title="Deportes (con anuncios)",SI TV
 https://jmp2.uk/plu-6a8d96aa2cfd341eb5809214.m3u8
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-5ef11485d33ab9004048a1ca" tvg-name="SportsGrid" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ed88a8cc-a1f4-445a-a2bc-9fbb4c7104de/SG-LIVE-WHITE-ON-ALPHA-1500x1000.png" group-title="Deportes (con anuncios)",SportsGrid
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5ef11485d33ab9004048a1ca/?X-Plex-Token=xdh7SPsVNimLybrxcSKi
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-5ef11485d33ab9004048a1ca/?X-Plex-Token=HKyDfrMDHNeZY63SgmcU
 #EXTINF:-1 tvg-id="ES3400002PY" tvg-name="Surf Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png" group-title="Deportes (con anuncios)",Surf Channel
 https://jmp2.uk/stvp-ES3400002PY
 #EXTINF:-1 tvg-id="ESBC410000577" tvg-name="Teledeporte" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC410000577_20260622T063739SQUARE.png" group-title="Deportes (con anuncios)",Teledeporte
@@ -164,6 +162,6 @@ https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-id="6a8d96996d62a56d3bdd959c" tvg-name="Wired2Fish TV" tvg-logo="https://images.pluto.tv/channels/6a8d96996d62a56d3bdd959c/colorLogoPNG_1789399217901.png" group-title="Deportes (con anuncios)",Wired2Fish TV
 https://jmp2.uk/plu-6a8d96996d62a56d3bdd959c.m3u8
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-630fa9e577ec3866def38fa2" tvg-name="Women's Sports Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5c5587dd-f93b-42db-b0dc-6b7a78801c3d/WSNLogoColor_1500x1000.png" group-title="Deportes (con anuncios)",Women's Sports Network
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-630fa9e577ec3866def38fa2/?X-Plex-Token=xdh7SPsVNimLybrxcSKi
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-630fa9e577ec3866def38fa2/?X-Plex-Token=HKyDfrMDHNeZY63SgmcU
 #EXTINF:-1 tvg-id="62ea4b755e8e770007387b79" tvg-name="World Poker Tour" tvg-logo="https://images.pluto.tv/channels/62ea4b755e8e770007387b79/colorLogoPNG.png" group-title="Deportes (con anuncios)",World Poker Tour
 https://jmp2.uk/plu-62ea4b755e8e770007387b79.m3u8

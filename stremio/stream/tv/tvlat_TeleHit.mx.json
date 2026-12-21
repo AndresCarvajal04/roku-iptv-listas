@@ -1,1 +1,1 @@
-{"streams":[{"url":"https://cdnbarinas.tvzamora.com/telehit/index.m3u8","name":"TV en vivo","title":"TeleHit"}]}
+{"streams":[{"url":"http://186.148.196.100:8000/play/a01s","name":"TV en vivo","title":"TeleHit","behaviorHints":{"notWebReady":true}}]}
