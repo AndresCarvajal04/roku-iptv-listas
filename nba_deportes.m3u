@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/epg.xml" url-tvg="https://raw.githubusercontent.com/AndresCarvajal04/roku-iptv-listas/main/epg.xml"
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6b1855a049bc70a6ef3f833c" tvg-name="Locked On NBA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/43272d2e-0aa6-40b9-9289-412cc18a11e4/NBA-Logo_-_Ross_Jackson_color_whiteRDX.png" group-title="NBA y Baloncesto",Locked On NBA
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-6b1855a049bc70a6ef3f833c/?X-Plex-Token=kFDvu3vexkLW_suMHxRt
 #EXTINF:-1 tvg-id="6792c30abc03978b9b8bb832" tvg-name="The NBA Channel" tvg-logo="https://images.pluto.tv/channels/6792c30abc03978b9b8bb832/colorLogoPNG_1793984084091.png" group-title="NBA y Baloncesto",The NBA Channel
 https://jmp2.uk/plu-6792c30abc03978b9b8bb832.m3u8
 #EXTINF:-1 tvg-id="AmericaSports.ar" tvg-name="America Sports" tvg-logo="https://i.imgur.com/GOQ9zOI.png" group-title="Deportes",America Sports
@@ -67,6 +65,8 @@ https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 https://5ca3e84a76d30.streamlock.net/tv43gto/tv43gto.smil/.m3u8
 #EXTINF:-1 tvg-id="VinxTV.es" tvg-name="Vinx TV" tvg-logo="https://i.imgur.com/6EGV2eo.png" group-title="Deportes",Vinx TV
 https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+#EXTINF:-1 tvg-id="VTV.PLUS..uy" tvg-name="VTV Plus" tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="Deportes",VTV Plus
+http://186.33.57.100:8000/play/a1st/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="403 Azteca Deportes Network" tvg-logo="https://lge-static.ottera.tv/prod/azt/linear_channel/logo/711x400/samsungtvplus_partnerassets_1920x1080_0.png" group-title="Deportes (con anuncios)",403 Azteca Deportes Network
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13772&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_latam&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 #EXTINF:-1 tvg-id="" tvg-name="410 AYM Sports TV" tvg-logo="https://lge-static.ottera.tv/prod/aym/linear_channel/logo/711x400/aym_sports_1920x1080_default.png" group-title="Deportes (con anuncios)",410 AYM Sports TV
@@ -83,8 +83,6 @@ https://jmp2.uk/plu-63f7e3f9dff38e00082a57af.m3u8
 https://jmp2.uk/plu-65cf60d166eec80008724e6f.m3u8
 #EXTINF:-1 tvg-id="67a52c8397782f00081879aa" tvg-name="Barça 24H" tvg-logo="https://images.pluto.tv/channels/67a52c8397782f00081879aa/colorLogoPNG_1793619685355.png" group-title="Deportes (con anuncios)",Barça 24H
 https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64fba7b6bb3e0baa5dcc0949" tvg-name="Canela.TV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f345c0b8-c5b8-49a4-82f2-28fa7fcfe7e8/CM-Plex-dark_logo-CanelaTV-deportes_-_Natalia_Rodriguez.png" group-title="Deportes (con anuncios)",Canela.TV Deportes
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-64fba7b6bb3e0baa5dcc0949/?X-Plex-Token=kFDvu3vexkLW_suMHxRt
 #EXTINF:-1 tvg-id="6320d2755e54db000783fd87" tvg-name="Claro Sports FAST" tvg-logo="https://images.pluto.tv/channels/6320d2755e54db000783fd87/colorLogoPNG_1791496367503.png" group-title="Deportes (con anuncios)",Claro Sports FAST
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-id="b3c06fdf730b2bc048507d096111d6c5" tvg-name="DEPORTES ESTRELLATV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b3c06fdf730b2bc048507d096111d6c5/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787946349723_DETV_260x147_01_horizontal_DB_1CW_.png" group-title="Deportes (con anuncios)",DEPORTES ESTRELLATV
@@ -101,8 +99,6 @@ https://amg26268-amg26268c27-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n2/playli
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-605a309dc5acdc002c7a20aa/?X-Plex-Token=FKaFwmqouyxAUHsVywNx
 #EXTINF:-1 tvg-id="global-champions-tour-gctv-eng" tvg-name="Global Champions Tour" tvg-logo="" group-title="Deportes (con anuncios)",Global Champions Tour
 https://amg26268-amg26268c29-amgplt0018.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg26268-amg26268c29-amgplt0018/playlist.m3u8?ads_amagi_channel_id=1119&ads_amznbrmid&ads_amznregion&ads_amznslots&ads_app_bundle=&ads_app_store_url=rakuten.tv&ads_app_version&ads_brand_name&ads_content_categories=IAB17&ads_content_genre=sports&ads_content_livestream=0&ads_device_lmt=1&ads_device_make&ads_device_model&ads_device_type=web&ads_device_year&ads_env=prod&ads_extra_eids&ads_gam_correlator&ads_gdpr_consent&ads_google_ad_manager_nonce&ads_ifa_type&ads_inv_partner_domain=rakuten.tv&ads_ip=212.227.32.194&ads_market=es&ads_network_name=RakutenTV&ads_os_language&ads_placement=1&ads_player_height&ads_player_width&ads_pod_type=playerpage_midroll&ads_ppid&ads_prodq=1&ads_rating=0&ads_rtv_channel_name=global-champions-tour-gctv-eng_es&ads_rtv_content_id=7563&ads_rtv_content_language=en&ads_rtvid=271859&ads_streaming_id=75b3a221-e431-48b1-9c5f-8d2601ac1ff5&ads_tivo_devcountry&ads_tivo_devmakedate&ads_tivo_mvpd&ads_tivo_platform&ads_tivo_usid&ads_tivo_uxloc&ads_user_type=visitor
-#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007" tvg-name="ITV Deportes" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a158aa7c-26b6-4c00-af9d-6fe52cab555a/iTV_LOGO-DarkBG_-_Alejandro_N.png" group-title="Deportes (con anuncios)",ITV Deportes
-https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-688d3402a6fe30698ab42007/?X-Plex-Token=FKaFwmqouyxAUHsVywNx
 #EXTINF:-1 tvg-id="ES1700007B1" tvg-name="Manchester City" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png" group-title="Deportes (con anuncios)",Manchester City
 https://jmp2.uk/stvp-ES1700007B1
 #EXTINF:-1 tvg-id="671645c4529ac900080c9a0b" tvg-name="MODUS Super Series Darts" tvg-logo="https://images.pluto.tv/channels/671645c4529ac900080c9a0b/colorLogoPNG.png" group-title="Deportes (con anuncios)",MODUS Super Series Darts
