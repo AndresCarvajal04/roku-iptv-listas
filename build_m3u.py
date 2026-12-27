@@ -73,8 +73,9 @@ HISPANOS = set(PAISES) - {"US"}
 # Orden de los grupos en el reproductor. Los "Generalistas · País" van después de
 # "Institucionales", ordenados por cantidad, y "Religión" siempre al final.
 ORDEN_GRUPOS = [
-    "Colombia", "Noticias", "Novelas y Series", "Cine", "Entretenimiento", "Infantil",
-    "Deportes", "Música", "Cultura y Documentales", "Institucionales",
+    "Win+ Futbol", "Colombia", "Noticias", "Novelas y Series", "Cine", "Entretenimiento",
+    "Infantil", "Deportes", "NBA y Baloncesto", "Música", "Cultura y Documentales",
+    "Institucionales",
 ]
 GRUPO_RELIGION = "Religión"
 
@@ -714,8 +715,9 @@ def main() -> None:
     escribir_m3u(raiz / "fast_latino.m3u", fast_w, epg_fast)
     escribir_m3u(raiz / "nba_deportes.m3u", deportes, epg)
     solo_win = [c for c in con_winplus(super_lista + fast, manuales) if c.grupo == GRUPO_WINPLUS]
+    nba_cat = [Canal(**{**c.__dict__, "grupo": "NBA y Baloncesto"}) for c in nba]
     escribir_m3u(raiz / "winplus_futbol.m3u", solo_win, epg)
-    escribir_stremio(raiz / "stremio", [("", principal), ("fast-", fast)])
+    escribir_stremio(raiz / "stremio", [("", solo_win + nba_cat + principal), ("fast-", fast)])
     escribir_reporte(raiz / "reporte.md", {
         "roku_espanol.m3u": principal_w, "super_lista.m3u": super_w,
         "fast_latino.m3u": fast_w, "nba_deportes.m3u": deportes,
