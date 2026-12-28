@@ -23,10 +23,14 @@ https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx" tvg-name="Claro Sports" tvg-logo="https://i.imgur.com/n0kd17r.png" group-title="Deportes",Claro Sports
 http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 tvg-id="ColimdoTV.do" tvg-name="Colimdo TV" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Deportes",Colimdo TV
+https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 #EXTINF:-1 tvg-id="CRTV.cl" tvg-name="CRTV" tvg-logo="https://i2.paste.pics/bf68b159547597c39574aec9dd7c626a.png" group-title="Deportes",CRTV
 https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 #EXTINF:-1 tvg-id="DSports.us" tvg-name="DSports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="Deportes",DSports
 http://45.186.254.75:8000/play/a0en/index.m3u8
+#EXTINF:-1 tvg-id="DSportsUruguayPremium.uy" tvg-name="DSports Uruguay Premium" tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Deportes",DSports Uruguay Premium
+http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-id="DTPlay.bo" tvg-name="DT Play" tvg-logo="https://i.imgur.com/2nVIjho.png" group-title="Deportes",DT Play
 https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanaldelFutbol.ec" tvg-name="El Canal del Futbol" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="Deportes",El Canal del Futbol
