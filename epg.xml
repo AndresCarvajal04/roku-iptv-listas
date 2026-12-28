@@ -11512,66 +11512,6 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261226010000 -0600" stop="20261226020000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Éxitos del 8</title>
-  </programme>
-  <programme start="20261226020000 -0600" stop="20261226030000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Inaudito Revelaciones</title>
-  </programme>
-  <programme start="20261226030000 -0600" stop="20261226040000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Mi casa es su casa</title>
-  </programme>
-  <programme start="20261226040000 -0600" stop="20261226050000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">TD Internacional</title>
-  </programme>
-  <programme start="20261226050000 -0600" stop="20261226060000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Alerta 8</title>
-  </programme>
-  <programme start="20261226060000 -0600" stop="20261226070000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Éxitos del 8</title>
-  </programme>
-  <programme start="20261226070000 -0600" stop="20261226073000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Elián</title>
-  </programme>
-  <programme start="20261226073000 -0600" stop="20261226080000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Pasaporte al éxito</title>
-  </programme>
-  <programme start="20261226080000 -0600" stop="20261226090000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">La caliente</title>
-  </programme>
-  <programme start="20261226090000 -0600" stop="20261226093000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Testigo Directo</title>
-  </programme>
-  <programme start="20261226093000 -0600" stop="20261226100000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Luz y esperanza</title>
-  </programme>
-  <programme start="20261226100000 -0600" stop="20261226103000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Éxitos del 8</title>
-  </programme>
-  <programme start="20261226103000 -0600" stop="20261226110000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Elián</title>
-  </programme>
-  <programme start="20261226110000 -0600" stop="20261226120000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Mundo Bésame</title>
-  </programme>
-  <programme start="20261226120000 -0600" stop="20261226150000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Tope San José 2026</title>
-  </programme>
-  <programme start="20261226150000 -0600" stop="20261226180000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Toros Zapote</title>
-  </programme>
-  <programme start="20261226180000 -0600" stop="20261226190000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Especial música</title>
-  </programme>
-  <programme start="20261226190000 -0600" stop="20261226220000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Toros Zapote</title>
-  </programme>
-  <programme start="20261226220000 -0600" stop="20261226233000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">A cachete</title>
-  </programme>
-  <programme start="20261226233000 -0600" stop="20261227013000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
-    <title lang="es">Es Show - Las posadas</title>
-  </programme>
   <programme start="20261227013000 -0600" stop="20261227023000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
     <title lang="es">La caliente</title>
   </programme>
@@ -11674,131 +11614,77 @@
   <programme start="20261228170000 -0600" stop="20261228180000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
     <title lang="es">Mi casa es su casa</title>
   </programme>
-  <programme start="20261226003000 -0600" stop="20261226010000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Cuaderno Agrario</title>
+  <programme start="20261228180000 -0600" stop="20261228190000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Alerta 8</title>
   </programme>
-  <programme start="20261226010000 -0600" stop="20261226013000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agricultura al Día</title>
+  <programme start="20261228190000 -0600" stop="20261228200000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Mundo Bésame</title>
   </programme>
-  <programme start="20261226013000 -0600" stop="20261226020000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Notas Destacadas</title>
+  <programme start="20261228200000 -0600" stop="20261228210000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Telediario estelar</title>
   </programme>
-  <programme start="20261226020000 -0600" stop="20261226023000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Sabores de campo</title>
+  <programme start="20261228210000 -0600" stop="20261228220000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">No mientas, el show</title>
   </programme>
-  <programme start="20261226023000 -0600" stop="20261226030000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agronoticias Sie7e</title>
+  <programme start="20261228220000 -0600" stop="20261228223000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Fútbol al día</title>
   </programme>
-  <programme start="20261226030000 -0600" stop="20261226033000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Tierra fertil</title>
+  <programme start="20261228223000 -0600" stop="20261228233000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">El mundialito</title>
   </programme>
-  <programme start="20261226033000 -0600" stop="20261226040000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agro Tv Perú</title>
+  <programme start="20261228233000 -0600" stop="20261229010000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">El Curubito</title>
   </programme>
-  <programme start="20261226040000 -0600" stop="20261226043000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Noticias del Agro (NDA)</title>
+  <programme start="20261229010000 -0600" stop="20261229023000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Es Show, el musical</title>
   </programme>
-  <programme start="20261226043000 -0600" stop="20261226050000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">ABC Rural</title>
+  <programme start="20261229023000 -0600" stop="20261229030000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Testigo Directo</title>
   </programme>
-  <programme start="20261226050000 -0600" stop="20261226053000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Tierra fertil</title>
+  <programme start="20261229030000 -0600" stop="20261229040000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Mi casa es su casa</title>
   </programme>
-  <programme start="20261226053000 -0600" stop="20261226063000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Guía Agropecuaria</title>
+  <programme start="20261229040000 -0600" stop="20261229050000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">TD Internacional</title>
   </programme>
-  <programme start="20261226063000 -0600" stop="20261226070000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Panorama Agropecuario MÉX</title>
+  <programme start="20261229050000 -0600" stop="20261229060000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Inaudito Revelaciones</title>
   </programme>
-  <programme start="20261226070000 -0600" stop="20261226080000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Notas Destacadas</title>
+  <programme start="20261229060000 -0600" stop="20261229070000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Mi casa es su casa</title>
   </programme>
-  <programme start="20261226080000 -0600" stop="20261226083000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agronoticias Sie7e</title>
+  <programme start="20261229070000 -0600" stop="20261229073000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Problemas y soluciones</title>
   </programme>
-  <programme start="20261226083000 -0600" stop="20261226090000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">El Campo Caquetá</title>
+  <programme start="20261229073000 -0600" stop="20261229080000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Testigo Directo</title>
   </programme>
-  <programme start="20261226090000 -0600" stop="20261226093000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Veracruz Agropecuario</title>
+  <programme start="20261229080000 -0600" stop="20261229090000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Homenaje</title>
   </programme>
-  <programme start="20261226093000 -0600" stop="20261226100000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Sabores de campo</title>
+  <programme start="20261229090000 -0600" stop="20261229100000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Alerta 8</title>
   </programme>
-  <programme start="20261226100000 -0600" stop="20261226103000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Cuaderno Agrario</title>
+  <programme start="20261229100000 -0600" stop="20261229110000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Telediario internacional</title>
   </programme>
-  <programme start="20261226103000 -0600" stop="20261226113000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agroriente</title>
+  <programme start="20261229110000 -0600" stop="20261229120000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Inaudito Revelaciones</title>
   </programme>
-  <programme start="20261226113000 -0600" stop="20261226120000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Equino</title>
+  <programme start="20261229120000 -0600" stop="20261229130000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Homenaje</title>
   </programme>
-  <programme start="20261226120000 -0600" stop="20261226123000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Noticias del Agro (NDA)</title>
+  <programme start="20261229130000 -0600" stop="20261229150000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Telediario en directo</title>
   </programme>
-  <programme start="20261226123000 -0600" stop="20261226130000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">ABC Rural</title>
+  <programme start="20261229150000 -0600" stop="20261229160000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Telediario internacional</title>
   </programme>
-  <programme start="20261226130000 -0600" stop="20261226133000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Tierra fertil</title>
+  <programme start="20261229160000 -0600" stop="20261229170000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Tocando al corazón</title>
   </programme>
-  <programme start="20261226133000 -0600" stop="20261226143000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Guía Agropecuaria</title>
-  </programme>
-  <programme start="20261226143000 -0600" stop="20261226150000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Panorama Agropecuario MÉX</title>
-  </programme>
-  <programme start="20261226150000 -0600" stop="20261226153000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Notas Destacadas</title>
-  </programme>
-  <programme start="20261226153000 -0600" stop="20261226160000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">El Campo Caquetá</title>
-  </programme>
-  <programme start="20261226160000 -0600" stop="20261226170000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agronoticias Sie7e</title>
-  </programme>
-  <programme start="20261226170000 -0600" stop="20261226173000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Veracruz Agropecuario</title>
-  </programme>
-  <programme start="20261226173000 -0600" stop="20261226180000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Sabores de campo</title>
-  </programme>
-  <programme start="20261226180000 -0600" stop="20261226183000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Cuaderno Agrario</title>
-  </programme>
-  <programme start="20261226183000 -0600" stop="20261226193000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agroriente</title>
-  </programme>
-  <programme start="20261226193000 -0600" stop="20261226200000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Equino</title>
-  </programme>
-  <programme start="20261226200000 -0600" stop="20261226203000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Noticias del Agro (NDA)</title>
-  </programme>
-  <programme start="20261226203000 -0600" stop="20261226210000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">ABC Rural</title>
-  </programme>
-  <programme start="20261226210000 -0600" stop="20261226213000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Tierra fertil</title>
-  </programme>
-  <programme start="20261226213000 -0600" stop="20261226220000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Con Lo Nuestro (Esp)</title>
-  </programme>
-  <programme start="20261226220000 -0600" stop="20261226223000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agro Tv Perú</title>
-  </programme>
-  <programme start="20261226223000 -0600" stop="20261226230000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Agricultura al Día</title>
-  </programme>
-  <programme start="20261226230000 -0600" stop="20261226233000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Ranchos de Hoy</title>
-  </programme>
-  <programme start="20261226233000 -0600" stop="20261227000000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">Veracruz Agropecuario</title>
-  </programme>
-  <programme start="20261227000000 -0600" stop="20261227003000 -0600" channel="Canal.Agrotendencia.TV.cr">
-    <title lang="es">El Campo Caquetá</title>
+  <programme start="20261229170000 -0600" stop="20261229180000 -0600" channel="Canal.Multimedios.(Costa.Rica).cr">
+    <title lang="es">Mi casa es su casa</title>
   </programme>
   <programme start="20261227003000 -0600" stop="20261227010000 -0600" channel="Canal.Agrotendencia.TV.cr">
     <title lang="es">Tierra fertil</title>
@@ -12205,75 +12091,137 @@
   <programme start="20261229233000 -0600" stop="20261230000000 -0600" channel="Canal.Agrotendencia.TV.cr">
     <title lang="es">Tierra fertil</title>
   </programme>
-  <programme start="20261226020000 -0600" stop="20261226030000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Únicamente fútbol</title>
+  <programme start="20261230000000 -0600" stop="20261230003000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Notas Destacadas</title>
   </programme>
-  <programme start="20261226030000 -0600" stop="20261226040000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Alexander Castro</title>
-    <sub-title lang="es">A fondo con.</sub-title>
+  <programme start="20261230003000 -0600" stop="20261230010000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Mercado Frutihortícola</title>
   </programme>
-  <programme start="20261226040000 -0600" stop="20261226050000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Fútbol amp</title>
+  <programme start="20261230010000 -0600" stop="20261230013000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agricultura al Día</title>
   </programme>
-  <programme start="20261226050000 -0600" stop="20261226070000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Zarcero vs. UNA</title>
-    <sub-title lang="es">Futsal</sub-title>
+  <programme start="20261230013000 -0600" stop="20261230020000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Ranchos de Hoy</title>
   </programme>
-  <programme start="20261226070000 -0600" stop="20261226073000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">La Jornada</title>
+  <programme start="20261230020000 -0600" stop="20261230023000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Sabores de campo</title>
   </programme>
-  <programme start="20261226073000 -0600" stop="20261226083000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Alexander Castro</title>
-    <sub-title lang="es">A fondo con.</sub-title>
+  <programme start="20261230023000 -0600" stop="20261230030000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Escuela de Campo</title>
   </programme>
-  <programme start="20261226083000 -0600" stop="20261226090000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">360 futsal</title>
+  <programme start="20261230030000 -0600" stop="20261230033000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Panorama Agropecuario MÉX</title>
   </programme>
-  <programme start="20261226090000 -0600" stop="20261226100000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Únicamente fútbol</title>
+  <programme start="20261230033000 -0600" stop="20261230040000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agro Tv Perú</title>
   </programme>
-  <programme start="20261226100000 -0600" stop="20261226110000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Fútbol amp</title>
+  <programme start="20261230040000 -0600" stop="20261230043000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Noticias del Agro (NDA)</title>
   </programme>
-  <programme start="20261226110000 -0600" stop="20261226130000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Final - Ida</title>
-    <sub-title lang="es">Primera División de Costa Rica</sub-title>
+  <programme start="20261230043000 -0600" stop="20261230050000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Guía Agropecuaria</title>
   </programme>
-  <programme start="20261226130000 -0600" stop="20261226140000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Alexander Castro</title>
-    <sub-title lang="es">A fondo con.</sub-title>
+  <programme start="20261230050000 -0600" stop="20261230053000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Con Lo Nuestro (Esp)</title>
   </programme>
-  <programme start="20261226140000 -0600" stop="20261226150000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Fútbol amp</title>
+  <programme start="20261230053000 -0600" stop="20261230060000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">ABC Rural</title>
   </programme>
-  <programme start="20261226150000 -0600" stop="20261226160000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Únicamente fútbol</title>
+  <programme start="20261230060000 -0600" stop="20261230063000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Notas Destacadas</title>
   </programme>
-  <programme start="20261226160000 -0600" stop="20261226180000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Alajuelense vs. Sporting</title>
-    <sub-title lang="es">Liga femenina</sub-title>
+  <programme start="20261230063000 -0600" stop="20261230070000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Veracruz Agropecuario</title>
   </programme>
-  <programme start="20261226180000 -0600" stop="20261226200000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">CS Cartaginés vs. LD Alajuelense</title>
-    <sub-title lang="es">Previa - Primera división de Costa Rica</sub-title>
+  <programme start="20261230070000 -0600" stop="20261230073000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agroriente</title>
   </programme>
-  <programme start="20261226200000 -0600" stop="20261226220000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">CS Cartaginés vs. LD Alajuelense</title>
-    <sub-title lang="es">Primera División de Costa Rica</sub-title>
+  <programme start="20261230073000 -0600" stop="20261230083000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Panorama Agropecuario MÉX</title>
   </programme>
-  <programme start="20261226220000 -0600" stop="20261226223000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">CS Cartaginés vs. LD Alajuelense</title>
-    <sub-title lang="es">Post - Primera División de Costa Rica</sub-title>
+  <programme start="20261230083000 -0600" stop="20261230090000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Cuaderno Agrario</title>
   </programme>
-  <programme start="20261226223000 -0600" stop="20261226230000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">La Jornada</title>
+  <programme start="20261230090000 -0600" stop="20261230093000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agricultura al Día</title>
   </programme>
-  <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">Fútbol amp</title>
+  <programme start="20261230093000 -0600" stop="20261230100000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">El Campo Caquetá</title>
   </programme>
-  <programme start="20261227000000 -0600" stop="20261227020000 -0600" channel="FUTV.(Costa.Rica).cr">
-    <title lang="es">CS Cartaginés vs. LD Alajuelense</title>
-    <sub-title lang="es">Primera División de Costa Rica</sub-title>
+  <programme start="20261230100000 -0600" stop="20261230110000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agronoticias Sie7e</title>
+  </programme>
+  <programme start="20261230110000 -0600" stop="20261230113000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">America's Heartland</title>
+  </programme>
+  <programme start="20261230113000 -0600" stop="20261230120000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Caballos</title>
+  </programme>
+  <programme start="20261230120000 -0600" stop="20261230123000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Noticias del Agro (NDA)</title>
+  </programme>
+  <programme start="20261230123000 -0600" stop="20261230130000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Guía Agropecuaria</title>
+  </programme>
+  <programme start="20261230130000 -0600" stop="20261230133000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Con Lo Nuestro (Esp)</title>
+  </programme>
+  <programme start="20261230133000 -0600" stop="20261230140000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">ABC Rural</title>
+  </programme>
+  <programme start="20261230140000 -0600" stop="20261230143000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Notas Destacadas</title>
+  </programme>
+  <programme start="20261230143000 -0600" stop="20261230150000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Veracruz Agropecuario</title>
+  </programme>
+  <programme start="20261230150000 -0600" stop="20261230153000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agroriente</title>
+  </programme>
+  <programme start="20261230153000 -0600" stop="20261230160000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Panorama Agropecuario MÉX</title>
+  </programme>
+  <programme start="20261230160000 -0600" stop="20261230163000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agricultura al Día</title>
+  </programme>
+  <programme start="20261230163000 -0600" stop="20261230173000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Cuaderno Agrario</title>
+  </programme>
+  <programme start="20261230173000 -0600" stop="20261230180000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">El Campo Caquetá</title>
+  </programme>
+  <programme start="20261230180000 -0600" stop="20261230190000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agronoticias Sie7e</title>
+  </programme>
+  <programme start="20261230190000 -0600" stop="20261230193000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">America's Heartland</title>
+  </programme>
+  <programme start="20261230193000 -0600" stop="20261230200000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Caballos</title>
+  </programme>
+  <programme start="20261230200000 -0600" stop="20261230203000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Noticias del Agro (NDA)</title>
+  </programme>
+  <programme start="20261230203000 -0600" stop="20261230210000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Guía Agropecuaria</title>
+  </programme>
+  <programme start="20261230210000 -0600" stop="20261230213000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Con Lo Nuestro (Esp)</title>
+  </programme>
+  <programme start="20261230213000 -0600" stop="20261230220000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">ABC Rural</title>
+  </programme>
+  <programme start="20261230220000 -0600" stop="20261230223000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Con Lo Nuestro (Esp)</title>
+  </programme>
+  <programme start="20261230223000 -0600" stop="20261230230000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">ABC Rural</title>
+  </programme>
+  <programme start="20261230230000 -0600" stop="20261230233000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Agrolatina</title>
+  </programme>
+  <programme start="20261230233000 -0600" stop="20261231000000 -0600" channel="Canal.Agrotendencia.TV.cr">
+    <title lang="es">Redes sociales</title>
   </programme>
   <programme start="20261227020000 -0600" stop="20261227040000 -0600" channel="FUTV.(Costa.Rica).cr">
     <title lang="es">Alajuelense vs. Sporting</title>
@@ -12359,23 +12307,65 @@
   <programme start="20261228140000 -0600" stop="20261228180000 -0600" channel="FUTV.(Costa.Rica).cr">
     <title lang="es">FUTV</title>
   </programme>
-  <programme start="20261226020000 -0600" stop="20261226060000 -0600" channel="Canal.CDN.Deportes.do">
-    <title lang="es">CDN Sportmax</title>
+  <programme start="20261228180000 -0600" stop="20261228190000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Al ritmo del deporte</title>
   </programme>
-  <programme start="20261226060000 -0600" stop="20261226100000 -0600" channel="Canal.CDN.Deportes.do">
-    <title lang="es">CDN Sportmax</title>
+  <programme start="20261228190000 -0600" stop="20261228200000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">FUTV</title>
   </programme>
-  <programme start="20261226100000 -0600" stop="20261226140000 -0600" channel="Canal.CDN.Deportes.do">
-    <title lang="es">CDN Sportmax</title>
+  <programme start="20261228200000 -0600" stop="20261228210000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Los 11 titulares</title>
   </programme>
-  <programme start="20261226140000 -0600" stop="20261226180000 -0600" channel="Canal.CDN.Deportes.do">
-    <title lang="es">CDN Sportmax</title>
+  <programme start="20261228210000 -0600" stop="20261228220000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Fútbol en 60</title>
   </programme>
-  <programme start="20261226180000 -0600" stop="20261226220000 -0600" channel="Canal.CDN.Deportes.do">
-    <title lang="es">CDN Sportmax</title>
+  <programme start="20261228220000 -0600" stop="20261228223000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">La Jornada</title>
   </programme>
-  <programme start="20261226220000 -0600" stop="20261227020000 -0600" channel="Canal.CDN.Deportes.do">
-    <title lang="es">CDN Sportmax</title>
+  <programme start="20261228223000 -0600" stop="20261229020000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">FUTV</title>
+  </programme>
+  <programme start="20261229020000 -0600" stop="20261229030000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Al ritmo del deporte</title>
+  </programme>
+  <programme start="20261229030000 -0600" stop="20261229040000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Los 11 titulares</title>
+  </programme>
+  <programme start="20261229040000 -0600" stop="20261229060000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">FUTV</title>
+  </programme>
+  <programme start="20261229060000 -0600" stop="20261229070000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Fútbol en 60</title>
+  </programme>
+  <programme start="20261229070000 -0600" stop="20261229073000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">La Jornada</title>
+  </programme>
+  <programme start="20261229073000 -0600" stop="20261229080000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">FUTV Gaming TV</title>
+  </programme>
+  <programme start="20261229080000 -0600" stop="20261229100000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">FUTV</title>
+  </programme>
+  <programme start="20261229100000 -0600" stop="20261229110000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Al ritmo del deporte</title>
+  </programme>
+  <programme start="20261229110000 -0600" stop="20261229120000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Los 11 titulares</title>
+  </programme>
+  <programme start="20261229120000 -0600" stop="20261229130000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Únicamente fútbol</title>
+  </programme>
+  <programme start="20261229130000 -0600" stop="20261229140000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Fútbol en 60</title>
+  </programme>
+  <programme start="20261229140000 -0600" stop="20261229160000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">FUTV</title>
+  </programme>
+  <programme start="20261229160000 -0600" stop="20261229170000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">Los 11 titulares</title>
+  </programme>
+  <programme start="20261229170000 -0600" stop="20261229190000 -0600" channel="FUTV.(Costa.Rica).cr">
+    <title lang="es">FUTV</title>
   </programme>
   <programme start="20261227020000 -0600" stop="20261227060000 -0600" channel="Canal.CDN.Deportes.do">
     <title lang="es">CDN Sportmax</title>
@@ -12431,71 +12421,23 @@
   <programme start="20261229220000 -0600" stop="20261230020000 -0600" channel="Canal.CDN.Deportes.do">
     <title lang="es">CDN Sportmax</title>
   </programme>
-  <programme start="20261226003000 -0600" stop="20261226050000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Café TV</title>
+  <programme start="20261230020000 -0600" stop="20261230060000 -0600" channel="Canal.CDN.Deportes.do">
+    <title lang="es">CDN Sportmax</title>
   </programme>
-  <programme start="20261226050000 -0600" stop="20261226053000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Noticiero Quichua Willaykuna</title>
+  <programme start="20261230060000 -0600" stop="20261230100000 -0600" channel="Canal.CDN.Deportes.do">
+    <title lang="es">CDN Sportmax</title>
   </programme>
-  <programme start="20261226053000 -0600" stop="20261226063000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Desde Cero</title>
+  <programme start="20261230100000 -0600" stop="20261230140000 -0600" channel="Canal.CDN.Deportes.do">
+    <title lang="es">CDN Sportmax</title>
   </programme>
-  <programme start="20261226063000 -0600" stop="20261226070000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Próxima parada</title>
+  <programme start="20261230140000 -0600" stop="20261230180000 -0600" channel="Canal.CDN.Deportes.do">
+    <title lang="es">CDN Sportmax</title>
   </programme>
-  <programme start="20261226070000 -0600" stop="20261226073000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Rodando Ecuador</title>
+  <programme start="20261230180000 -0600" stop="20261230220000 -0600" channel="Canal.CDN.Deportes.do">
+    <title lang="es">CDN Sportmax</title>
   </programme>
-  <programme start="20261226073000 -0600" stop="20261226080000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Próxima parada</title>
-  </programme>
-  <programme start="20261226080000 -0600" stop="20261226100000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Telediario</title>
-  </programme>
-  <programme start="20261226100000 -0600" stop="20261226110000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Café TV</title>
-  </programme>
-  <programme start="20261226110000 -0600" stop="20261226120000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Esta es mi canción</title>
-  </programme>
-  <programme start="20261226120000 -0600" stop="20261226130000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Desde Cero</title>
-  </programme>
-  <programme start="20261226130000 -0600" stop="20261226140000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Rodando Ecuador</title>
-  </programme>
-  <programme start="20261226140000 -0600" stop="20261226163000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Educa</title>
-  </programme>
-  <programme start="20261226163000 -0600" stop="20261226173000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Infantiles</title>
-  </programme>
-  <programme start="20261226173000 -0600" stop="20261226180000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Próxima parada</title>
-  </programme>
-  <programme start="20261226180000 -0600" stop="20261226183000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Telediario</title>
-  </programme>
-  <programme start="20261226183000 -0600" stop="20261226190000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Fanático</title>
-  </programme>
-  <programme start="20261226190000 -0600" stop="20261226193000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Próxima parada</title>
-  </programme>
-  <programme start="20261226193000 -0600" stop="20261226203000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Esta es mi canción</title>
-  </programme>
-  <programme start="20261226203000 -0600" stop="20261226213000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Cortometraje</title>
-  </programme>
-  <programme start="20261226213000 -0600" stop="20261226223000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Próxima parada</title>
-  </programme>
-  <programme start="20261226223000 -0600" stop="20261226233000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Telediario</title>
-  </programme>
-  <programme start="20261226233000 -0600" stop="20261227003000 -0600" channel="Canal.Ecuador.TV.ec">
-    <title lang="es">Fanático</title>
+  <programme start="20261230220000 -0600" stop="20261231020000 -0600" channel="Canal.CDN.Deportes.do">
+    <title lang="es">CDN Sportmax</title>
   </programme>
   <programme start="20261227003000 -0600" stop="20261227023000 -0600" channel="Canal.Ecuador.TV.ec">
     <title lang="es">Café TV</title>
@@ -12689,71 +12631,74 @@
   <programme start="20261229173000 -0600" stop="20261229180000 -0600" channel="Canal.Ecuador.TV.ec">
     <title lang="es">Fanático</title>
   </programme>
-  <programme start="20261226050000 -0600" stop="20261226053000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Pare de sufrir</title>
+  <programme start="20261229180000 -0600" stop="20261229190000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Esta es mi canción</title>
   </programme>
-  <programme start="20261226053000 -0600" stop="20261226060000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Encanto de Japón</title>
+  <programme start="20261229190000 -0600" stop="20261229200000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Telediario</title>
   </programme>
-  <programme start="20261226060000 -0600" stop="20261226063000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Colombiar</title>
+  <programme start="20261229200000 -0600" stop="20261229210000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Desde Cero</title>
   </programme>
-  <programme start="20261226063000 -0600" stop="20261226070000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Fuerza latina</title>
+  <programme start="20261229210000 -0600" stop="20261229220000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Fanático</title>
   </programme>
-  <programme start="20261226070000 -0600" stop="20261226093000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Todo lo que sé</title>
+  <programme start="20261229220000 -0600" stop="20261229230000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Rodando Ecuador</title>
   </programme>
-  <programme start="20261226093000 -0600" stop="20261226100000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Guerreros invencibles</title>
+  <programme start="20261229230000 -0600" stop="20261229233000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Próxima parada</title>
   </programme>
-  <programme start="20261226100000 -0600" stop="20261226120000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">La cocina de mi abuela</title>
+  <programme start="20261229233000 -0600" stop="20261230003000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Telediario</title>
   </programme>
-  <programme start="20261226120000 -0600" stop="20261226130000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Con Olor a Región</title>
+  <programme start="20261230003000 -0600" stop="20261230033000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Café TV</title>
   </programme>
-  <programme start="20261226130000 -0600" stop="20261226140000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">A la conquista del sabor</title>
+  <programme start="20261230033000 -0600" stop="20261230043000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Esta es mi canción</title>
   </programme>
-  <programme start="20261226140000 -0600" stop="20261226150000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Espejo retrovisor</title>
+  <programme start="20261230043000 -0600" stop="20261230050000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Noticiero Quichua Willaykuna</title>
   </programme>
-  <programme start="20261226150000 -0600" stop="20261226153000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">El vuelo de México</title>
+  <programme start="20261230050000 -0600" stop="20261230070000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Telediario</title>
   </programme>
-  <programme start="20261226153000 -0600" stop="20261226160000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Catadores</title>
+  <programme start="20261230070000 -0600" stop="20261230090000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Café TV</title>
   </programme>
-  <programme start="20261226160000 -0600" stop="20261226170000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Tv Médica</title>
+  <programme start="20261230090000 -0600" stop="20261230100000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Rodando Ecuador</title>
   </programme>
-  <programme start="20261226170000 -0600" stop="20261226173000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Educación financiera</title>
+  <programme start="20261230100000 -0600" stop="20261230110000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Infantiles</title>
   </programme>
-  <programme start="20261226173000 -0600" stop="20261226180000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Ecuador sobre ruedas</title>
+  <programme start="20261230110000 -0600" stop="20261230113000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Próxima parada</title>
   </programme>
-  <programme start="20261226180000 -0600" stop="20261226190000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">War super estrellas del ring</title>
+  <programme start="20261230113000 -0600" stop="20261230120000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Hola,¿qué hace?</title>
   </programme>
-  <programme start="20261226190000 -0600" stop="20261226200000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Puro Teatro</title>
+  <programme start="20261230120000 -0600" stop="20261230130000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Telediario</title>
   </programme>
-  <programme start="20261226200000 -0600" stop="20261226210000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Cada vida importa</title>
+  <programme start="20261230130000 -0600" stop="20261230135000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Fanático</title>
   </programme>
-  <programme start="20261226210000 -0600" stop="20261226213000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">El reportero</title>
+  <programme start="20261230135000 -0600" stop="20261230140000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Tierra y Mar</title>
   </programme>
-  <programme start="20261226213000 -0600" stop="20261226223000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Memorias</title>
+  <programme start="20261230140000 -0600" stop="20261230150000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Educa</title>
   </programme>
-  <programme start="20261226223000 -0600" stop="20261226230000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">RPM</title>
+  <programme start="20261230150000 -0600" stop="20261230153000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Infantiles</title>
   </programme>
-  <programme start="20261226230000 -0600" stop="20261227050000 -0600" channel="Canal.Gamavisión.ec">
-    <title lang="es">Programación</title>
+  <programme start="20261230153000 -0600" stop="20261230173000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Café TV</title>
+  </programme>
+  <programme start="20261230173000 -0600" stop="20261230180000 -0600" channel="Canal.Ecuador.TV.ec">
+    <title lang="es">Fanático</title>
   </programme>
   <programme start="20261227050000 -0600" stop="20261227053000 -0600" channel="Canal.Gamavisión.ec">
     <title lang="es">Pare de sufrir</title>
@@ -12908,74 +12853,65 @@
   <programme start="20261229153000 -0600" stop="20261229180000 -0600" channel="Canal.Gamavisión.ec">
     <title lang="es">Gamavisión - La revista</title>
   </programme>
-  <programme start="20261226020000 -0600" stop="20261226030000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Ecuador Multicolor</title>
+  <programme start="20261229180000 -0600" stop="20261229190000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Emprendedores - TN</title>
   </programme>
-  <programme start="20261226030000 -0600" stop="20261226040000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Educa</title>
+  <programme start="20261229190000 -0600" stop="20261229200000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Planeta futbol</title>
   </programme>
-  <programme start="20261226040000 -0600" stop="20261226050000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Añoranzas musicales</title>
+  <programme start="20261229200000 -0600" stop="20261229210000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Virgencitas Ecuador</title>
   </programme>
-  <programme start="20261226050000 -0600" stop="20261226060000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Ecuador Multicolor</title>
+  <programme start="20261229210000 -0600" stop="20261229220000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Verdades o mentiras</title>
   </programme>
-  <programme start="20261226060000 -0600" stop="20261226063000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Beyblade Burst</title>
+  <programme start="20261229220000 -0600" stop="20261229223000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Los Protagonistas</title>
   </programme>
-  <programme start="20261226063000 -0600" stop="20261226070000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">El show de la pantera rosa</title>
+  <programme start="20261229223000 -0600" stop="20261229230000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Encanto de Japón</title>
   </programme>
-  <programme start="20261226070000 -0600" stop="20261226073000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">El show de Tom y Jerry</title>
+  <programme start="20261229230000 -0600" stop="20261230050000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Programación</title>
   </programme>
-  <programme start="20261226073000 -0600" stop="20261226080000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">El show de Bugs Bunny</title>
+  <programme start="20261230050000 -0600" stop="20261230053000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Pare de sufrir</title>
   </programme>
-  <programme start="20261226080000 -0600" stop="20261226100000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Reto cuatro elementos</title>
+  <programme start="20261230053000 -0600" stop="20261230080000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Gamavisión - La revista</title>
   </programme>
-  <programme start="20261226100000 -0600" stop="20261226110000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Hombre al agua</title>
+  <programme start="20261230080000 -0600" stop="20261230090000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Ventas Mundo TV</title>
   </programme>
-  <programme start="20261226110000 -0600" stop="20261226120000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Hombre al agua</title>
+  <programme start="20261230090000 -0600" stop="20261230093000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Vidas y bebidas</title>
   </programme>
-  <programme start="20261226120000 -0600" stop="20261226130000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Policías novatos</title>
+  <programme start="20261230093000 -0600" stop="20261230100000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Con Olor a Región</title>
   </programme>
-  <programme start="20261226130000 -0600" stop="20261226140000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Hudson &amp; Rex</title>
+  <programme start="20261230100000 -0600" stop="20261230110000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">La cocina de mi abuela</title>
   </programme>
-  <programme start="20261226140000 -0600" stop="20261226150000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Los hombres de Paco</title>
+  <programme start="20261230110000 -0600" stop="20261230120000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Quienes mandan aquí</title>
   </programme>
-  <programme start="20261226150000 -0600" stop="20261226160000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Cuando los ángeles caen</title>
+  <programme start="20261230120000 -0600" stop="20261230123000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Gamanoticias - Emisión central</title>
   </programme>
-  <programme start="20261226160000 -0600" stop="20261226170000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">María, la del barrio</title>
+  <programme start="20261230123000 -0600" stop="20261230130000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Los Protagonistas</title>
   </programme>
-  <programme start="20261226170000 -0600" stop="20261226180000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">María, la del barrio</title>
+  <programme start="20261230130000 -0600" stop="20261230140000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Tv Médica</title>
   </programme>
-  <programme start="20261226180000 -0600" stop="20261226190000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Caso Cerrado</title>
+  <programme start="20261230140000 -0600" stop="20261230143000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Guardianes de la Salud</title>
   </programme>
-  <programme start="20261226190000 -0600" stop="20261226200000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Caso Cerrado</title>
+  <programme start="20261230143000 -0600" stop="20261230153000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Puro Teatro</title>
   </programme>
-  <programme start="20261226200000 -0600" stop="20261226210000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">La Rosa de Guadalupe</title>
-  </programme>
-  <programme start="20261226210000 -0600" stop="20261226230000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Lucha Libre TNA Impact</title>
-  </programme>
-  <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">El transportador</title>
-  </programme>
-  <programme start="20261227000000 -0600" stop="20261227020000 -0600" channel="Canal.RTS.ec">
-    <title lang="es">Lucha libre</title>
+  <programme start="20261230153000 -0600" stop="20261230180000 -0600" channel="Canal.Gamavisión.ec">
+    <title lang="es">Gamavisión - La revista</title>
   </programme>
   <programme start="20261227020000 -0600" stop="20261227030000 -0600" channel="Canal.RTS.ec">
     <title lang="es">Ecuador Multicolor</title>
@@ -13201,95 +13137,96 @@
   <programme start="20261229170000 -0600" stop="20261229180000 -0600" channel="Canal.RTS.ec">
     <title lang="es">Esposa por obligación</title>
   </programme>
-  <programme start="20261226010000 -0600" stop="20261226021500 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Soy el mejor</title>
+  <programme start="20261229180000 -0600" stop="20261229200000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Combate</title>
   </programme>
-  <programme start="20261226021500 -0600" stop="20261226023000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Hechizada</title>
+  <programme start="20261229200000 -0600" stop="20261229210000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Corazón abandonado</title>
   </programme>
-  <programme start="20261226023000 -0600" stop="20261226030000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Mi Bella Genio</title>
+  <programme start="20261229210000 -0600" stop="20261229220000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">La noticia</title>
   </programme>
-  <programme start="20261226030000 -0600" stop="20261226033000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Mi Bella Genio</title>
+  <programme start="20261229220000 -0600" stop="20261229223000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Copa</title>
   </programme>
-  <programme start="20261226033000 -0600" stop="20261226040000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Hechizada</title>
+  <programme start="20261229223000 -0600" stop="20261229230000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Nueva novia</title>
   </programme>
-  <programme start="20261226040000 -0600" stop="20261226053000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">El Noticiero - 3ra emisión</title>
+  <programme start="20261229230000 -0600" stop="20261230000000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Fear the Walking Dead</title>
+    <desc lang="es">Ambientada en Los Ángeles al comienzo del apocalipsis zombi. Nos transporta a una época en la que el mundo estaba cambiando rápidamente por razones desconocidas, cuando la vida, tal como la conocían todos, dio un vuelco y se alteró de maneras que nadie podría haber imaginado.</desc>
+    <credits>
+      <actor>Kim Dickens</actor>
+      <actor>Cliff Curtis</actor>
+      <actor>Frank Dillane</actor>
+      <actor>Alycia Debnam-Carey</actor>
+      <actor>Elizabeth Rodríguez</actor>
+      <actor>Mercedes Mason</actor>
+      <actor>Lorenzo James Henrie</actor>
+      <writer>Robert Kirkman</writer>
+      <writer>Dave Erickson</writer>
+      <producer>Bill Johnson</producer>
+      <producer>Avram Butch Kaplan</producer>
+      <composer>Atticus Ross</composer>
+    </credits>
+    <date>2015</date>
+    <category lang="es">Drama</category>
+    <category lang="es">Terror</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/fear_the_walking_dead.jpg" />
+    <rating system="MX">
+      <value>TV-MA</value>
+    </rating>
   </programme>
-  <programme start="20261226053000 -0600" stop="20261226060000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Hechizada</title>
+  <programme start="20261230000000 -0600" stop="20261230020000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Lucha libre</title>
   </programme>
-  <programme start="20261226060000 -0600" stop="20261226063000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Mi Bella Genio</title>
+  <programme start="20261230020000 -0600" stop="20261230030000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Ecuador Multicolor</title>
   </programme>
-  <programme start="20261226063000 -0600" stop="20261226064500 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230030000 -0600" stop="20261230040000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Educa</title>
   </programme>
-  <programme start="20261226064500 -0600" stop="20261226070000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230040000 -0600" stop="20261230050000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">La noticia</title>
   </programme>
-  <programme start="20261226070000 -0600" stop="20261226071500 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230050000 -0600" stop="20261230060000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">El despertar de La Noticia</title>
   </programme>
-  <programme start="20261226071500 -0600" stop="20261226073000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230060000 -0600" stop="20261230070000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">La noticia</title>
   </programme>
-  <programme start="20261226073000 -0600" stop="20261226074500 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230070000 -0600" stop="20261230083000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">La noticia en la comunidad</title>
   </programme>
-  <programme start="20261226074500 -0600" stop="20261226080000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230083000 -0600" stop="20261230100000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Noticias de la mañana</title>
   </programme>
-  <programme start="20261226080000 -0600" stop="20261226081500 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230100000 -0600" stop="20261230110000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Mujer, casos de la vida real</title>
   </programme>
-  <programme start="20261226081500 -0600" stop="20261226083000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230110000 -0600" stop="20261230120000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Elif</title>
   </programme>
-  <programme start="20261226083000 -0600" stop="20261226084500 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230120000 -0600" stop="20261230130000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">La Rosa de Guadalupe</title>
   </programme>
-  <programme start="20261226084500 -0600" stop="20261226090000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Ventas Mundo TV</title>
+  <programme start="20261230130000 -0600" stop="20261230140000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">La Rosa de Guadalupe</title>
   </programme>
-  <programme start="20261226090000 -0600" stop="20261226123000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">A confirmar</title>
+  <programme start="20261230140000 -0600" stop="20261230150000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Legado de Amor</title>
   </programme>
-  <programme start="20261226123000 -0600" stop="20261226130000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Mi Bella Genio</title>
+  <programme start="20261230150000 -0600" stop="20261230160000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Cuando los ángeles caen</title>
   </programme>
-  <programme start="20261226130000 -0600" stop="20261226133000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Hechizada</title>
+  <programme start="20261230160000 -0600" stop="20261230170000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Caso Cerrado</title>
   </programme>
-  <programme start="20261226133000 -0600" stop="20261226140000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Hechizada</title>
-  </programme>
-  <programme start="20261226140000 -0600" stop="20261226180000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">A confirmar</title>
-  </programme>
-  <programme start="20261226180000 -0600" stop="20261226190000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Alerta roja</title>
-  </programme>
-  <programme start="20261226190000 -0600" stop="20261226200000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Impacto semanal</title>
-  </programme>
-  <programme start="20261226200000 -0600" stop="20261226220000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">A confirmar</title>
-  </programme>
-  <programme start="20261226220000 -0600" stop="20261226223000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Hechizada</title>
-  </programme>
-  <programme start="20261226223000 -0600" stop="20261226230000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Mi Bella Genio</title>
-  </programme>
-  <programme start="20261226230000 -0600" stop="20261227000000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Destino roto</title>
-  </programme>
-  <programme start="20261227000000 -0600" stop="20261227013000 -0600" channel="Canal.TC.Televisión.ec">
-    <title lang="es">Soy el mejor</title>
+  <programme start="20261230170000 -0600" stop="20261230180000 -0600" channel="Canal.RTS.ec">
+    <title lang="es">Esposa por obligación</title>
   </programme>
   <programme start="20261227013000 -0600" stop="20261227040000 -0600" channel="Canal.TC.Televisión.ec">
     <title lang="es">A confirmar</title>
@@ -13495,277 +13432,71 @@
   <programme start="20261229163000 -0600" stop="20261229180000 -0600" channel="Canal.TC.Televisión.ec">
     <title lang="es">Soy el mejor</title>
   </programme>
-  <programme start="20261226001000 -0600" stop="20261226010000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Chicago Fire</title>
-    <sub-title lang="es">Treinta por ciento prestidigitación</sub-title>
-    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
-    <credits>
-      <actor>Jesse Spencer</actor>
-      <actor>Taylor Kinney</actor>
-      <actor>Monica Raymund</actor>
-      <actor>Lauren German</actor>
-      <actor>Charlie Barnett</actor>
-      <actor>David Eigenberg</actor>
-      <actor>Teri Reeves</actor>
-      <actor>Eamonn Walker</actor>
-      <writer>Derek Haas</writer>
-      <writer>Michael Brandt</writer>
-      <producer>John L. Roman</producer>
-      <producer>Todd Arnow</producer>
-    </credits>
-    <date>2012</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+  <programme start="20261229180000 -0600" stop="20261229200000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">El Noticiero III</title>
   </programme>
-  <programme start="20261226010000 -0600" stop="20261226015000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Chicago Fire</title>
-    <sub-title lang="es">Esto no es caridad</sub-title>
-    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
-    <credits>
-      <actor>Jesse Spencer</actor>
-      <actor>Taylor Kinney</actor>
-      <actor>Monica Raymund</actor>
-      <actor>Lauren German</actor>
-      <actor>Charlie Barnett</actor>
-      <actor>David Eigenberg</actor>
-      <actor>Teri Reeves</actor>
-      <actor>Eamonn Walker</actor>
-      <writer>Derek Haas</writer>
-      <writer>Michael Brandt</writer>
-      <producer>John L. Roman</producer>
-      <producer>Todd Arnow</producer>
-    </credits>
-    <date>2012</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+  <programme start="20261229200000 -0600" stop="20261229210000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Luz de luna</title>
   </programme>
-  <programme start="20261226015000 -0600" stop="20261226024000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Chicago Fire</title>
-    <sub-title lang="es">Una mezcla explosiva</sub-title>
-    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
-    <credits>
-      <actor>Jesse Spencer</actor>
-      <actor>Taylor Kinney</actor>
-      <actor>Monica Raymund</actor>
-      <actor>Lauren German</actor>
-      <actor>Charlie Barnett</actor>
-      <actor>David Eigenberg</actor>
-      <actor>Teri Reeves</actor>
-      <actor>Eamonn Walker</actor>
-      <writer>Derek Haas</writer>
-      <writer>Michael Brandt</writer>
-      <producer>John L. Roman</producer>
-      <producer>Todd Arnow</producer>
-    </credits>
-    <date>2012</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+  <programme start="20261229210000 -0600" stop="20261229220000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">El último verano</title>
   </programme>
-  <programme start="20261226024000 -0600" stop="20261226033000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Chicago Fire</title>
-    <sub-title lang="es">Todas las pruebas</sub-title>
-    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
-    <credits>
-      <actor>Jesse Spencer</actor>
-      <actor>Taylor Kinney</actor>
-      <actor>Monica Raymund</actor>
-      <actor>Lauren German</actor>
-      <actor>Charlie Barnett</actor>
-      <actor>David Eigenberg</actor>
-      <actor>Teri Reeves</actor>
-      <actor>Eamonn Walker</actor>
-      <writer>Derek Haas</writer>
-      <writer>Michael Brandt</writer>
-      <producer>John L. Roman</producer>
-      <producer>Todd Arnow</producer>
-    </credits>
-    <date>2012</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+  <programme start="20261229220000 -0600" stop="20261229230000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Alerta roja</title>
   </programme>
-  <programme start="20261226033000 -0600" stop="20261226041500 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Chicago Fire</title>
-    <sub-title lang="es">Lo que te define</sub-title>
-    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
-    <credits>
-      <actor>Jesse Spencer</actor>
-      <actor>Taylor Kinney</actor>
-      <actor>Monica Raymund</actor>
-      <actor>Lauren German</actor>
-      <actor>Charlie Barnett</actor>
-      <actor>David Eigenberg</actor>
-      <actor>Teri Reeves</actor>
-      <actor>Eamonn Walker</actor>
-      <writer>Derek Haas</writer>
-      <writer>Michael Brandt</writer>
-      <producer>John L. Roman</producer>
-      <producer>Todd Arnow</producer>
-    </credits>
-    <date>2012</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+  <programme start="20261229230000 -0600" stop="20261230000000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Destino roto</title>
   </programme>
-  <programme start="20261226041500 -0600" stop="20261226050000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Chicago Fire</title>
-    <sub-title lang="es">La solución de todas las cosas</sub-title>
-    <desc lang="es">Estados Unidos. Para los bomberos, el escuadrón de rescate y los paramédicos de Chicago Firehouse 51, ninguna ocupación es más estresante o peligrosa, pero tan gratificante y estimulante. Estos valientes hombres y mujeres se encuentran entre la élite que se arroja de cabeza al peligro cuando todos los demás corren hacia otro lado y cuyas acciones marcan la diferencia entre la vida y la muerte. La presión para desempeñarse en un nivel tan alto tiene una manera de cobrar un precio personal, a veces haciendo que los miembros del equipo de Camión y el Escuadrón de Rescate especialmente entrenados compitan entre sí. A pesar de las diferencias, está es una familia extensa, y cuando es "hora de irse", todos dentro de Firehouse 51 no conocen otra manera que poner todo en juego el uno para el otro cuando una tragedia reclama una propia, hay mucho sentimiento de culpa todos se sienten culpables. El teniente Matthew Casey (Jesse Spencer), a cargo del camión, trata de seguir adelante, pero choca con el tenaz teniente Kelly Severide (Taylor Kinney) del escuadrón de rescate – y cada culpa al otro por su miembro del equipo caído. Sumándose a la confusión, Casey, sin el conocimiento de sus colegas, se encuentra en medio de la separación de Hellie (Teri Reeves). La estación de bomberos también incluye al jefe del batallón Wallace Boden (Eamonn Walker), bombero de bomberos que enfrenta decisiones personales importantes, las paramédicos Gabriela Dawson (Monica Raymund) y Leslie Shay (Lauren German), que comparten un estrecho vínculo y se unen para enfrentar algunas de las situaciones más desgarradoras imaginables, Peter Mills (Charlie Barnett), un graduado de la academia que es la última generación en una familia de los bomberos, y Christopher (David Eigenberg), un veterano experimentado que pierde su hogar por la ejecución hipotecaria y ahora debe desarraigar a su familia para mudarse con sus suegros.</desc>
-    <credits>
-      <actor>Jesse Spencer</actor>
-      <actor>Taylor Kinney</actor>
-      <actor>Monica Raymund</actor>
-      <actor>Lauren German</actor>
-      <actor>Charlie Barnett</actor>
-      <actor>David Eigenberg</actor>
-      <actor>Teri Reeves</actor>
-      <actor>Eamonn Walker</actor>
-      <writer>Derek Haas</writer>
-      <writer>Michael Brandt</writer>
-      <producer>John L. Roman</producer>
-      <producer>Todd Arnow</producer>
-    </credits>
-    <date>2012</date>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Serie</category>
-    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg" />
-    <rating system="MX">
-      <value>TV-14</value>
-    </rating>
-    <star-rating system="MX">
-      <value>8.0</value>
-    </star-rating>
+  <programme start="20261230000000 -0600" stop="20261230003000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Hechizada</title>
   </programme>
-  <programme start="20261226050000 -0600" stop="20261226055000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Siempre hay una trampa</sub-title>
+  <programme start="20261230003000 -0600" stop="20261230010000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Mi Bella Genio</title>
   </programme>
-  <programme start="20261226055000 -0600" stop="20261226064000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Dentro de estos muros</sub-title>
+  <programme start="20261230010000 -0600" stop="20261230023000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Soy el mejor</title>
   </programme>
-  <programme start="20261226064000 -0600" stop="20261226073000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Tú eliges</sub-title>
+  <programme start="20261230023000 -0600" stop="20261230033000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Educa</title>
   </programme>
-  <programme start="20261226073000 -0600" stop="20261226082000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Arréglalo</sub-title>
+  <programme start="20261230033000 -0600" stop="20261230040000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Hechizada</title>
   </programme>
-  <programme start="20261226082000 -0600" stop="20261226091000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">La zambullida</sub-title>
+  <programme start="20261230040000 -0600" stop="20261230041500 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Hechizada</title>
   </programme>
-  <programme start="20261226091000 -0600" stop="20261226100000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">No se trataba de hockey</sub-title>
+  <programme start="20261230041500 -0600" stop="20261230042000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Mi Bella Genio</title>
   </programme>
-  <programme start="20261226100000 -0600" stop="20261226105000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Lo que vi</sub-title>
+  <programme start="20261230042000 -0600" stop="20261230044000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Archivos del destino</title>
   </programme>
-  <programme start="20261226105000 -0600" stop="20261226114000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Delito en él</sub-title>
+  <programme start="20261230044000 -0600" stop="20261230060000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">DespierTC</title>
   </programme>
-  <programme start="20261226114000 -0600" stop="20261226123000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Mover una pared</sub-title>
+  <programme start="20261230060000 -0600" stop="20261230080000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">El noticiero - 1era emisión</title>
   </programme>
-  <programme start="20261226123000 -0600" stop="20261226132000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">La mala suerte no existe</sub-title>
+  <programme start="20261230080000 -0600" stop="20261230090000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Entre ellas</title>
   </programme>
-  <programme start="20261226132000 -0600" stop="20261226141000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Hasta que mejore el tiempo</sub-title>
+  <programme start="20261230090000 -0600" stop="20261230110000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">De casa en casa</title>
   </programme>
-  <programme start="20261226141000 -0600" stop="20261226150000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Intentarlo lo más posible</sub-title>
+  <programme start="20261230110000 -0600" stop="20261230130000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">El Noticiero - 2da. emisión</title>
   </programme>
-  <programme start="20261226150000 -0600" stop="20261226155000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">La ballena blanca</sub-title>
+  <programme start="20261230130000 -0600" stop="20261230140000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Después de el noticiero</title>
   </programme>
-  <programme start="20261226155000 -0600" stop="20261226164000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">No te abandonaré</sub-title>
+  <programme start="20261230140000 -0600" stop="20261230151500 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Dulce mentira</title>
   </programme>
-  <programme start="20261226164000 -0600" stop="20261226173000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Tierra sagrada</sub-title>
+  <programme start="20261230151500 -0600" stop="20261230163000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Perfume de traición</title>
   </programme>
-  <programme start="20261226173000 -0600" stop="20261226182000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Un verdadero disparo en el brazo</sub-title>
-  </programme>
-  <programme start="20261226182000 -0600" stop="20261226191000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Tierras baldías</sub-title>
-  </programme>
-  <programme start="20261226191000 -0600" stop="20261226200000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Infección - Parte 1</sub-title>
-  </programme>
-  <programme start="20261226200000 -0600" stop="20261226205000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Abrocharse los cinturones</sub-title>
-  </programme>
-  <programme start="20261226205000 -0600" stop="20261226214000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Qué fue lo que pasó</sub-title>
-  </programme>
-  <programme start="20261226214000 -0600" stop="20261226223000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Bienvenidos a Ciudad Loca</sub-title>
-  </programme>
-  <programme start="20261226223000 -0600" stop="20261226232000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">Ver es creer</sub-title>
-  </programme>
-  <programme start="20261226232000 -0600" stop="20261227001000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
-    <title lang="es">Maratón Chicago Fire</title>
-    <sub-title lang="es">La magia de ser amigos</sub-title>
+  <programme start="20261230163000 -0600" stop="20261230180000 -0600" channel="Canal.TC.Televisión.ec">
+    <title lang="es">Soy el mejor</title>
   </programme>
   <programme start="20261227001000 -0600" stop="20261227010000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
     <title lang="es">Chicago Fire</title>
@@ -14732,6 +14463,962 @@
   <programme start="20261228173000 -0600" stop="20261228182000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
     <title lang="es">Chicago PD</title>
     <sub-title lang="es">Llámalo hache</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261228182000 -0600" stop="20261228191000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Dame los cigarrillos</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261228191000 -0600" stop="20261228200000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">El puesto de control</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261228200000 -0600" stop="20261228205000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Pollos, dinamita, motosierra</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261228205000 -0600" stop="20261228214000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Una mujer honesta</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261228214000 -0600" stop="20261228223000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">El baile de la prisión</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261228223000 -0600" stop="20261228232000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Maratón Chicago P.D.</title>
+    <sub-title lang="es">Tendrán que pasar por mí</sub-title>
+  </programme>
+  <programme start="20261228232000 -0600" stop="20261229001000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">La misión del año</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229001000 -0600" stop="20261229010000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Llamado a la muerte</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229010000 -0600" stop="20261229015000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">No debería haber estado sola</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229015000 -0600" stop="20261229024000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Ya no trabajamos juntos</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229024000 -0600" stop="20261229033000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Disco Bob</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229033000 -0600" stop="20261229041500 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Un pequeño complejo de Diablo</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229041500 -0600" stop="20261229050000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">La mamá de Erin</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229050000 -0600" stop="20261229055000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Qué se debe hacer</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229055000 -0600" stop="20261229064000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Lo que te lleva al límite</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229064000 -0600" stop="20261229073000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Pronuncia su verdadero nombre</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229073000 -0600" stop="20261229082000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Volver a estar a mano</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229082000 -0600" stop="20261229091000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Dios, oro y gloria</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229091000 -0600" stop="20261229100000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">La cantidad de ratas</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229100000 -0600" stop="20261229105000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Esa es mi chica</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229105000 -0600" stop="20261229114000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Alejar el dolor</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229114000 -0600" stop="20261229123000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Nacido en malas noticias</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229123000 -0600" stop="20261229132000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">La vida es fluida</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229132000 -0600" stop="20261229141000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Narrador nato</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229141000 -0600" stop="20261229150000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Violencia física</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229150000 -0600" stop="20261229155000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Deudas del pasado</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229155000 -0600" stop="20261229164000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Meterse a la cama</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229164000 -0600" stop="20261229173000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Nunca sabrás quién es quién</sub-title>
+    <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
+    <credits>
+      <director>Derek Haas</director>
+      <director>Michael Brandt</director>
+      <actor>Jason Beghe</actor>
+      <actor>Jon Seda</actor>
+      <actor>Sophia Bush</actor>
+      <actor>Jesse Lee Soffer</actor>
+      <actor>Patrick Flueger</actor>
+      <actor>Marina Squerciati</actor>
+      <actor>LaRoyce Hawkins</actor>
+      <actor>Archie Kao</actor>
+      <writer>Dick Wolf</writer>
+      <writer>Matt Olmstead</writer>
+      <producer>Terry Miller</producer>
+      <producer>Jamie Pachino</producer>
+    </credits>
+    <date>2014</date>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Serie</category>
+    <icon src="https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_p_d.jpg" />
+    <rating system="MX">
+      <value>TV-14</value>
+    </rating>
+    <star-rating system="MX">
+      <value>8.0</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229173000 -0600" stop="20261229182000 -0600" channel="Canal.Universal.TV.(Ecuador).ec">
+    <title lang="es">Chicago PD</title>
+    <sub-title lang="es">Un chico muerto, una notebook y un montón de quizá</sub-title>
     <desc lang="es">Los hombres y mujeres del Distrito 21 del Departamento de Policía de Chicago que pusieron todo en línea para servir y proteger su comunidad. El Distrito 21 está formado por dos grupos claramente diferentes: policías uniformados que patrullan las calles y se enfrentan cara a cara con los crímenes callejeros de la ciudad y la Unidad de Inteligencia que combate los principales delitos de la ciudad: crimen organizado, narcotráfico, asesinatos de alto perfil y más allá de los muros del barrio, a menudo teniendo un costo emocional en la vida personal de estos hombres y mujeres.</desc>
     <credits>
       <director>Derek Haas</director>
@@ -54572,311 +55259,7 @@
     <icon src="https://cdn.tvpassport.com/image/show/960x540/v2/p14524666_i_h10_ac.jpg" />
     <previously-shown />
   </programme>
-<programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Buenas noticias</title>
-    <desc lang="es">La información más importante para el ámbito educacional.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Ciencia y tecnología 5.°</title>
-    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Ecoexploradores</title>
-    <desc lang="es">Un programa lleno de aventuras, retos y descubrimientos para conocer y cuidar el planeta.</desc>
-    <date>2025</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Identidad en movimiento</title>
-    <desc lang="es">Programa que da a conocer las danzas más representativas del estado de Guanajuato, a través de un viaje lleno de historia, color y tradición.</desc>
-    <date>2020</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227020000 +0000" stop="20261227023000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Educar+</title>
-    <desc lang="es">Un niño interesado en temas relacionados con la cultura, educación, ciencia y entretenimiento acude a un especialista quien resuelve todas sus consultas.</desc>
-    <date>2023</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Leer para contarla</title>
-    <desc lang="es">Las mejores historias de la literatura en un concepto fresco, juvenil y divertido.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Voces femeninas</title>
-    <desc lang="es">Un espacio que reúne las voces femeninas más representativas en la música latina.</desc>
-    <date>2015</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">NCCEdición salud</title>
-    <desc lang="es">Una versión especializada en salud del Noticiero científico y cultural Iberoamericano NCC, que busca difundir la ciencia y la tecnología médica en todo Latinoamérica.</desc>
-    <date>2021</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Documentales ATEI</title>
-    <desc lang="es">Reportajes sobre danza, escultura, teatro, pintura y otras expresiones en las calles de Colombia.</desc>
-    <date>2005</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227060000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Medikids</title>
-    <desc lang="es">Se abordan temas relativos a la medicina con una perspectiva para niños.</desc>
-    <date>2021</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">La Chunchetería</title>
-    <desc lang="es">Un programa con diferentes actividades entretenidas para los niños.</desc>
-    <date>2022</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227070000 +0000" stop="20261227073000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Educar+</title>
-    <desc lang="es">Un niño interesado en temas relacionados con la cultura, educación, ciencia y entretenimiento acude a un especialista quien resuelve todas sus consultas.</desc>
-    <date>2023</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227073000 +0000" stop="20261227080000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Leer para contarla</title>
-    <desc lang="es">Las mejores historias de la literatura en un concepto fresco, juvenil y divertido.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227080000 +0000" stop="20261227090000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Déjame que te cuenteÓpera</title>
-    <desc lang="es">Un espacio destinado al arte de la comedia musical.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227090000 +0000" stop="20261227090500 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Dexy y Lex</title>
-    <date>2026</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227090500 +0000" stop="20261227091500 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Betito</title>
-    <desc lang="es">Betito es un niño de cabello rojo que comparte sus aventuras con los más pequeños, vive fascinantes experiencias que le permiten aprender y seguir creciendo.</desc>
-    <date>2023</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227091500 +0000" stop="20261227093000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">El mundo de Fredo Fox</title>
-    <desc lang="es">Fredo recorre el mundo en busca de personas que ayudan a mejorar la vida de los demás.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Colombiar</title>
-    <desc lang="es">Una mirada real a los mejores y más imperdibles sitios de Colombia.</desc>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Ecoexploradores</title>
-    <desc lang="es">Un programa lleno de aventuras, retos y descubrimientos para conocer y cuidar el planeta.</desc>
-    <date>2025</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Somos mujeres y hacemos ciencia en Perú</title>
-    <desc lang="es">Espacio de apoyo para que las nuevas generaciones de niñas estudien una carrera STEM teniendo a mujeres científicas como inspiración.</desc>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Medikids</title>
-    <desc lang="es">Se abordan temas relativos a la medicina con una perspectiva para niños.</desc>
-    <date>2021</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">La Chunchetería</title>
-    <desc lang="es">Un programa con diferentes actividades entretenidas para los niños.</desc>
-    <date>2022</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Educar+</title>
-    <desc lang="es">Un niño interesado en temas relacionados con la cultura, educación, ciencia y entretenimiento acude a un especialista quien resuelve todas sus consultas.</desc>
-    <date>2023</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Leer para contarla</title>
-    <desc lang="es">Las mejores historias de la literatura en un concepto fresco, juvenil y divertido.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Déjame que te cuenteÓpera</title>
-    <desc lang="es">Un espacio destinado al arte de la comedia musical.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227150000 +0000" stop="20261227150500 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Dexy y Lex</title>
-    <date>2026</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227150500 +0000" stop="20261227151500 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Betito</title>
-    <desc lang="es">Betito es un niño de cabello rojo que comparte sus aventuras con los más pequeños, vive fascinantes experiencias que le permiten aprender y seguir creciendo.</desc>
-    <date>2023</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227151500 +0000" stop="20261227153000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">El mundo de Fredo Fox</title>
-    <desc lang="es">Fredo recorre el mundo en busca de personas que ayudan a mejorar la vida de los demás.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Colombiar</title>
-    <desc lang="es">Una mirada real a los mejores y más imperdibles sitios de Colombia.</desc>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Ecoexploradores</title>
-    <desc lang="es">Un programa lleno de aventuras, retos y descubrimientos para conocer y cuidar el planeta.</desc>
-    <date>2025</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Somos mujeres y hacemos ciencia en Perú</title>
-    <desc lang="es">Espacio de apoyo para que las nuevas generaciones de niñas estudien una carrera STEM teniendo a mujeres científicas como inspiración.</desc>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Buenas noticias</title>
-    <desc lang="es">La información más importante para el ámbito educacional.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">El sabor de mi tierra</title>
-    <desc lang="es">Acompañado del diario de su abuela, un nieto revive los primeros viajes de esta y su historia, y da fe de cómo los espíritus de cocineras y cocineros que marcaron su camino se manifestaron en su casa antes de que muriera.</desc>
-    <date>2017</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227183000 +0000" stop="20261227190000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Dulce o salado</title>
-    <desc lang="es">Prepárate para un viaje de sabor que despierta todos los sentidos. Dos platillos luchan entre sí, uno dulce y otro salado, presentando la comida tradicional del Estado de Guanajuato.</desc>
-    <date>2025</date>
-    <rating system="MJColombia">
-      <value>TE</value>
-    </rating>
-  </programme>
-  <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Matemáticas 1</title>
-    <desc lang="es">Clases educativas de matemáticas para estudiantes del primer año de secundaria.</desc>
-    <date>2024</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Ciencias Sociales 2°</title>
-    <desc lang="es">Espacio de aprendizaje sobre las Ciencias Sociales.</desc>
-    <date>2023</date>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Matemáticas 3.°</title>
-    <desc lang="es">Un espacio para restar aburrimiento, sumar aprendizaje y diversión mientras se aprende y refuerzan conocimientos sobre las matemáticas.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Ciencia y tecnología 3.°</title>
-    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Historia, geografía y economía 4.°</title>
-    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261227213000 +0000" stop="20261228000000 +0000" channel="USMP.TV.(USMP.TV).pe">
-    <title lang="es">Ciencia y tecnología 4.°</title>
-    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
-    <rating system="MJColombia">
-      <value>+14</value>
-    </rating>
-  </programme>
-  <programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="USMP.TV.(USMP.TV).pe">
+<programme start="20261228000000 +0000" stop="20261228003000 +0000" channel="USMP.TV.(USMP.TV).pe">
     <title lang="es">Buenas noticias</title>
     <desc lang="es">La información más importante para el ámbito educacional.</desc>
     <rating system="MJColombia">
@@ -56030,6 +56413,402 @@
     <title lang="es">La ciencia nos cambió</title>
     <desc lang="es">Un espacio donde una experta habla de los descubrimientos científicos más importantes en la historia.</desc>
     <date>2018</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 5.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261230230000 +0000" stop="20261230231000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">A la salida</title>
+    <desc lang="es">Un espacio con los mejores consejos para mejorar la experiencia en la escuela.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261230231000 +0000" stop="20261230234000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Abc mediático</title>
+    <desc lang="es">Espacio dedicado a la alfabetización mediática e informacional.</desc>
+    <date>2023</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261230234000 +0000" stop="20261231001000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Laboratic</title>
+    <desc lang="es">El profesor Geekberto es un amante y apasionado de todo lo relacionado con las tecnologías de la comunicación y la información. Él comparte todos sus conocimientos, secretos y consejos.</desc>
+    <date>2021</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231001000 +0000" stop="20261231004000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 1.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231004000 +0000" stop="20261231011000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Los chicos opinan</title>
+    <desc lang="es">Se visitan distintos colegios para conocer la opinión de los alumnos con respecto a diferentes temáticas.</desc>
+    <date>2020</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231011000 +0000" stop="20261231014000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 1.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231014000 +0000" stop="20261231021000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 3.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231021000 +0000" stop="20261231024000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historia, geografía y economía 3.°</title>
+    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231024000 +0000" stop="20261231025000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Matemáticas 4.°</title>
+    <desc lang="es">Un espacio para restar aburrimiento, sumar aprendizaje y diversión mientras se aprende y refuerzan conocimientos sobre las matemáticas.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231025000 +0000" stop="20261231031000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Matemáticas 4.°</title>
+    <desc lang="es">Un espacio para restar aburrimiento, sumar aprendizaje y diversión mientras se aprende y refuerzan conocimientos sobre las matemáticas.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231031000 +0000" stop="20261231034000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 4.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231034000 +0000" stop="20261231035000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">La ciencia nos cambió</title>
+    <desc lang="es">Un espacio donde una experta habla de los descubrimientos científicos más importantes en la historia.</desc>
+    <date>2018</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231035000 +0000" stop="20261231040000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 5.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231042000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 5.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231042000 +0000" stop="20261231043000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">A la salida</title>
+    <desc lang="es">Un espacio con los mejores consejos para mejorar la experiencia en la escuela.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+    <desc lang="es">Noticiero que divulga, fomenta e interpreta las actividades científicas y culturales en el mundo, y fortalece la cooperación y comunicación entre los distintos pueblos de Iberoamérica.</desc>
+    <date>2017</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+    <desc lang="es">Noticiero que divulga, fomenta e interpreta las actividades científicas y culturales en el mundo, y fortalece la cooperación y comunicación entre los distintos pueblos de Iberoamérica.</desc>
+    <date>2017</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Desde el zoológico</title>
+    <desc lang="es">Una visita al Zoológico Guadalajara, donde se presentan las labores diarias, los feroces animales, las temidas criaturas y las adorables especies del mundo animal.</desc>
+    <date>2011</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Leer para contarla</title>
+    <desc lang="es">Las mejores historias de la literatura en un concepto fresco, juvenil y divertido.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Laboratic</title>
+    <desc lang="es">El profesor Geekberto es un amante y apasionado de todo lo relacionado con las tecnologías de la comunicación y la información. Él comparte todos sus conocimientos, secretos y consejos.</desc>
+    <date>2021</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 1.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231073000 +0000" stop="20261231080000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Los chicos opinan</title>
+    <desc lang="es">Se visitan distintos colegios para conocer la opinión de los alumnos con respecto a diferentes temáticas.</desc>
+    <date>2020</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 1.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 3.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historia, geografía y economía 3.°</title>
+    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231093000 +0000" stop="20261231094000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Matemáticas 4.°</title>
+    <desc lang="es">Un espacio para restar aburrimiento, sumar aprendizaje y diversión mientras se aprende y refuerzan conocimientos sobre las matemáticas.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231094000 +0000" stop="20261231101000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 4.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231101000 +0000" stop="20261231104000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">La ciencia nos cambió</title>
+    <desc lang="es">Un espacio donde una experta habla de los descubrimientos científicos más importantes en la historia.</desc>
+    <date>2018</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231104000 +0000" stop="20261231110000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 5.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+    <desc lang="es">Noticiero que divulga, fomenta e interpreta las actividades científicas y culturales en el mundo, y fortalece la cooperación y comunicación entre los distintos pueblos de Iberoamérica.</desc>
+    <date>2017</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Prefijo-e</title>
+    <desc lang="es">Conversaciones con internautas y con expertos en tecnologías de la información y la comunicación acerca de algunas de las empresas y facetas clave de la revolución tecnológica.</desc>
+    <date>2022</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Desenredando la Pita</title>
+    <desc lang="es">Un programa de cultura general dirigido a los niños que buscan aprender sobre diversos temas.</desc>
+    <date>2021</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Desenredando la Pita</title>
+    <desc lang="es">Un programa de cultura general dirigido a los niños que buscan aprender sobre diversos temas.</desc>
+    <date>2021</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231133000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencias Sociales 2°</title>
+    <desc lang="es">Espacio de aprendizaje sobre las Ciencias Sociales.</desc>
+    <date>2023</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 3.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Matemáticas 3.°</title>
+    <desc lang="es">Un espacio para restar aburrimiento, sumar aprendizaje y diversión mientras se aprende y refuerzan conocimientos sobre las matemáticas.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historia, geografía y economía 4.°</title>
+    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 4.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Buenas noticias</title>
+    <desc lang="es">La información más importante para el ámbito educacional.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historia, geografía y economía 5.°</title>
+    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231163000 +0000" stop="20261231164000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Comunicación 5.°</title>
+    <desc lang="es">Un espacio para reforzar cursos de lenguaje, literatura y razonamiento verbal.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231164000 +0000" stop="20261231171000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Matemáticas 5.°</title>
+    <desc lang="es">Un espacio para restar aburrimiento, sumar aprendizaje y diversión mientras se aprende y refuerzan conocimientos sobre las matemáticas.</desc>
+    <rating system="MJColombia">
+      <value>TE</value>
+    </rating>
+  </programme>
+  <programme start="20261231171000 +0000" stop="20261231172000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historias para armar</title>
+    <desc lang="es">Un espacio para descubrir toda la magia detrás de las historias.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231172000 +0000" stop="20261231175000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Noticiero científico y cultural iberoamericano</title>
+    <desc lang="es">Noticiero que divulga, fomenta e interpreta las actividades científicas y culturales en el mundo, y fortalece la cooperación y comunicación entre los distintos pueblos de Iberoamérica.</desc>
+    <date>2017</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231175000 +0000" stop="20261231182000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Leer para contarla</title>
+    <desc lang="es">Las mejores historias de la literatura en un concepto fresco, juvenil y divertido.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231182000 +0000" stop="20261231185000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Desde el zoológico</title>
+    <desc lang="es">Una visita al Zoológico Guadalajara, donde se presentan las labores diarias, los feroces animales, las temidas criaturas y las adorables especies del mundo animal.</desc>
+    <date>2011</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231185000 +0000" stop="20261231192000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencias Sociales 2°</title>
+    <desc lang="es">Espacio de aprendizaje sobre las Ciencias Sociales.</desc>
+    <date>2023</date>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231192000 +0000" stop="20261231195000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 3.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231195000 +0000" stop="20261231202000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historia, geografía y economía 4.°</title>
+    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231202000 +0000" stop="20261231205000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Ciencia y tecnología 4.°</title>
+    <desc lang="es">Un espacio para reforzar sobre biología y física para ser un gran investigador.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231205000 +0000" stop="20261231212000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Buenas noticias</title>
+    <desc lang="es">La información más importante para el ámbito educacional.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231212000 +0000" stop="20261231215000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historia, geografía y economía 5.°</title>
+    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231215000 +0000" stop="20261231222000 +0000" channel="USMP.TV.(USMP.TV).pe">
+    <title lang="es">Historia, geografía y economía 5.°</title>
+    <desc lang="es">Un espacio para sorprenderse, divertirse y reforzar sobre la historia, geografía y economía.</desc>
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
