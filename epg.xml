@@ -553,11 +553,23 @@
     <icon src="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/12/15/12150416_E47C5DC7231D05B4.png" />
     <url>http://www.movistar.com.pe</url>
   </channel>
-  <channel id="CANAL.5..uy">
-    <display-name lang="es">CANAL 5</display-name>
-    <icon src="http://resources.nuevosiglo.com.uy/reportv/img/senales/475.svg" />
-    <icon src="http://resources.nuevosiglo.com.uy/reportv/img/senales/475.svg" />
-    <url>http://www.nuevosiglo.com.uy.E</url>
+  <channel id="TV.5.uy">
+    <display-name lang="es">TV 5</display-name>
+    <icon src="https://www.reportv.com.ar/buscador/img/Logos/1998262341.jpg" />
+    <icon src="https://www.reportv.com.ar/buscador/img/Logos/1998262341.jpg" />
+    <url>http://www.puntacable.com.uy</url>
+  </channel>
+  <channel id="[MONTTV].Canal.4.uy">
+    <display-name lang="en">[MONTTV] Canal 4</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s75990_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s75990_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="[VTVMUR].VTV.PLUS.uy">
+    <display-name lang="en">[VTVMUR] VTV PLUS</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s107892_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s107892_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
   </channel>
   <programme start="20261228003000 -0600" stop="20261228010000 -0600" channel="Canal.Elgourmet.ar">
     <title lang="es">Fiestas con sabor mexican</title>
@@ -66717,5 +66729,3691 @@
     <rating system="MJColombia">
       <value>+14</value>
     </rating>
+  </programme>
+  <programme start="20261228004500 -0300" stop="20261228005100 -0300" channel="TV.5.uy">
+    <title lang="es">Les indes galantes</title>
+    <desc lang="es">En el escenario de la Opéra Bastille, con tres coreógrafos, Bintou Dembélé, Igor Caruge y Brahim Rachiki, y de bailarines de krump, Clément Cogitore adapta una corta parte de ballet de las Indes galantes, de Jean-Philippe Rameau.</desc>
+    <credits>
+      <actor>Clément Cogitore</actor>
+      <actor>Philippe Martin</actor>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Cortometrajes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/10385764.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228005100 -0300" stop="20261228030900 -0300" channel="TV.5.uy">
+    <title lang="es">La traviata</title>
+    <desc lang="es">La directora escénica alemana Karin Henkel abandona el teatro por la ópera y propone una versión contemporánea y refrescante de la obra maestra de Giuseppe Verdi.</desc>
+    <credits>
+      <actor>Ruzan Mantashyan</actor>
+      <actor>Enea Scala</actor>
+      <actor>Luca Micheletti</actor>
+      <actor>Alain Hugi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Musical</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992791447.jpg" />
+    <country lang="es">Corea del Sur</country>
+  </programme>
+  <programme start="20261228030900 -0300" stop="20261228033400 -0300" channel="TV.5.uy">
+    <title lang="es">6h info</title>
+    <desc lang="es">El noticiero de las 6:00 hs (hora de Paris) propuesto por la redacción de France Télévisions.</desc>
+    <credits>
+      <actor>Djamel Mazi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/48992532.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228033400 -0300" stop="20261228060100 -0300" channel="TV.5.uy">
+    <title lang="es">L'anneau</title>
+    <title lang="xx">Episodio 2</title>
+    <credits>
+      <actor>Laurent Luyat</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992434337.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228060100 -0300" stop="20261228063000 -0300" channel="TV.5.uy">
+    <title lang="es">Le téléjournal de Radio-Canada</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada conducido por un equipo de periodistas de profesionales.</desc>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/49848222.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261228063000 -0300" stop="20261228072400 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228072400 -0300" stop="20261228075000 -0300" channel="TV.5.uy">
+    <title lang="es">Escapades en Suisse italienne</title>
+    <sub-title lang="es">Val Bregaglia</sub-title>
+    <desc lang="es">Sumérgete en el corazón de Ticino para descubrir lugares encantadores, explorar nuevos circuitos de excursiones, disfrutar de diversas actividades deportivas y de ocio y saborear productos locales excepcionales.</desc>
+    <credits>
+      <actor>Rosy Nervi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Turismo</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/52786625.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E14</episode-num>
+  </programme>
+  <programme start="20261228075000 -0300" stop="20261228085400 -0300" channel="TV.5.uy">
+    <title lang="es">Véronique Sanson aux Francofolies de La Rochelle</title>
+    <desc lang="es">Una voz que trasciende el tiempo, un piano que vibra de emociones y palabras que resuenan como confidencias.</desc>
+    <credits>
+      <actor>Julien Faustino</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entretenimientos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427427.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228085400 -0300" stop="20261228092100 -0300" channel="TV.5.uy">
+    <title lang="es">Chef pays</title>
+    <title lang="xx">Fève tonka</title>
+    <sub-title lang="es">F�ve tonka</sub-title>
+    <desc lang="es">La cocina permite construir puentes entre los territorios y compartir sus riquezas culturales A partir de un ingrediente ultramarino, un chef prepara un plato inédit para sorprender a sus comensales y al conductor Brice Laurent Dubois.</desc>
+    <credits>
+      <actor>Brice Laurent Dubois</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Cocina</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/46552601.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">E89</episode-num>
+  </programme>
+  <programme start="20261228092100 -0300" stop="20261228093000 -0300" channel="TV.5.uy">
+    <title lang="es">Outremer l'info</title>
+    <desc lang="es">Todas las novedades ultramarinas.</desc>
+    <credits>
+      <actor>Laurence Théatin</actor>
+      <actor>Kessi Weishaupt Tahi</actor>
+      <actor>Antoine Defives</actor>
+      <actor>Thierry Belmont</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/23346187.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228093000 -0300" stop="20261228100000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTBF</title>
+    <desc lang="es">Toda la actualidad internacional presentada por un grupo de profesionales de la comunicación comprometidos con información veráz y responsable.</desc>
+    <date>2013</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307689.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228100000 -0300" stop="20261228105100 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228105100 -0300" stop="20261228111300 -0300" channel="TV.5.uy">
+    <title lang="es">Déconstruire</title>
+    <sub-title lang="es">Revalorizar el patrimonio</sub-title>
+    <desc lang="es">Para la renovación de su vivienda, construida en 1920 en Montreal, Christine Beaulieu busca soluciones sostenibles y locales Para ello, se rodea de profesionales que la invitan a replantear las formas de transformar el hogar.</desc>
+    <credits>
+      <actor>Christine Beaulieu</actor>
+      <actor>Sabrina Hammoum</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998417849.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme start="20261228111300 -0300" stop="20261228113900 -0300" channel="TV.5.uy">
+    <title lang="es">Chroniques d'en haut</title>
+    <title lang="xx">Le Petit-Saint-Bernard, le col des amis</title>
+    <desc lang="es">Todas las semanas, Laurent Guillaume sale a descubrir un macizo, un valle, o una actividad específica de la montaña, tradicional o moderna.</desc>
+    <credits>
+      <actor>Laurent Guillaume</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Turismo</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1256281.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228113900 -0300" stop="20261228120300 -0300" channel="TV.5.uy">
+    <title lang="es">Les cueilleurs</title>
+    <title lang="xx">El alga</title>
+    <desc lang="es">Las aventuras de un grupo de excéntricos recolectores que viajan a los cuatro rincones de Canadá para cosechar algas, hongos y plantas silvestres.</desc>
+    <credits>
+      <actor>Baptiste Gissinger</actor>
+      <actor>Bernard La Frenière</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/47512107.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261228120300 -0300" stop="20261228123000 -0300" channel="TV.5.uy">
+    <title lang="es">L'épicerie</title>
+    <title lang="xx">Spécial Noël</title>
+    <desc lang="es">Todos los aspectos de la alimentación cotidiana están cubiertos en esta revista informativa que pretende ser tan práctica como agradable Un recorrido por encuestas sobre productos, informes sobre tendencias, descubrimientos y placeres.</desc>
+    <credits>
+      <actor>Myriam Fehmiu</actor>
+      <actor>Johane Despins</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40798455.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261228123000 -0300" stop="20261228131300 -0300" channel="TV.5.uy">
+    <title lang="es">Tout le monde veut prendre sa place</title>
+    <desc lang="es">El juego en el que todo el mundo quiere ser ganador: un cuestionario, seis candidatos y un campeón cómodamente instalado en su silla Los concursantes responden preguntas de conocimiento general mientras intentan desbancar al campeón.</desc>
+    <credits>
+      <actor>Cyril Féraud</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Juegos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1987783687.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228131300 -0300" stop="20261228133700 -0300" channel="TV.5.uy">
+    <title lang="es">Bêtes de film</title>
+    <title lang="xx">El contacto definitivo</title>
+    <desc lang="es">En la región de Eastern Townships, un hombre y su hijo entrenan animales para el cine Mucho más que un simple zoológico, han transformado su terreno en un santuario donde promueven la concienciación sobre el bienestar animal Invitados.</desc>
+    <credits>
+      <actor>Jean Cardinal</actor>
+      <actor>Michel Beaudin</actor>
+      <actor>Loïc Guyot</actor>
+      <actor>Lorenzo Sterzi</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1993954551.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261228133700 -0300" stop="20261228140000 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <title lang="xx">Episodio 1917</title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228140000 -0300" stop="20261228142700 -0300" channel="TV.5.uy">
+    <title lang="es">64' Actu</title>
+    <desc lang="es">Un espacio informativo que analiza los acontecimientos más relevantes de la actualidad Compartimos la mirada francófona sobre los principales temas del día: economía, debates, crónicas, redes sociales, fake news, política y deportes.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936715.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228142700 -0300" stop="20261228143000 -0300" channel="TV.5.uy">
+    <title lang="es">Hiro'a tumu - Patrimoine</title>
+    <title lang="xx">Patrimoine</title>
+    <desc lang="es">Una inmersión en el patrimonio histórico polinésico a través de lugares, objetos, monumentos y más.</desc>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998178579.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228143000 -0300" stop="20261228145400 -0300" channel="TV.5.uy">
+    <title lang="es">64' Débat</title>
+    <desc lang="es">Un espacio que analiza la actualidad Todo lo que hay que comprender: diferentes miradas de los invitados sobre un tema relevante, y mucho más lugar para el presente cultural francófono con secuencias exclusivas.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936718.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228145400 -0300" stop="20261228150300 -0300" channel="TV.5.uy">
+    <title lang="es">L'invité</title>
+    <desc lang="es">Entrevista con un invitado en el corazón de la actualidad política, económica, cultural etc.</desc>
+    <credits>
+      <actor>Patrick Simonin</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1063584.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228150300 -0300" stop="20261228163300 -0300" channel="TV.5.uy">
+    <title lang="es">Les petits meurtres d'Agatha christie - En un claquement de doigt</title>
+    <title lang="xx">En un chasquido</title>
+    <sub-title lang="es">Episodio En un chasquido</sub-title>
+    <desc lang="es">Una adaptación televisada de los grandes clásicos de Agatha Christie.</desc>
+    <credits>
+      <actor>Blandine Bellavoir</actor>
+      <actor>Samuel Labarthe</actor>
+      <actor>Élodie Frenck</actor>
+      <actor>Dominique Thomas</actor>
+      <actor>Eric Beauchamp</actor>
+      <actor>François Godart</actor>
+      <actor>Cyril Gueï</actor>
+      <actor>Serge Dubois</actor>
+      <actor>Antoine Duléry</actor>
+      <actor>Marius Colucci</actor>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Thriller</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/4272806.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261228163300 -0300" stop="20261228170000 -0300" channel="TV.5.uy">
+    <title lang="es">À vous de voir</title>
+    <title lang="xx">Les yeux tournés vers Paris</title>
+    <sub-title lang="es">Les yeux tourn�s vers Paris</sub-title>
+    <desc lang="es">Serie documental que sensibiliza sobre la vida cotidiana de las personas ciegas y con discapacidad visual A través de historias reales, explora su acceso a la cultura, educación, empleo y deporte, destacando la importancia de la inclusión.</desc>
+    <credits>
+      <actor>Laetitia Bernard</actor>
+      <actor>Violette Richard Brivary</actor>
+      <actor>Ingrid Seyman</actor>
+      <actor>Anne-Sarah Kertudo</actor>
+      <actor>Frédéric Taverne</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427408.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2024 E5</episode-num>
+  </programme>
+  <programme start="20261228170000 -0300" stop="20261228172700 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTS</title>
+    <desc lang="es">Mantente al día con esta edición informativa que contempla los principales acontecimientos de Francia y el mundo, a nivel tanto político y económico como social.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307667.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228172700 -0300" stop="20261228180000 -0300" channel="TV.5.uy">
+    <title lang="es">Slam</title>
+    <desc lang="es">Concurso en el que tres participantes intentan completar rejillas de crucigramas, pero para acceder a las definiciones, primero deben responder a preguntas cuya respuesta es siempre una letra.</desc>
+    <credits>
+      <actor>Théo Curin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entretenimientos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948043205.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261228183100 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal Afrique</title>
+    <desc lang="es">Toda la actualidad africana propuesta por la redacción de TV5MONDE.</desc>
+    <date>2006</date>
+    <category lang="es">Economía</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1422640.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228183100 -0300" stop="20261228190000 -0300" channel="TV.5.uy">
+    <title lang="es">Tendance XXI</title>
+    <desc lang="es">El dinamismo de la creación francesa en los ámbitos de la moda, la artesanía, el diseño, la belleza, la cocina Este espacio resalta que, la experiencia, siempre sabe reinventarse para perdurar en el tiempo e incluso perfeccionarse.</desc>
+    <credits>
+      <actor>Viviane Blassel</actor>
+    </credits>
+    <date>2015</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/2882448.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228190000 -0300" stop="20261228194500 -0300" channel="TV.5.uy">
+    <title lang="es">Dans les coulisses</title>
+    <title lang="xx">Un palacio de fiesta</title>
+    <sub-title lang="es">D'un palace en f�te</sub-title>
+    <desc lang="es">Inmersión en las bambalinas de los eventos y lugares cuya fama, a lo largo del tiempo, cruzaron las fronteras de.</desc>
+    <credits>
+      <actor>Fred Florey</actor>
+      <actor>Jullie Pellet</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998612387.jpg" />
+    <country lang="es">Suiza</country>
+    <episode-num system="onscreen">S1 E2</episode-num>
+  </programme>
+  <programme start="20261228194500 -0300" stop="20261228200000 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <title lang="xx">La verdad es una lucha</title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228200000 -0300" stop="20261228203200 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de France 2</title>
+    <desc lang="es">El noticiero propuesto por la redacción de France 2.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307691.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228203200 -0300" stop="20261228223100 -0300" channel="TV.5.uy">
+    <title lang="es">L'impresario de Smyrne</title>
+    <desc lang="es">Después de una serie de giras agotadoras, artistas de canto lírico llegan a Venecia para el carnaval A medida que las rivalidades salen a la luz, un pseudo empresario les anuncia que un rico comerciante turco.</desc>
+    <credits>
+      <actor>Nathalie Dessay</actor>
+      <actor>Julie Mossay</actor>
+      <actor>Jeanne Piponnier</actor>
+      <actor>Damien Bigourdan</actor>
+      <actor>Thomas Condemine</actor>
+      <actor>Cyril Collet</actor>
+      <actor>François Roussillon</actor>
+      <actor>Carlo Goldoni</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Musical</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/54659074.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228223100 -0300" stop="20261228230300 -0300" channel="TV.5.uy">
+    <title lang="es">L'actu</title>
+    <desc lang="es">Todas las noticias y la información de la actualidad.</desc>
+    <credits>
+      <actor>Ambre Gstalder</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/29424234.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261228230300 -0300" stop="20261229003500 -0300" channel="TV.5.uy">
+    <title lang="es">Pourquoi tu souris ?</title>
+    <desc lang="es">Wisi llega a Burdeos con la esperanza de encontrar trabajo y se cruza con Marina, una mujer humanitaria de gran corazón Para conseguir alojamiento con ella, finge estar en situación irregular hasta que conoce a otro hombre en la calle.</desc>
+    <credits>
+      <actor>Jean-Pascal Zadi</actor>
+      <actor>Emmanuelle Devos</actor>
+      <actor>Raphael Quenard</actor>
+      <actor>Judith Magre</actor>
+      <actor>Camille Rutherford</actor>
+      <actor>Anne-Lise Heimburger</actor>
+      <actor>Vincent Deniard</actor>
+      <actor>Stéphane Pezerat</actor>
+      <actor>Luc Schwarz</actor>
+      <actor>Hubert Myon</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Comedia</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998457102.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229003500 -0300" stop="20261229010000 -0300" channel="TV.5.uy">
+    <title lang="es">Partir un jour</title>
+    <desc lang="es">Julien dejó su ciudad natal para construirse una vida más grande en Paris Un día, este novelista con obras publicadas y futuro padre debe volver.</desc>
+    <credits>
+      <actor>Bastien Bouillon</actor>
+      <actor>Juliette Armanet</actor>
+      <actor>François Rollin</actor>
+      <actor>Lorella Cravotta</actor>
+      <actor>Amélie Bonnin</actor>
+      <actor>Robin Robles</actor>
+      <actor>Arthur Goisset</actor>
+      <actor>Dimitri Lucas</actor>
+      <actor>Bastien Daret</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Cortometrajes</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/21111058.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229010000 -0300" stop="20261229014400 -0300" channel="TV.5.uy">
+    <title lang="es">Projet innocence</title>
+    <sub-title lang="es">Conflicto de lealtad</sub-title>
+    <desc lang="es">Stella Launière, estudiante de Derecho, realiza prácticas en una organización que ayuda a personas que, al parecer, han sido condenadas injustamente Allí se le asigna el caso de un delincuente notorio acusado de asesinato.</desc>
+    <credits>
+      <actor>Emi Chicoine</actor>
+      <actor>Guy Nadon</actor>
+      <actor>Fayolle Jean</actor>
+      <actor>Sophie Lorain</actor>
+      <actor>Benoit Briére</actor>
+      <actor>Linda Malo</actor>
+      <actor>Geneviève Rochette</actor>
+      <actor>Isabelle Giroux</actor>
+      <actor>Audrey Roger</actor>
+      <actor>Claudia Bouvette</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Thriller</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1997563625.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E7</episode-num>
+  </programme>
+  <programme start="20261229014400 -0300" stop="20261229022800 -0300" channel="TV.5.uy">
+    <title lang="es">Projet innocence</title>
+    <sub-title lang="es">A puerta cerrada</sub-title>
+    <desc lang="es">Stella Launière, estudiante de Derecho, realiza prácticas en una organización que ayuda a personas que, al parecer, han sido condenadas injustamente Allí se le asigna el caso de un delincuente notorio acusado de asesinato.</desc>
+    <credits>
+      <actor>Emi Chicoine</actor>
+      <actor>Guy Nadon</actor>
+      <actor>Fayolle Jean</actor>
+      <actor>Sophie Lorain</actor>
+      <actor>Benoit Briére</actor>
+      <actor>Linda Malo</actor>
+      <actor>Geneviève Rochette</actor>
+      <actor>Isabelle Giroux</actor>
+      <actor>Audrey Roger</actor>
+      <actor>Claudia Bouvette</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Thriller</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1997563625.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E8</episode-num>
+  </programme>
+  <programme start="20261229022800 -0300" stop="20261229025300 -0300" channel="TV.5.uy">
+    <title lang="es">6h info</title>
+    <desc lang="es">El noticiero de las 6:00 hs (hora de Paris) propuesto por la redacción de France Télévisions.</desc>
+    <credits>
+      <actor>Djamel Mazi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/48992532.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229025300 -0300" stop="20261229040000 -0300" channel="TV.5.uy">
+    <title lang="es">C dans l'air</title>
+    <desc lang="es">Caroline Roux y Aurélie Casse descifran las noticias en directo con cuatro expertos Al final del programa, responden a las preguntas de los espectadores.</desc>
+    <credits>
+      <actor>Caroline Roux</actor>
+      <actor>Axel de Tarlé</actor>
+      <actor>Aurélie Casse</actor>
+      <actor>Nicolas Ferraro</actor>
+      <actor>Alexandre Langeard</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948608345.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229040000 -0300" stop="20261229045300 -0300" channel="TV.5.uy">
+    <title lang="es">La grande galerie francophone</title>
+    <title lang="xx">Parte 1</title>
+    <sub-title lang="es">Episodio Los mejores momentos - Parte 1</sub-title>
+    <desc lang="es">Cada semana y en público, Ali Baddou y su banda de cronistas reciben a artistas francófonos que están en el centro de la actualidad y mueven las líneas Espacio de intercambios, creaciones y sorpresas,.</desc>
+    <credits>
+      <actor>Ali Baddou</actor>
+      <actor>Alex Vizorek</actor>
+      <actor>Nathalie Lesage</actor>
+      <actor>Hector Obalk</actor>
+      <actor>Fabrice Bousteau</actor>
+      <actor>Laurianne Mélierre</actor>
+      <actor>Pierre Groppo</actor>
+      <actor>Charly Vudú</actor>
+      <actor>Margaux Beytout</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1991649627.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2026</episode-num>
+  </programme>
+  <programme start="20261229045300 -0300" stop="20261229051200 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <sub-title lang="es">Claire Gardent</sub-title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E2</episode-num>
+  </programme>
+  <programme start="20261229051200 -0300" stop="20261229053500 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1186</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S5</episode-num>
+  </programme>
+  <programme start="20261229053500 -0300" stop="20261229060000 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1187</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S5</episode-num>
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229063000 -0300" channel="TV.5.uy">
+    <title lang="es">Le téléjournal de Radio-Canada</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada conducido por un equipo de periodistas de profesionales.</desc>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/49848222.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261229063000 -0300" stop="20261229072700 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229072700 -0300" stop="20261229075400 -0300" channel="TV.5.uy">
+    <title lang="es">Ma petite escapade</title>
+    <sub-title lang="es">Christophe y Bertrand en Dieppe</sub-title>
+    <desc lang="es">Clémence Castel lleva a un hombre o una mujer normandos a pasear y les prepara un programa deportivo y lúdico, rico en encuentros y actividades al aire libre.</desc>
+    <credits>
+      <actor>Clémence Castel</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/55281508.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2024 E15</episode-num>
+  </programme>
+  <programme start="20261229075400 -0300" stop="20261229085500 -0300" channel="TV.5.uy">
+    <title lang="es">Hoshi aux Francofolies de La Rochelle</title>
+    <desc lang="es">La cantautora francesa Hoshi deslumbra en el festival Francofolies de La Rochelle con un enérgico concierto donde repasa los grandes éxitos de su carrera y presenta los temas de su aclamado álbum 'Coeur Parapluie'.</desc>
+    <credits>
+      <actor>Hoshi</actor>
+      <actor>Julien Faustino</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Concierto</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427087.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229085500 -0300" stop="20261229092100 -0300" channel="TV.5.uy">
+    <title lang="es">La cuisine des mousquetaires</title>
+    <title lang="xx">Hummus y alcauciles</title>
+    <desc lang="es">El chef Fabrice Mignot y la humorista Caroline Estremo reviven el programa de culto de los años 90 En este espacio se comparten recetas accesibles para todos, consejos y descubrimientos de productos locales condimentado con sorpresas.</desc>
+    <credits>
+      <actor>Fabrice Mignot</actor>
+      <actor>Caroline Estremo</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40798398.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229092100 -0300" stop="20261229093000 -0300" channel="TV.5.uy">
+    <title lang="es">Outremer l'info</title>
+    <desc lang="es">Todas las novedades ultramarinas.</desc>
+    <credits>
+      <actor>Laurence Théatin</actor>
+      <actor>Kessi Weishaupt Tahi</actor>
+      <actor>Antoine Defives</actor>
+      <actor>Thierry Belmont</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/23346187.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229093000 -0300" stop="20261229100000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTBF</title>
+    <desc lang="es">Toda la actualidad internacional presentada por un grupo de profesionales de la comunicación comprometidos con información veráz y responsable.</desc>
+    <date>2013</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307689.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229100000 -0300" stop="20261229105100 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229105100 -0300" stop="20261229111800 -0300" channel="TV.5.uy">
+    <title lang="es">Une brique dans le ventre</title>
+    <desc lang="es">Además de las casas, departamentos y lofts de todos los estilos y precios que Cédric Wautier visita para nosotros, el magazine del hábitat brinda asesoramiento legal, práctico, técnico, energético y estético.</desc>
+    <credits>
+      <actor>Cédric Wautier</actor>
+      <actor>Virginie Jacob</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Arquitectura</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/9458936.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229111800 -0300" stop="20261229114300 -0300" channel="TV.5.uy">
+    <title lang="es">Escapades en Suisse italienne</title>
+    <sub-title lang="es">Val Bregaglia</sub-title>
+    <desc lang="es">Sumérgete en el corazón de Ticino para descubrir lugares encantadores, explorar nuevos circuitos de excursiones, disfrutar de diversas actividades deportivas y de ocio y saborear productos locales excepcionales.</desc>
+    <credits>
+      <actor>Rosy Nervi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Turismo</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/52786625.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E14</episode-num>
+  </programme>
+  <programme start="20261229114300 -0300" stop="20261229121000 -0300" channel="TV.5.uy">
+    <title lang="es">À vous de voir</title>
+    <title lang="xx">Goldenberg-Garbowska et la cité des Aveugles</title>
+    <sub-title lang="es">Goldenberg-Garbowska et la cit� des Aveugles</sub-title>
+    <desc lang="es">Serie documental que sensibiliza sobre la vida cotidiana de las personas ciegas y con discapacidad visual A través de historias reales, explora su acceso a la cultura, educación, empleo y deporte, destacando la importancia de la inclusión.</desc>
+    <credits>
+      <actor>Laetitia Bernard</actor>
+      <actor>Violette Richard Brivary</actor>
+      <actor>Ingrid Seyman</actor>
+      <actor>Anne-Sarah Kertudo</actor>
+      <actor>Frédéric Taverne</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427408.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2024 E1</episode-num>
+  </programme>
+  <programme start="20261229121000 -0300" stop="20261229123700 -0300" channel="TV.5.uy">
+    <title lang="es">Chef pays</title>
+    <title lang="xx">Fève tonka</title>
+    <sub-title lang="es">F�ve tonka</sub-title>
+    <desc lang="es">La cocina permite construir puentes entre los territorios y compartir sus riquezas culturales A partir de un ingrediente ultramarino, un chef prepara un plato inédit para sorprender a sus comensales y al conductor Brice Laurent Dubois.</desc>
+    <credits>
+      <actor>Brice Laurent Dubois</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Cocina</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/46552601.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">E89</episode-num>
+  </programme>
+  <programme start="20261229123700 -0300" stop="20261229132000 -0300" channel="TV.5.uy">
+    <title lang="es">Tout le monde veut prendre sa place</title>
+    <desc lang="es">El juego en el que todo el mundo quiere ser ganador: un cuestionario, seis candidatos y un campeón cómodamente instalado en su silla Los concursantes responden preguntas de conocimiento general mientras intentan desbancar al campeón.</desc>
+    <credits>
+      <actor>Cyril Féraud</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Juegos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1987783687.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229132000 -0300" stop="20261229133700 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <sub-title lang="es">Dominique Fleury</sub-title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E5</episode-num>
+  </programme>
+  <programme start="20261229133700 -0300" stop="20261229140000 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1918</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S8</episode-num>
+  </programme>
+  <programme start="20261229140000 -0300" stop="20261229142700 -0300" channel="TV.5.uy">
+    <title lang="es">64' Actu</title>
+    <desc lang="es">Un espacio informativo que analiza los acontecimientos más relevantes de la actualidad Compartimos la mirada francófona sobre los principales temas del día: economía, debates, crónicas, redes sociales, fake news, política y deportes.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936715.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229142700 -0300" stop="20261229143000 -0300" channel="TV.5.uy">
+    <title lang="es">Hiro'a tumu - Patrimoine</title>
+    <title lang="xx">Patrimoine</title>
+    <desc lang="es">Una inmersión en el patrimonio histórico polinésico a través de lugares, objetos, monumentos y más.</desc>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998178579.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229143000 -0300" stop="20261229145400 -0300" channel="TV.5.uy">
+    <title lang="es">64' Débat</title>
+    <desc lang="es">Un espacio que analiza la actualidad Todo lo que hay que comprender: diferentes miradas de los invitados sobre un tema relevante, y mucho más lugar para el presente cultural francófono con secuencias exclusivas.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936718.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229145400 -0300" stop="20261229150300 -0300" channel="TV.5.uy">
+    <title lang="es">L'invité</title>
+    <desc lang="es">Entrevista con un invitado en el corazón de la actualidad política, económica, cultural etc.</desc>
+    <credits>
+      <actor>Patrick Simonin</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1063584.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229150300 -0300" stop="20261229155600 -0300" channel="TV.5.uy">
+    <title lang="es">Mitterrand confidentiel</title>
+    <sub-title lang="es">Episodio 3</sub-title>
+    <desc lang="es">Durante 1994 y 1995, François Mitterrand, debilitado por la enfermedad, tuvo que enfrentar un complejo período de cohabitación política Fue objeto de ataques tanto en el plano político como en el personal, lo que lo obligó a reinventarse.</desc>
+    <credits>
+      <actor>Denis Podalydès</actor>
+      <actor>Valérie Karsenti</actor>
+      <actor>Judith Chemla</actor>
+      <actor>Marie Denarnaud</actor>
+      <actor>Baptiste Carrion-Weiss</actor>
+      <actor>Pauline Briand</actor>
+      <actor>Léa Lopez</actor>
+      <actor>Suzanne Jouannet</actor>
+      <actor>Thibault Vinçon</actor>
+      <actor>Anne Loiret</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992191708.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261229155600 -0300" stop="20261229164800 -0300" channel="TV.5.uy">
+    <title lang="es">Mitterrand confidentiel</title>
+    <sub-title lang="es">Episodio 4</sub-title>
+    <desc lang="es">Durante 1994 y 1995, François Mitterrand, debilitado por la enfermedad, tuvo que enfrentar un complejo período de cohabitación política Fue objeto de ataques tanto en el plano político como en el personal, lo que lo obligó a reinventarse.</desc>
+    <credits>
+      <actor>Denis Podalydès</actor>
+      <actor>Valérie Karsenti</actor>
+      <actor>Judith Chemla</actor>
+      <actor>Marie Denarnaud</actor>
+      <actor>Baptiste Carrion-Weiss</actor>
+      <actor>Pauline Briand</actor>
+      <actor>Léa Lopez</actor>
+      <actor>Suzanne Jouannet</actor>
+      <actor>Thibault Vinçon</actor>
+      <actor>Anne Loiret</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992191708.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261229164800 -0300" stop="20261229170000 -0300" channel="TV.5.uy">
+    <title lang="es">Créatures microscopiques</title>
+    <sub-title lang="es">En la casa</sub-title>
+    <desc lang="es">La microbióloga Chloé Savard descubre las diminutas formas de vida que habitan el cuerpo humano, los alimentos, los hogares y la naturaleza mediante fascinantes observaciones microscópicas.</desc>
+    <credits>
+      <actor>Chloé Savard</actor>
+      <actor>Maxime Rivet</actor>
+      <actor>Félix Charest</actor>
+      <actor>Anne-Marie Simard</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427408.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme start="20261229170000 -0300" stop="20261229172700 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTS</title>
+    <desc lang="es">Mantente al día con esta edición informativa que contempla los principales acontecimientos de Francia y el mundo, a nivel tanto político y económico como social.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307667.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229172700 -0300" stop="20261229180000 -0300" channel="TV.5.uy">
+    <title lang="es">Slam</title>
+    <desc lang="es">Concurso en el que tres participantes intentan completar rejillas de crucigramas, pero para acceder a las definiciones, primero deben responder a preguntas cuya respuesta es siempre una letra.</desc>
+    <credits>
+      <actor>Théo Curin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entretenimientos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948043205.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261229183000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal Afrique</title>
+    <desc lang="es">Toda la actualidad africana propuesta por la redacción de TV5MONDE.</desc>
+    <date>2006</date>
+    <category lang="es">Economía</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1422640.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229183000 -0300" stop="20261229190000 -0300" channel="TV.5.uy">
+    <title lang="es">Sur les murs</title>
+    <title lang="xx">Parte 2</title>
+    <sub-title lang="es">Luxemburgo - Parte 2</sub-title>
+    <desc lang="es">Richard Orlinski viaja de París a Nueva York, de Londres a Miami para presentar una inmersión artística rica en descubrimientos.</desc>
+    <credits>
+      <actor>Richard Orlinski</actor>
+      <actor>Matthieu Valluet</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Cultural</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/16837144.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S3 E12</episode-num>
+  </programme>
+  <programme start="20261229190000 -0300" stop="20261229194700 -0300" channel="TV.5.uy">
+    <title lang="es">Dans les coulisses</title>
+    <title lang="xx">Tren de Navidad</title>
+    <sub-title lang="es">Du train de No�l</sub-title>
+    <desc lang="es">Inmersión en las bambalinas de los eventos y lugares cuya fama, a lo largo del tiempo, cruzaron las fronteras de.</desc>
+    <credits>
+      <actor>Fred Florey</actor>
+      <actor>Jullie Pellet</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998612387.jpg" />
+    <country lang="es">Suiza</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme start="20261229194700 -0300" stop="20261229200000 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <sub-title lang="es">Sylvie Dubuc</sub-title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E1</episode-num>
+  </programme>
+  <programme start="20261229200000 -0300" stop="20261229203000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de France 2</title>
+    <desc lang="es">El noticiero propuesto por la redacción de France 2.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307691.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229203000 -0300" stop="20261229220100 -0300" channel="TV.5.uy">
+    <title lang="es">Des airs de fêtes 2026</title>
+    <desc lang="es">Bajo la dirección de Yannick Nézet-Séguin, este encuentro festivo, que se convirtió en imperdible, reúne a la Orchestre Métropolitain para explorar el sentido de las fiestas a través de las generaciones, combinando jazz, góspel.</desc>
+    <credits>
+      <actor>Olivier Picard</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427515.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261229220100 -0300" stop="20261229223000 -0300" channel="TV.5.uy">
+    <title lang="es">La bataille pour la forêt</title>
+    <sub-title lang="es">El bosque antiguo</sub-title>
+    <desc lang="es">¿Cómo proteger los bosques del futuro si no conocemos los bosques del pasado? Actualmente, investigadores e investigadoras intentan retroceder en el tiempo para vislumbrar mejor las reacciones de los bosques al cambio climático en curso.</desc>
+    <credits>
+      <actor>Simon C Vaillancourt</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/43380338.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme start="20261229223000 -0300" stop="20261229230200 -0300" channel="TV.5.uy">
+    <title lang="es">L'actu</title>
+    <desc lang="es">Todas las noticias y la información de la actualidad.</desc>
+    <credits>
+      <actor>Ambre Gstalder</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/29424234.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261229230200 -0300" stop="20261230014400 -0300" channel="TV.5.uy">
+    <title lang="es">La meilleure chorale de France</title>
+    <title lang="xx">Final</title>
+    <sub-title lang="es">Finale</sub-title>
+    <credits>
+      <actor>Laurent Luyat</actor>
+      <actor>Magali Ripoll</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entretenimientos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427427.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2025 E2</episode-num>
+  </programme>
+  <programme start="20261230014400 -0300" stop="20261230022800 -0300" channel="TV.5.uy">
+    <title lang="es">Projet innocence</title>
+    <sub-title lang="es">A puerta cerrada</sub-title>
+    <desc lang="es">Stella Launière, estudiante de Derecho, realiza prácticas en una organización que ayuda a personas que, al parecer, han sido condenadas injustamente Allí se le asigna el caso de un delincuente notorio acusado de asesinato.</desc>
+    <credits>
+      <actor>Emi Chicoine</actor>
+      <actor>Guy Nadon</actor>
+      <actor>Fayolle Jean</actor>
+      <actor>Sophie Lorain</actor>
+      <actor>Benoit Briére</actor>
+      <actor>Linda Malo</actor>
+      <actor>Geneviève Rochette</actor>
+      <actor>Isabelle Giroux</actor>
+      <actor>Audrey Roger</actor>
+      <actor>Claudia Bouvette</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Thriller</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1997563625.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E8</episode-num>
+  </programme>
+  <programme start="20261230022800 -0300" stop="20261230025300 -0300" channel="TV.5.uy">
+    <title lang="es">6h info</title>
+    <desc lang="es">El noticiero de las 6:00 hs (hora de Paris) propuesto por la redacción de France Télévisions.</desc>
+    <credits>
+      <actor>Djamel Mazi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/48992532.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230025300 -0300" stop="20261230040000 -0300" channel="TV.5.uy">
+    <title lang="es">C dans l'air</title>
+    <desc lang="es">Caroline Roux y Aurélie Casse descifran las noticias en directo con cuatro expertos Al final del programa, responden a las preguntas de los espectadores.</desc>
+    <credits>
+      <actor>Caroline Roux</actor>
+      <actor>Axel de Tarlé</actor>
+      <actor>Aurélie Casse</actor>
+      <actor>Nicolas Ferraro</actor>
+      <actor>Alexandre Langeard</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948608345.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230040000 -0300" stop="20261230045300 -0300" channel="TV.5.uy">
+    <title lang="es">La grande galerie francophone</title>
+    <title lang="xx">Parte 1</title>
+    <sub-title lang="es">Episodio Los mejores momentos - Parte 1</sub-title>
+    <desc lang="es">Cada semana y en público, Ali Baddou y su banda de cronistas reciben a artistas francófonos que están en el centro de la actualidad y mueven las líneas Espacio de intercambios, creaciones y sorpresas,.</desc>
+    <credits>
+      <actor>Ali Baddou</actor>
+      <actor>Alex Vizorek</actor>
+      <actor>Nathalie Lesage</actor>
+      <actor>Hector Obalk</actor>
+      <actor>Fabrice Bousteau</actor>
+      <actor>Laurianne Mélierre</actor>
+      <actor>Pierre Groppo</actor>
+      <actor>Charly Vudú</actor>
+      <actor>Margaux Beytout</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1991649627.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2026</episode-num>
+  </programme>
+  <programme start="20261230045300 -0300" stop="20261230051200 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <sub-title lang="es">Claire Gardent</sub-title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E2</episode-num>
+  </programme>
+  <programme start="20261230051200 -0300" stop="20261230053500 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1186</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S5</episode-num>
+  </programme>
+  <programme start="20261230053500 -0300" stop="20261230060000 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1187</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S5</episode-num>
+  </programme>
+  <programme start="20261230060000 -0300" stop="20261230063000 -0300" channel="TV.5.uy">
+    <title lang="es">Le téléjournal de Radio-Canada</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada conducido por un equipo de periodistas de profesionales.</desc>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/49848222.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261230063000 -0300" stop="20261230072700 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230072700 -0300" stop="20261230075400 -0300" channel="TV.5.uy">
+    <title lang="es">Ma petite escapade</title>
+    <sub-title lang="es">Christophe y Bertrand en Dieppe</sub-title>
+    <desc lang="es">Clémence Castel lleva a un hombre o una mujer normandos a pasear y les prepara un programa deportivo y lúdico, rico en encuentros y actividades al aire libre.</desc>
+    <credits>
+      <actor>Clémence Castel</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/55281508.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2024 E15</episode-num>
+  </programme>
+  <programme start="20261230075400 -0300" stop="20261230085500 -0300" channel="TV.5.uy">
+    <title lang="es">Hoshi aux Francofolies de La Rochelle</title>
+    <desc lang="es">La cantautora francesa Hoshi deslumbra en el festival Francofolies de La Rochelle con un enérgico concierto donde repasa los grandes éxitos de su carrera y presenta los temas de su aclamado álbum 'Coeur Parapluie'.</desc>
+    <credits>
+      <actor>Hoshi</actor>
+      <actor>Julien Faustino</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Concierto</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427087.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230085500 -0300" stop="20261230092100 -0300" channel="TV.5.uy">
+    <title lang="es">La cuisine des mousquetaires</title>
+    <title lang="xx">Hummus y alcauciles</title>
+    <desc lang="es">El chef Fabrice Mignot y la humorista Caroline Estremo reviven el programa de culto de los años 90 En este espacio se comparten recetas accesibles para todos, consejos y descubrimientos de productos locales condimentado con sorpresas.</desc>
+    <credits>
+      <actor>Fabrice Mignot</actor>
+      <actor>Caroline Estremo</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40798398.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230092100 -0300" stop="20261230093000 -0300" channel="TV.5.uy">
+    <title lang="es">Outremer l'info</title>
+    <desc lang="es">Todas las novedades ultramarinas.</desc>
+    <credits>
+      <actor>Laurence Théatin</actor>
+      <actor>Kessi Weishaupt Tahi</actor>
+      <actor>Antoine Defives</actor>
+      <actor>Thierry Belmont</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/23346187.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230093000 -0300" stop="20261230100000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTBF</title>
+    <desc lang="es">Toda la actualidad internacional presentada por un grupo de profesionales de la comunicación comprometidos con información veráz y responsable.</desc>
+    <date>2013</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307689.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230100000 -0300" stop="20261230105100 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230105100 -0300" stop="20261230111800 -0300" channel="TV.5.uy">
+    <title lang="es">Une brique dans le ventre</title>
+    <desc lang="es">Además de las casas, departamentos y lofts de todos los estilos y precios que Cédric Wautier visita para nosotros, el magazine del hábitat brinda asesoramiento legal, práctico, técnico, energético y estético.</desc>
+    <credits>
+      <actor>Cédric Wautier</actor>
+      <actor>Virginie Jacob</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Arquitectura</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/9458936.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230111800 -0300" stop="20261230114300 -0300" channel="TV.5.uy">
+    <title lang="es">Escapades en Suisse italienne</title>
+    <sub-title lang="es">Val Bregaglia</sub-title>
+    <desc lang="es">Sumérgete en el corazón de Ticino para descubrir lugares encantadores, explorar nuevos circuitos de excursiones, disfrutar de diversas actividades deportivas y de ocio y saborear productos locales excepcionales.</desc>
+    <credits>
+      <actor>Rosy Nervi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Turismo</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/52786625.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E14</episode-num>
+  </programme>
+  <programme start="20261230114300 -0300" stop="20261230121000 -0300" channel="TV.5.uy">
+    <title lang="es">À vous de voir</title>
+    <title lang="xx">Goldenberg-Garbowska et la cité des Aveugles</title>
+    <sub-title lang="es">Goldenberg-Garbowska et la cit� des Aveugles</sub-title>
+    <desc lang="es">Serie documental que sensibiliza sobre la vida cotidiana de las personas ciegas y con discapacidad visual A través de historias reales, explora su acceso a la cultura, educación, empleo y deporte, destacando la importancia de la inclusión.</desc>
+    <credits>
+      <actor>Laetitia Bernard</actor>
+      <actor>Violette Richard Brivary</actor>
+      <actor>Ingrid Seyman</actor>
+      <actor>Anne-Sarah Kertudo</actor>
+      <actor>Frédéric Taverne</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427408.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2024 E1</episode-num>
+  </programme>
+  <programme start="20261230121000 -0300" stop="20261230123700 -0300" channel="TV.5.uy">
+    <title lang="es">Chef pays</title>
+    <title lang="xx">Fève tonka</title>
+    <sub-title lang="es">F�ve tonka</sub-title>
+    <desc lang="es">La cocina permite construir puentes entre los territorios y compartir sus riquezas culturales A partir de un ingrediente ultramarino, un chef prepara un plato inédit para sorprender a sus comensales y al conductor Brice Laurent Dubois.</desc>
+    <credits>
+      <actor>Brice Laurent Dubois</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Cocina</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/46552601.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">E89</episode-num>
+  </programme>
+  <programme start="20261230123700 -0300" stop="20261230132000 -0300" channel="TV.5.uy">
+    <title lang="es">Tout le monde veut prendre sa place</title>
+    <desc lang="es">El juego en el que todo el mundo quiere ser ganador: un cuestionario, seis candidatos y un campeón cómodamente instalado en su silla Los concursantes responden preguntas de conocimiento general mientras intentan desbancar al campeón.</desc>
+    <credits>
+      <actor>Cyril Féraud</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Juegos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1987783687.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230132000 -0300" stop="20261230133700 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <sub-title lang="es">Dominique Fleury</sub-title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E5</episode-num>
+  </programme>
+  <programme start="20261230133700 -0300" stop="20261230140000 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1918</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S8</episode-num>
+  </programme>
+  <programme start="20261230140000 -0300" stop="20261230142700 -0300" channel="TV.5.uy">
+    <title lang="es">64' Actu</title>
+    <desc lang="es">Un espacio informativo que analiza los acontecimientos más relevantes de la actualidad Compartimos la mirada francófona sobre los principales temas del día: economía, debates, crónicas, redes sociales, fake news, política y deportes.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936715.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230142700 -0300" stop="20261230143000 -0300" channel="TV.5.uy">
+    <title lang="es">Hiro'a tumu - Patrimoine</title>
+    <title lang="xx">Patrimoine</title>
+    <desc lang="es">Una inmersión en el patrimonio histórico polinésico a través de lugares, objetos, monumentos y más.</desc>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998178579.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230143000 -0300" stop="20261230145400 -0300" channel="TV.5.uy">
+    <title lang="es">64' Débat</title>
+    <desc lang="es">Un espacio que analiza la actualidad Todo lo que hay que comprender: diferentes miradas de los invitados sobre un tema relevante, y mucho más lugar para el presente cultural francófono con secuencias exclusivas.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936718.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230145400 -0300" stop="20261230150300 -0300" channel="TV.5.uy">
+    <title lang="es">L'invité</title>
+    <desc lang="es">Entrevista con un invitado en el corazón de la actualidad política, económica, cultural etc.</desc>
+    <credits>
+      <actor>Patrick Simonin</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1063584.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230150300 -0300" stop="20261230155600 -0300" channel="TV.5.uy">
+    <title lang="es">Mitterrand confidentiel</title>
+    <sub-title lang="es">Episodio 3</sub-title>
+    <desc lang="es">Durante 1994 y 1995, François Mitterrand, debilitado por la enfermedad, tuvo que enfrentar un complejo período de cohabitación política Fue objeto de ataques tanto en el plano político como en el personal, lo que lo obligó a reinventarse.</desc>
+    <credits>
+      <actor>Denis Podalydès</actor>
+      <actor>Valérie Karsenti</actor>
+      <actor>Judith Chemla</actor>
+      <actor>Marie Denarnaud</actor>
+      <actor>Baptiste Carrion-Weiss</actor>
+      <actor>Pauline Briand</actor>
+      <actor>Léa Lopez</actor>
+      <actor>Suzanne Jouannet</actor>
+      <actor>Thibault Vinçon</actor>
+      <actor>Anne Loiret</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992191708.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261230155600 -0300" stop="20261230164800 -0300" channel="TV.5.uy">
+    <title lang="es">Mitterrand confidentiel</title>
+    <sub-title lang="es">Episodio 4</sub-title>
+    <desc lang="es">Durante 1994 y 1995, François Mitterrand, debilitado por la enfermedad, tuvo que enfrentar un complejo período de cohabitación política Fue objeto de ataques tanto en el plano político como en el personal, lo que lo obligó a reinventarse.</desc>
+    <credits>
+      <actor>Denis Podalydès</actor>
+      <actor>Valérie Karsenti</actor>
+      <actor>Judith Chemla</actor>
+      <actor>Marie Denarnaud</actor>
+      <actor>Baptiste Carrion-Weiss</actor>
+      <actor>Pauline Briand</actor>
+      <actor>Léa Lopez</actor>
+      <actor>Suzanne Jouannet</actor>
+      <actor>Thibault Vinçon</actor>
+      <actor>Anne Loiret</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992191708.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261230164800 -0300" stop="20261230170000 -0300" channel="TV.5.uy">
+    <title lang="es">Créatures microscopiques</title>
+    <sub-title lang="es">En la casa</sub-title>
+    <desc lang="es">La microbióloga Chloé Savard descubre las diminutas formas de vida que habitan el cuerpo humano, los alimentos, los hogares y la naturaleza mediante fascinantes observaciones microscópicas.</desc>
+    <credits>
+      <actor>Chloé Savard</actor>
+      <actor>Maxime Rivet</actor>
+      <actor>Félix Charest</actor>
+      <actor>Anne-Marie Simard</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427408.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme start="20261230170000 -0300" stop="20261230172700 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTS</title>
+    <desc lang="es">Mantente al día con esta edición informativa que contempla los principales acontecimientos de Francia y el mundo, a nivel tanto político y económico como social.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307667.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230172700 -0300" stop="20261230180000 -0300" channel="TV.5.uy">
+    <title lang="es">Slam</title>
+    <desc lang="es">Concurso en el que tres participantes intentan completar rejillas de crucigramas, pero para acceder a las definiciones, primero deben responder a preguntas cuya respuesta es siempre una letra.</desc>
+    <credits>
+      <actor>Théo Curin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entretenimientos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948043205.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230180000 -0300" stop="20261230183000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal Afrique</title>
+    <desc lang="es">Toda la actualidad africana propuesta por la redacción de TV5MONDE.</desc>
+    <date>2006</date>
+    <category lang="es">Economía</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1422640.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230183000 -0300" stop="20261230190000 -0300" channel="TV.5.uy">
+    <title lang="es">Sur les murs</title>
+    <title lang="xx">Parte 2</title>
+    <sub-title lang="es">Luxemburgo - Parte 2</sub-title>
+    <desc lang="es">Richard Orlinski viaja de París a Nueva York, de Londres a Miami para presentar una inmersión artística rica en descubrimientos.</desc>
+    <credits>
+      <actor>Richard Orlinski</actor>
+      <actor>Matthieu Valluet</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Cultural</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/16837144.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S3 E12</episode-num>
+  </programme>
+  <programme start="20261230190000 -0300" stop="20261230194700 -0300" channel="TV.5.uy">
+    <title lang="es">Dans les coulisses</title>
+    <title lang="xx">Tren de Navidad</title>
+    <sub-title lang="es">Du train de No�l</sub-title>
+    <desc lang="es">Inmersión en las bambalinas de los eventos y lugares cuya fama, a lo largo del tiempo, cruzaron las fronteras de.</desc>
+    <credits>
+      <actor>Fred Florey</actor>
+      <actor>Jullie Pellet</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998612387.jpg" />
+    <country lang="es">Suiza</country>
+    <episode-num system="onscreen">S1 E3</episode-num>
+  </programme>
+  <programme start="20261230194700 -0300" stop="20261230200000 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <sub-title lang="es">Sylvie Dubuc</sub-title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E1</episode-num>
+  </programme>
+  <programme start="20261230200000 -0300" stop="20261230203000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de France 2</title>
+    <desc lang="es">El noticiero propuesto por la redacción de France 2.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307691.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230203000 -0300" stop="20261230220100 -0300" channel="TV.5.uy">
+    <title lang="es">Des airs de fêtes 2026</title>
+    <desc lang="es">Bajo la dirección de Yannick Nézet-Séguin, este encuentro festivo, que se convirtió en imperdible, reúne a la Orchestre Métropolitain para explorar el sentido de las fiestas a través de las generaciones, combinando jazz, góspel.</desc>
+    <credits>
+      <actor>Olivier Picard</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427515.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261230220100 -0300" stop="20261230223000 -0300" channel="TV.5.uy">
+    <title lang="es">La bataille pour la forêt</title>
+    <sub-title lang="es">El bosque antiguo</sub-title>
+    <desc lang="es">¿Cómo proteger los bosques del futuro si no conocemos los bosques del pasado? Actualmente, investigadores e investigadoras intentan retroceder en el tiempo para vislumbrar mejor las reacciones de los bosques al cambio climático en curso.</desc>
+    <credits>
+      <actor>Simon C Vaillancourt</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/43380338.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E1</episode-num>
+  </programme>
+  <programme start="20261230223000 -0300" stop="20261230230200 -0300" channel="TV.5.uy">
+    <title lang="es">L'actu</title>
+    <desc lang="es">Todas las noticias y la información de la actualidad.</desc>
+    <credits>
+      <actor>Ambre Gstalder</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/29424234.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261230230200 -0300" stop="20261231010700 -0300" channel="TV.5.uy">
+    <title lang="es">La meilleure chorale de France</title>
+    <title lang="xx">Final</title>
+    <sub-title lang="es">Finale</sub-title>
+    <credits>
+      <actor>Laurent Luyat</actor>
+      <actor>Magali Ripoll</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entretenimientos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992427427.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2025 E2</episode-num>
+  </programme>
+  <programme start="20261231010700 -0300" stop="20261231023600 -0300" channel="TV.5.uy">
+    <title lang="es">Les folies gruss - 50 ans à paris</title>
+    <title lang="xx">50 ans à paris</title>
+    <desc lang="es">25 artistas, 50 caballos, la orquesta de Folies Gruss y las performances de dos jóvenes cantantes: Candice Parise y Xavier Ducrocq; este es el programa de la 50º creación de la Compañía Alexis Gruss ¡Un espectáculo que deja sin aliento!</desc>
+    <credits>
+      <actor>Julien Faustino</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Musical</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992791447.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231023600 -0300" stop="20261231030100 -0300" channel="TV.5.uy">
+    <title lang="es">6h info</title>
+    <desc lang="es">El noticiero de las 6:00 hs (hora de Paris) propuesto por la redacción de France Télévisions.</desc>
+    <credits>
+      <actor>Djamel Mazi</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/48992532.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231030100 -0300" stop="20261231040800 -0300" channel="TV.5.uy">
+    <title lang="es">C dans l'air</title>
+    <desc lang="es">Caroline Roux y Aurélie Casse descifran las noticias en directo con cuatro expertos Al final del programa, responden a las preguntas de los espectadores.</desc>
+    <credits>
+      <actor>Caroline Roux</actor>
+      <actor>Axel de Tarlé</actor>
+      <actor>Aurélie Casse</actor>
+      <actor>Nicolas Ferraro</actor>
+      <actor>Alexandre Langeard</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948608345.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231040800 -0300" stop="20261231045200 -0300" channel="TV.5.uy">
+    <title lang="es">Projet innocence</title>
+    <sub-title lang="es">Viejas amigas</sub-title>
+    <desc lang="es">Stella Launière, estudiante de Derecho, realiza prácticas en una organización que ayuda a personas que, al parecer, han sido condenadas injustamente Allí se le asigna el caso de un delincuente notorio acusado de asesinato.</desc>
+    <credits>
+      <actor>Emi Chicoine</actor>
+      <actor>Guy Nadon</actor>
+      <actor>Fayolle Jean</actor>
+      <actor>Sophie Lorain</actor>
+      <actor>Benoit Briére</actor>
+      <actor>Linda Malo</actor>
+      <actor>Geneviève Rochette</actor>
+      <actor>Isabelle Giroux</actor>
+      <actor>Audrey Roger</actor>
+      <actor>Claudia Bouvette</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Thriller</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1997563625.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E5</episode-num>
+  </programme>
+  <programme start="20261231045200 -0300" stop="20261231053600 -0300" channel="TV.5.uy">
+    <title lang="es">Projet innocence</title>
+    <title lang="xx">Después del colegio</title>
+    <sub-title lang="es">Despu�s del colegio</sub-title>
+    <desc lang="es">Stella Launière, estudiante de Derecho, realiza prácticas en una organización que ayuda a personas que, al parecer, han sido condenadas injustamente Allí se le asigna el caso de un delincuente notorio acusado de asesinato.</desc>
+    <credits>
+      <actor>Emi Chicoine</actor>
+      <actor>Guy Nadon</actor>
+      <actor>Fayolle Jean</actor>
+      <actor>Sophie Lorain</actor>
+      <actor>Benoit Briére</actor>
+      <actor>Linda Malo</actor>
+      <actor>Geneviève Rochette</actor>
+      <actor>Isabelle Giroux</actor>
+      <actor>Audrey Roger</actor>
+      <actor>Claudia Bouvette</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Thriller</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1997563625.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+  <programme start="20261231053600 -0300" stop="20261231060000 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1188</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S5</episode-num>
+  </programme>
+  <programme start="20261231060000 -0300" stop="20261231063000 -0300" channel="TV.5.uy">
+    <title lang="es">Le téléjournal de Radio-Canada</title>
+    <desc lang="es">El análisis de las noticias más importantes de la jornada conducido por un equipo de periodistas de profesionales.</desc>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/49848222.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261231063000 -0300" stop="20261231072100 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231072100 -0300" stop="20261231073800 -0300" channel="TV.5.uy">
+    <title lang="es">L'art et la matière</title>
+    <title lang="xx">Le salon de la joaillerie</title>
+    <sub-title lang="es">El sal�n de joyas</sub-title>
+    <desc lang="es">Conoce el arte de vivir a la francesa, a través de la moda, la artesanía y el diseño, entre otras cosas.</desc>
+    <credits>
+      <actor>Viviane Blassel</actor>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Cultural</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/6628887.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S9 E3</episode-num>
+  </programme>
+  <programme start="20261231073800 -0300" stop="20261231080500 -0300" channel="TV.5.uy">
+    <title lang="es">Envie dehors!</title>
+    <title lang="xx">Cirque en Sarthe sur la piste aux étoiles</title>
+    <sub-title lang="es">Cirque en Sarthe sur la piste aux �toiles</sub-title>
+    <desc lang="es">Descubrimos la región del Loire a través de sus actores y sus paisajes La oportunidad para que Julie Hattu participe en una actividad, que le expliquen un oficio, aprecie la belleza de un paisaje, saboree el terruño y aprenda.</desc>
+    <credits>
+      <actor>Julie Hattu</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Turismo</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/11681793.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S7 E3</episode-num>
+  </programme>
+  <programme start="20261231080500 -0300" stop="20261231085700 -0300" channel="TV.5.uy">
+    <title lang="es">Laissez-nous raconter</title>
+    <title lang="xx">La identidad</title>
+    <desc lang="es">Serie documental dirigida por Kim O'Bomsawin en la que los once pueblos autóctonos de Quebec y Labrador relatan, desde su propia perspectiva, la resistencia de sus lenguas, su espiritualidad y su profundo vínculo con el territorio.</desc>
+    <credits>
+      <actor>Marie-Andrée Gill</actor>
+      <actor>Kim O'Bomsawin</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998537485.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261231085700 -0300" stop="20261231092100 -0300" channel="TV.5.uy">
+    <title lang="es">Curieux bégin</title>
+    <title lang="xx">Cebollas</title>
+    <desc lang="es">El animador y actor epicúreo Christian Bégin alegra nuestras papilas gustativas y nos lleva, pasando por distintas recetas, al encuentro de los apasionados de la buena comida El menú incluye momentos de risa y buena convivencia.</desc>
+    <credits>
+      <actor>Christian Bégin</actor>
+    </credits>
+    <date>2007</date>
+    <category lang="es">Cocina</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/9142037.jpg" />
+    <country lang="es">Canadá</country>
+  </programme>
+  <programme start="20261231092100 -0300" stop="20261231093000 -0300" channel="TV.5.uy">
+    <title lang="es">Outremer l'info</title>
+    <desc lang="es">Todas las novedades ultramarinas.</desc>
+    <credits>
+      <actor>Laurence Théatin</actor>
+      <actor>Kessi Weishaupt Tahi</actor>
+      <actor>Antoine Defives</actor>
+      <actor>Thierry Belmont</actor>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/23346187.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231093000 -0300" stop="20261231100000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTBF</title>
+    <desc lang="es">Toda la actualidad internacional presentada por un grupo de profesionales de la comunicación comprometidos con información veráz y responsable.</desc>
+    <date>2013</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307689.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231100000 -0300" stop="20261231105100 -0300" channel="TV.5.uy">
+    <title lang="es">Télématin</title>
+    <desc lang="es">Un programa que combina una dosis de noticias y buen humor para informarse sobre la actualidad El público podrá disfrutar de debates sobre temas culturales y columnistas que analizan las últimas noticias.</desc>
+    <credits>
+      <actor>Mélanie Taravant</actor>
+      <actor>Samuel Ollivier</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1990007201.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231105100 -0300" stop="20261231111500 -0300" channel="TV.5.uy">
+    <title lang="es">Louis et la faune urbaine</title>
+    <sub-title lang="es">Alboroto en mi casa</sub-title>
+    <desc lang="es">Todo tipo de animalitos curiosamente residen en ciudades canadienses De manera segura y benévola, el experto en fauna Louis Larose auxilia a estos animales desorientados que no tienen nada que hacer en los patios y jardines.</desc>
+    <credits>
+      <actor>Louis Philippe Larose</actor>
+      <actor>Claude Barnes</actor>
+      <actor>Tod Bovingdon</actor>
+      <actor>Chrystelle Maechler</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/12089317.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S4 E4</episode-num>
+  </programme>
+  <programme start="20261231111500 -0300" stop="20261231114200 -0300" channel="TV.5.uy">
+    <title lang="es">Ma petite escapade</title>
+    <sub-title lang="es">Christophe y Bertrand en Dieppe</sub-title>
+    <desc lang="es">Clémence Castel lleva a un hombre o una mujer normandos a pasear y les prepara un programa deportivo y lúdico, rico en encuentros y actividades al aire libre.</desc>
+    <credits>
+      <actor>Clémence Castel</actor>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/55281508.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2024 E15</episode-num>
+  </programme>
+  <programme start="20261231114200 -0300" stop="20261231120900 -0300" channel="TV.5.uy">
+    <title lang="es">Tendance XXI</title>
+    <desc lang="es">El dinamismo de la creación francesa en los ámbitos de la moda, la artesanía, el diseño, la belleza, la cocina Este espacio resalta que, la experiencia, siempre sabe reinventarse para perdurar en el tiempo e incluso perfeccionarse.</desc>
+    <credits>
+      <actor>Viviane Blassel</actor>
+    </credits>
+    <date>2015</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/2882448.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231120900 -0300" stop="20261231123500 -0300" channel="TV.5.uy">
+    <title lang="es">La cuisine des mousquetaires</title>
+    <title lang="xx">Hummus y alcauciles</title>
+    <desc lang="es">El chef Fabrice Mignot y la humorista Caroline Estremo reviven el programa de culto de los años 90 En este espacio se comparten recetas accesibles para todos, consejos y descubrimientos de productos locales condimentado con sorpresas.</desc>
+    <credits>
+      <actor>Fabrice Mignot</actor>
+      <actor>Caroline Estremo</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Magazine</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/40798398.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231123500 -0300" stop="20261231131800 -0300" channel="TV.5.uy">
+    <title lang="es">Tout le monde veut prendre sa place</title>
+    <desc lang="es">El juego en el que todo el mundo quiere ser ganador: un cuestionario, seis candidatos y un campeón cómodamente instalado en su silla Los concursantes responden preguntas de conocimiento general mientras intentan desbancar al campeón.</desc>
+    <credits>
+      <actor>Cyril Féraud</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Juegos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1987783687.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231131800 -0300" stop="20261231133700 -0300" channel="TV.5.uy">
+    <title lang="es">Femmes de science</title>
+    <sub-title lang="es">Anne-Marie Kermarrec</sub-title>
+    <desc lang="es">Una serie de retratos íntimos de científicas contemporáneas a través de sus trayectorias, sus desafíos, sus descubrimientos y el impacto de su trabajo.</desc>
+    <credits>
+      <actor>Lucille Michon</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Especial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998011430.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S2 E6</episode-num>
+  </programme>
+  <programme start="20261231133700 -0300" stop="20261231140000 -0300" channel="TV.5.uy">
+    <title lang="es">Un si grand Soleil</title>
+    <sub-title lang="es">Episodio 1919</sub-title>
+    <desc lang="es">Las familias Bastide, Estrela, Salama, Lévy, Berville, Alami y muchas otras personalidades evolucionan en un Montpellier moderno y cotidiano Entre romance y policial, comedia y temáticas más serias, los destinos se cruzan.</desc>
+    <credits>
+      <actor>Mélanie Maudran</actor>
+      <actor>Gary Guénaire</actor>
+      <actor>Fred Bianconi</actor>
+      <actor>Manuel Blanc</actor>
+      <actor>Bertrand Farge</actor>
+      <actor>Valérie Kaprisky</actor>
+      <actor>Chrystelle Labaude</actor>
+      <actor>Gabrielle Lazure</actor>
+      <actor>Maëlle Mietton</actor>
+      <actor>Moïse Santamaria</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Drama</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/8776073.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S8</episode-num>
+  </programme>
+  <programme start="20261231140000 -0300" stop="20261231142700 -0300" channel="TV.5.uy">
+    <title lang="es">64' Actu</title>
+    <desc lang="es">Un espacio informativo que analiza los acontecimientos más relevantes de la actualidad Compartimos la mirada francófona sobre los principales temas del día: economía, debates, crónicas, redes sociales, fake news, política y deportes.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936715.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231142700 -0300" stop="20261231143000 -0300" channel="TV.5.uy">
+    <title lang="es">Hiro'a tumu - Patrimoine</title>
+    <title lang="xx">Patrimoine</title>
+    <desc lang="es">Una inmersión en el patrimonio histórico polinésico a través de lugares, objetos, monumentos y más.</desc>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998178579.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231143000 -0300" stop="20261231145400 -0300" channel="TV.5.uy">
+    <title lang="es">64' Débat</title>
+    <desc lang="es">Un espacio que analiza la actualidad Todo lo que hay que comprender: diferentes miradas de los invitados sobre un tema relevante, y mucho más lugar para el presente cultural francófono con secuencias exclusivas.</desc>
+    <credits>
+      <actor>Mohamed Kaci</actor>
+      <actor>Estelle Martin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1986936718.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231145400 -0300" stop="20261231150300 -0300" channel="TV.5.uy">
+    <title lang="es">L'invité</title>
+    <desc lang="es">Entrevista con un invitado en el corazón de la actualidad política, económica, cultural etc.</desc>
+    <credits>
+      <actor>Patrick Simonin</actor>
+    </credits>
+    <date>2000</date>
+    <category lang="es">Interés general</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1063584.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231150300 -0300" stop="20261231170300 -0300" channel="TV.5.uy">
+    <title lang="es">Boulevard du rhum</title>
+    <desc lang="es">Años 20, durante la Ley Seca Cornélius, traficante de ron, se escapa a México para eludir a los guardacostas norteamericanos Allí descubre en el cine a la estrella de la época, Linda Larue.</desc>
+    <credits>
+      <actor>Jack Betts</actor>
+      <actor>Antonio Casas</actor>
+      <actor>Lino Ventura</actor>
+      <actor>Guy Marchand</actor>
+      <actor>Marc Eyraud</actor>
+      <actor>Brigitte Bardot</actor>
+      <actor>Bill Travers</actor>
+      <actor>Clive Revill</actor>
+      <actor>Jess Hahn</actor>
+      <actor>Andréas Voutsinas</actor>
+    </credits>
+    <date>1971</date>
+    <category lang="es">Aventura</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992408394.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231170300 -0300" stop="20261231173000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de la RTS</title>
+    <desc lang="es">Mantente al día con esta edición informativa que contempla los principales acontecimientos de Francia y el mundo, a nivel tanto político y económico como social.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307667.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231173000 -0300" stop="20261231180100 -0300" channel="TV.5.uy">
+    <title lang="es">Slam</title>
+    <desc lang="es">Concurso en el que tres participantes intentan completar rejillas de crucigramas, pero para acceder a las definiciones, primero deben responder a preguntas cuya respuesta es siempre una letra.</desc>
+    <credits>
+      <actor>Théo Curin</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entretenimientos</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1948043205.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231180100 -0300" stop="20261231183000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal Afrique</title>
+    <desc lang="es">Toda la actualidad africana propuesta por la redacción de TV5MONDE.</desc>
+    <date>2006</date>
+    <category lang="es">Economía</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1422640.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231183000 -0300" stop="20261231190000 -0300" channel="TV.5.uy">
+    <title lang="es">Une brique dans le ventre</title>
+    <desc lang="es">Además de las casas, departamentos y lofts de todos los estilos y precios que Cédric Wautier visita para nosotros, el magazine del hábitat brinda asesoramiento legal, práctico, técnico, energético y estético.</desc>
+    <credits>
+      <actor>Cédric Wautier</actor>
+      <actor>Virginie Jacob</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Arquitectura</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/9458936.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231190000 -0300" stop="20261231200000 -0300" channel="TV.5.uy">
+    <title lang="es">Dans les coulisses</title>
+    <title lang="xx">Una chocolatería</title>
+    <sub-title lang="es">D'une chocolaterie</sub-title>
+    <desc lang="es">Inmersión en las bambalinas de los eventos y lugares cuya fama, a lo largo del tiempo, cruzaron las fronteras de.</desc>
+    <credits>
+      <actor>Fred Florey</actor>
+      <actor>Jullie Pellet</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1998612387.jpg" />
+    <country lang="es">Suiza</country>
+    <episode-num system="onscreen">S1 E4</episode-num>
+  </programme>
+  <programme start="20261231200000 -0300" stop="20261231203000 -0300" channel="TV.5.uy">
+    <title lang="es">Le journal de France 2</title>
+    <desc lang="es">El noticiero propuesto por la redacción de France 2.</desc>
+    <date>2014</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/1992307691.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231203000 -0300" stop="20261231220300 -0300" channel="TV.5.uy">
+    <title lang="es">L'art du crime</title>
+    <sub-title lang="es">El juramento de David</sub-title>
+    <desc lang="es">Antoine Verlay, policía terco y un poco iracundo, entra en la OCBC donde deberá formar equipo con Florence Chassagne, historiadora de arte reconocida y con una imaginación desbordante.</desc>
+    <credits>
+      <actor>Nicolas Gob</actor>
+      <actor>Eléonore Bernheim</actor>
+      <actor>Philippe Duclos</actor>
+      <actor>Benjamin Egner</actor>
+      <actor>Emmanuel Noblet</actor>
+      <actor>Stéphan Wojtowicz</actor>
+      <actor>Anto Mela</actor>
+      <actor>Charlotte Adrien</actor>
+      <actor>Gavril Dartevelle</actor>
+      <actor>Graziella Delerm</actor>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Policial</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/6775612.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S9 E2</episode-num>
+  </programme>
+  <programme start="20261231220300 -0300" stop="20261231223000 -0300" channel="TV.5.uy">
+    <title lang="es">La bataille pour la forêt</title>
+    <sub-title lang="es">El futuro del bosque</sub-title>
+    <desc lang="es">¿Cómo proteger los bosques del futuro si no conocemos los bosques del pasado? Actualmente, investigadores e investigadoras intentan retroceder en el tiempo para vislumbrar mejor las reacciones de los bosques al cambio climático en curso.</desc>
+    <credits>
+      <actor>Simon C Vaillancourt</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Documental</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/43380338.jpg" />
+    <country lang="es">Canadá</country>
+    <episode-num system="onscreen">S1 E6</episode-num>
+  </programme>
+  <programme start="20261231223000 -0300" stop="20261231230200 -0300" channel="TV.5.uy">
+    <title lang="es">L'actu</title>
+    <desc lang="es">Todas las noticias y la información de la actualidad.</desc>
+    <credits>
+      <actor>Ambre Gstalder</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Noticiero</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/29424234.jpg" />
+    <country lang="es">Francia</country>
+  </programme>
+  <programme start="20261231230200 -0300" stop="20270101030100 -0300" channel="TV.5.uy">
+    <title lang="es">Les petits meurtres d'agatha christie</title>
+    <title lang="xx">Asesinatos en el pensionado</title>
+    <sub-title lang="es">Episodio Asesinatos en el pensionado</sub-title>
+    <desc lang="es">Una adaptación televisada de los grandes clásicos de Agatha Christie.</desc>
+    <credits>
+      <actor>Blandine Bellavoir</actor>
+      <actor>Samuel Labarthe</actor>
+      <actor>Élodie Frenck</actor>
+      <actor>Dominique Thomas</actor>
+      <actor>Eric Beauchamp</actor>
+      <actor>François Godart</actor>
+      <actor>Cyril Gueï</actor>
+      <actor>Serge Dubois</actor>
+      <actor>Antoine Duléry</actor>
+      <actor>Marius Colucci</actor>
+    </credits>
+    <date>2009</date>
+    <category lang="es">Thriller</category>
+    <icon src="http://www.reportv.com.ar/buscador/img/Programas/4272806.jpg" />
+    <country lang="es">Francia</country>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261229033000 +0000" stop="20261229090000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Programación Canal 4</title>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33115247_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Show de la fe</title>
+    <desc lang="es">Declaraciones, testimonios e historias asombrosas que tienen un elemento en común: la muestra de amor y superación. Todo ello, desde una perspectiva cristiana que difunde la palabra de Jesucristo.</desc>
+    <credits>
+      <actor>R. R. Soares</actor>
+    </credits>
+    <date>1997</date>
+    <category lang="es">Religious</category>
+    <icon src="http://dtil.tmsimg.com/assets/p903998_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261229093000 +0000" stop="20261229100000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Teledía primera hora</title>
+    <desc lang="es">La mejor cobertura informativa todas las mañanas.</desc>
+    <credits>
+      <actor>Viviana Aguerre</actor>
+    </credits>
+    <date>2017</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p14150798_b_h8_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229123000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">8 AM</title>
+    <desc lang="es">La información más importante para comenzar el día.</desc>
+    <credits>
+      <actor>Pablo Fernández</actor>
+      <actor>Veronica Ressia</actor>
+      <actor>Nicolás Venier</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15390874_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229130000 +0000" stop="20261229153000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Vamo arriba</title>
+    <desc lang="es">Un programa lleno de actualidad, cocina y entretenimiento.</desc>
+    <credits>
+      <actor>Marcelo Bornio</actor>
+      <actor>Federico Paz</actor>
+      <actor>Gastón "Rusito" González</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Variety</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16311000_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229153000 +0000" stop="20261229173000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Teledía</title>
+    <desc lang="es">Las noticias nacionales e internacionales más relevantes del panorama actual. Además, lo último en deportes y predicción del clima.</desc>
+    <credits>
+      <actor>Yisela Moreira</actor>
+      <actor>Roberto Hernández</actor>
+    </credits>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p17099897_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229173000 +0000" stop="20261229191500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Algo contigo</title>
+    <desc lang="es">Se comentan los acontecimientos y chismes más importantes de la farándula local, regional e internacional.</desc>
+    <credits>
+      <actor>Luis Alberto Carballo</actor>
+      <actor>Giannina Silva</actor>
+      <actor>Anahí Lange</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9320069_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229191500 +0000" stop="20261229194500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229194500 +0000" stop="20261229203000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Sopa de letras</title>
+    <desc lang="es">Cuatro duplas compiten para tener la mayor cantidad de respuestas correctas, las cuales se esconden en un tablero.</desc>
+    <credits>
+      <actor>Gastón González</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20755100_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229203000 +0000" stop="20261229213000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Los 8 escalones</title>
+    <desc lang="es">Un programa de preguntas y respuestas que premia el saber y el conocimiento.</desc>
+    <credits>
+      <actor>Martín Fablet</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19659900_b_h10_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229213000 +0000" stop="20261230001500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Telenoche</title>
+    <desc lang="es">Toda la información nacional e internacional con informes especiales y temas que concierne a todos los uruguayos.</desc>
+    <credits>
+      <actor>Jaime Clara</actor>
+      <actor>Viviana Ruggiero</actor>
+      <actor>Emilio Izaguirre</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">News</category>
+    <category lang="es">Talk</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9319983_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230001500 +0000" stop="20261230014500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">¡Ahora caigo!: Kids</title>
+    <desc lang="es">Un duelo de preguntas y respuestas entre los concursantes más pequeños.</desc>
+    <date>2024</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p29164953_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230014500 +0000" stop="20261230021500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Es mi sueño</title>
+    <desc lang="es">En busca de la nueva estrella que brille en todo el país y que, con su talento e historia, conmueva a todos los argentinos. El objetivo es descubrir esa voz, esa presencia, ese artista capaz de trascender la pantalla y conquistar corazones.</desc>
+    <credits>
+      <actor>Guido Kaczka</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Competition Reality</category>
+    <icon src="http://dtil.tmsimg.com/assets/p32564689_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230021500 +0000" stop="20261230033000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Otro día perdido</title>
+    <desc lang="es">Un programa nocturno de entrevistas en un ambiente íntimo, con elementos dramatizados y diversos segmentos lúdicos.</desc>
+    <credits>
+      <actor>Mario Pergolini</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Talk</category>
+    <category lang="es">Interview</category>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30698868_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230033000 +0000" stop="20261230090000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Programación Canal 4</title>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33115247_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Show de la fe</title>
+    <desc lang="es">Declaraciones, testimonios e historias asombrosas que tienen un elemento en común: la muestra de amor y superación. Todo ello, desde una perspectiva cristiana que difunde la palabra de Jesucristo.</desc>
+    <credits>
+      <actor>R. R. Soares</actor>
+    </credits>
+    <date>1997</date>
+    <category lang="es">Religious</category>
+    <icon src="http://dtil.tmsimg.com/assets/p903998_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Teledía primera hora</title>
+    <desc lang="es">La mejor cobertura informativa todas las mañanas.</desc>
+    <credits>
+      <actor>Viviana Aguerre</actor>
+    </credits>
+    <date>2017</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p14150798_b_h8_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230123000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">8 AM</title>
+    <desc lang="es">La información más importante para comenzar el día.</desc>
+    <credits>
+      <actor>Pablo Fernández</actor>
+      <actor>Veronica Ressia</actor>
+      <actor>Nicolás Venier</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15390874_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230130000 +0000" stop="20261230153000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Vamo arriba</title>
+    <desc lang="es">Un programa lleno de actualidad, cocina y entretenimiento.</desc>
+    <credits>
+      <actor>Marcelo Bornio</actor>
+      <actor>Federico Paz</actor>
+      <actor>Gastón "Rusito" González</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Variety</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16311000_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230173000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Teledía</title>
+    <desc lang="es">Las noticias nacionales e internacionales más relevantes del panorama actual. Además, lo último en deportes y predicción del clima.</desc>
+    <credits>
+      <actor>Yisela Moreira</actor>
+      <actor>Roberto Hernández</actor>
+    </credits>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p17099897_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230191500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Algo contigo</title>
+    <desc lang="es">Se comentan los acontecimientos y chismes más importantes de la farándula local, regional e internacional.</desc>
+    <credits>
+      <actor>Luis Alberto Carballo</actor>
+      <actor>Giannina Silva</actor>
+      <actor>Anahí Lange</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9320069_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230191500 +0000" stop="20261230194500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230194500 +0000" stop="20261230203000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Sopa de letras</title>
+    <desc lang="es">Cuatro duplas compiten para tener la mayor cantidad de respuestas correctas, las cuales se esconden en un tablero.</desc>
+    <credits>
+      <actor>Gastón González</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20755100_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230214500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Los 8 escalones</title>
+    <desc lang="es">Un programa de preguntas y respuestas que premia el saber y el conocimiento.</desc>
+    <credits>
+      <actor>Martín Fablet</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19659900_b_h10_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230214500 +0000" stop="20261231001500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Telenoche</title>
+    <desc lang="es">Toda la información nacional e internacional con informes especiales y temas que concierne a todos los uruguayos.</desc>
+    <credits>
+      <actor>Jaime Clara</actor>
+      <actor>Viviana Ruggiero</actor>
+      <actor>Emilio Izaguirre</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">News</category>
+    <category lang="es">Talk</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9319983_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231001500 +0000" stop="20261231010000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Desafío en la ruta</title>
+    <date>2026</date>
+    <icon src="http://dtil.tmsimg.com/assets/p34792952_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231023000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Es mi sueño</title>
+    <desc lang="es">En busca de la nueva estrella que brille en todo el país y que, con su talento e historia, conmueva a todos los argentinos. El objetivo es descubrir esa voz, esa presencia, ese artista capaz de trascender la pantalla y conquistar corazones.</desc>
+    <credits>
+      <actor>Guido Kaczka</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Competition Reality</category>
+    <icon src="http://dtil.tmsimg.com/assets/p32564689_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231040000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Otro día perdido</title>
+    <desc lang="es">Un programa nocturno de entrevistas en un ambiente íntimo, con elementos dramatizados y diversos segmentos lúdicos.</desc>
+    <credits>
+      <actor>Mario Pergolini</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Talk</category>
+    <category lang="es">Interview</category>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30698868_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231090000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Programación Canal 4</title>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33115247_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Show de la fe</title>
+    <desc lang="es">Declaraciones, testimonios e historias asombrosas que tienen un elemento en común: la muestra de amor y superación. Todo ello, desde una perspectiva cristiana que difunde la palabra de Jesucristo.</desc>
+    <credits>
+      <actor>R. R. Soares</actor>
+    </credits>
+    <date>1997</date>
+    <category lang="es">Religious</category>
+    <icon src="http://dtil.tmsimg.com/assets/p903998_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Teledía primera hora</title>
+    <desc lang="es">La mejor cobertura informativa todas las mañanas.</desc>
+    <credits>
+      <actor>Viviana Aguerre</actor>
+    </credits>
+    <date>2017</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p14150798_b_h8_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231123000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">8 AM</title>
+    <desc lang="es">La información más importante para comenzar el día.</desc>
+    <credits>
+      <actor>Pablo Fernández</actor>
+      <actor>Veronica Ressia</actor>
+      <actor>Nicolás Venier</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15390874_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231153000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Vamo arriba</title>
+    <desc lang="es">Un programa lleno de actualidad, cocina y entretenimiento.</desc>
+    <credits>
+      <actor>Marcelo Bornio</actor>
+      <actor>Federico Paz</actor>
+      <actor>Gastón "Rusito" González</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Variety</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16311000_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231153000 +0000" stop="20261231173000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Teledía</title>
+    <desc lang="es">Las noticias nacionales e internacionales más relevantes del panorama actual. Además, lo último en deportes y predicción del clima.</desc>
+    <credits>
+      <actor>Yisela Moreira</actor>
+      <actor>Roberto Hernández</actor>
+    </credits>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p17099897_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231173000 +0000" stop="20261231191500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Algo contigo</title>
+    <desc lang="es">Se comentan los acontecimientos y chismes más importantes de la farándula local, regional e internacional.</desc>
+    <credits>
+      <actor>Luis Alberto Carballo</actor>
+      <actor>Giannina Silva</actor>
+      <actor>Anahí Lange</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9320069_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231191500 +0000" stop="20261231194500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231194500 +0000" stop="20261231203000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Sopa de letras</title>
+    <desc lang="es">Cuatro duplas compiten para tener la mayor cantidad de respuestas correctas, las cuales se esconden en un tablero.</desc>
+    <credits>
+      <actor>Gastón González</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20755100_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231203000 +0000" stop="20261231214500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Los 8 escalones</title>
+    <desc lang="es">Un programa de preguntas y respuestas que premia el saber y el conocimiento.</desc>
+    <credits>
+      <actor>Martín Fablet</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19659900_b_h10_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231214500 +0000" stop="20270101000000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Telenoche</title>
+    <desc lang="es">Toda la información nacional e internacional con informes especiales y temas que concierne a todos los uruguayos.</desc>
+    <credits>
+      <actor>Jaime Clara</actor>
+      <actor>Viviana Ruggiero</actor>
+      <actor>Emilio Izaguirre</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">News</category>
+    <category lang="es">Talk</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9319983_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101040000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Noche mágica: Especial de año nuevo</title>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34977407_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101090000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Programación Canal 4</title>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33115247_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Show de la fe</title>
+    <desc lang="es">Declaraciones, testimonios e historias asombrosas que tienen un elemento en común: la muestra de amor y superación. Todo ello, desde una perspectiva cristiana que difunde la palabra de Jesucristo.</desc>
+    <credits>
+      <actor>R. R. Soares</actor>
+    </credits>
+    <date>1997</date>
+    <category lang="es">Religious</category>
+    <icon src="http://dtil.tmsimg.com/assets/p903998_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Reenviado</title>
+    <desc lang="es">Un programa repleto de videos que se han vuelto verdaderamente virales.</desc>
+    <date>2019</date>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16765357_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">8 AM</title>
+    <desc lang="es">La información más importante para comenzar el día.</desc>
+    <credits>
+      <actor>Pablo Fernández</actor>
+      <actor>Veronica Ressia</actor>
+      <actor>Nicolás Venier</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15390874_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bendición Urbi et Orbi</title>
+    <desc lang="es">Desde la logia central de la Basílica de San Pedro, el papa dirige su mensaje de Navidad a los fieles, acompañado de la bendición «urbi et orbi».</desc>
+    <credits>
+      <actor>Pope Leo XIV</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Holiday</category>
+    <category lang="es">Special</category>
+    <category lang="es">Religious</category>
+    <category lang="es">Event</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34679578_st_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101153000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Vamo arriba</title>
+    <desc lang="es">Un programa lleno de actualidad, cocina y entretenimiento.</desc>
+    <credits>
+      <actor>Marcelo Bornio</actor>
+      <actor>Federico Paz</actor>
+      <actor>Gastón "Rusito" González</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Variety</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16311000_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101153000 +0000" stop="20270101173000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Teledía</title>
+    <desc lang="es">Las noticias nacionales e internacionales más relevantes del panorama actual. Además, lo último en deportes y predicción del clima.</desc>
+    <credits>
+      <actor>Yisela Moreira</actor>
+      <actor>Roberto Hernández</actor>
+    </credits>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p17099897_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101173000 +0000" stop="20270101190000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Algo contigo</title>
+    <desc lang="es">Se comentan los acontecimientos y chismes más importantes de la farándula local, regional e internacional.</desc>
+    <credits>
+      <actor>Luis Alberto Carballo</actor>
+      <actor>Giannina Silva</actor>
+      <actor>Anahí Lange</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9320069_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101194500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Bien con Lourdes</title>
+    <desc lang="es">Lourdes Ferro nos dará tips para poder llevar una vida mejor, más plena y conseguir un bienestar integral.</desc>
+    <credits>
+      <actor>Lourdes Ferro</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Exercise</category>
+    <category lang="es">Health</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15358193_b_h8_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101194500 +0000" stop="20270101203000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Sopa de letras</title>
+    <desc lang="es">Cuatro duplas compiten para tener la mayor cantidad de respuestas correctas, las cuales se esconden en un tablero.</desc>
+    <credits>
+      <actor>Gastón González</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20755100_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101203000 +0000" stop="20270101220000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Los 8 escalones</title>
+    <desc lang="es">Un programa de preguntas y respuestas que premia el saber y el conocimiento.</desc>
+    <credits>
+      <actor>Martín Fablet</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19659900_b_h10_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270102001500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Telenoche</title>
+    <desc lang="es">Toda la información nacional e internacional con informes especiales y temas que concierne a todos los uruguayos.</desc>
+    <credits>
+      <actor>Jaime Clara</actor>
+      <actor>Viviana Ruggiero</actor>
+      <actor>Emilio Izaguirre</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">News</category>
+    <category lang="es">Talk</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9319983_b_h10_af.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102001500 +0000" stop="20270102010000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">En foco</title>
+    <desc lang="es">Un programa que visita distintos lugares turísticos alrededor del mundo y brinda consejos para los viajeros.</desc>
+    <credits>
+      <actor>Sebastian Beltrame</actor>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16859589_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="Consejo Nacional de Televisión">
+      <value>F</value>
+    </rating>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102021500 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">¡Ahora caigo!: Kids</title>
+    <desc lang="es">Un duelo de preguntas y respuestas entre los concursantes más pequeños.</desc>
+    <date>2024</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p29164953_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102021500 +0000" stop="20270102040000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Otro día perdido</title>
+    <desc lang="es">Un programa nocturno de entrevistas en un ambiente íntimo, con elementos dramatizados y diversos segmentos lúdicos.</desc>
+    <credits>
+      <actor>Mario Pergolini</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Talk</category>
+    <category lang="es">Interview</category>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30698868_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102103000 +0000" channel="[MONTTV].Canal.4.uy">
+    <title lang="es">Programación Canal 4</title>
+    <date>2026</date>
+    <category lang="es">Special</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33115247_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Perspectiva Nacional</title>
+    <desc lang="es">Las noticias políticas más relevantes de la semana y los hechos que afectan a la comunidad hispana de Estados Unidos.</desc>
+    <date>2012</date>
+    <category lang="es">Politics</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9129368_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Hebraica y Macabi se enfrenta a Peñarol. Desde el estadio Romeo Schinca, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYX9.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias: 3a edición</title>
+    <desc lang="es">Una mirada a las noticias más relevantes en Uruguay y en el mundo.</desc>
+    <date>2023</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24501968_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Transporte al día</title>
+    <desc lang="es">El programa oficial de la Cámara del Transporte de Uruguay.</desc>
+    <credits>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15621254_b_h10_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Perspectiva Nacional</title>
+    <desc lang="es">Las noticias políticas más relevantes de la semana y los hechos que afectan a la comunidad hispana de Estados Unidos.</desc>
+    <date>2012</date>
+    <category lang="es">Politics</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9129368_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Unión Atlética se enfrenta a Aguada. Desde el Club Atletico Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q077C.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="en">Free time</title>
+    <desc lang="es">Un programa que busca un enfoque distinto de las entrevistas y apunta al entretenimiento, a través de consignas y juegos con animación. Además, cobertura de diferentes eventos en Uruguay.</desc>
+    <credits>
+      <actor>Miguel Arispe</actor>
+    </credits>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Interview</category>
+    <icon src="http://dtil.tmsimg.com/assets/p389429_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Mano a mano con el plan agropecuario</title>
+    <category lang="es">Agriculture</category>
+    <icon src="http://dtil.tmsimg.com/assets/p27190075_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Valor agregado</title>
+    <desc lang="es">Espacio de información agropecuaria, económica, empresarial y tecnológica pensado en atender la necesidad de información de un sector integrado al mundo de los negocios agropecuarios.</desc>
+    <credits>
+      <actor>Martín Olaverry</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Bus./financial</category>
+    <category lang="es">Agriculture</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15287553_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias mediodía</title>
+    <desc lang="es">Las noticias de Uruguay y el mundo, con un equipo periodístico de primer nivel que analiza la información. Las actividades políticas, sociales y culturales, son abordadas de forma objetiva y trasmitidas desde todos los ángulos.</desc>
+    <credits>
+      <actor>Valentina Giménez</actor>
+      <actor>Nicolás Gonzalez Blanc</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15424925_b_h10_aa.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Perspectiva Nacional</title>
+    <desc lang="es">Las noticias políticas más relevantes de la semana y los hechos que afectan a la comunidad hispana de Estados Unidos.</desc>
+    <date>2012</date>
+    <category lang="es">Politics</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9129368_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229200000 +0000" stop="20261229220000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Unión Atlética se enfrenta a Aguada. Desde el Club Atletico Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q077C.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Fechas pasadas</title>
+    <desc lang="es">Una propuesta para disfrutar de los mejores recuerdos de partidos memorables del fútbol uruguayo.</desc>
+    <credits>
+      <actor>Miguel Pastorino</actor>
+    </credits>
+    <category lang="es">Classic Sport Event</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p12640233_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261229223000 +0000" stop="20261230003000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Nacional se enfrenta a CA Atenas. Desde el Polideportivo Gran Parque Central, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q070H.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Fechas pasadas</title>
+    <desc lang="es">Una propuesta para disfrutar de los mejores recuerdos de partidos memorables del fútbol uruguayo.</desc>
+    <credits>
+      <actor>Miguel Pastorino</actor>
+    </credits>
+    <category lang="es">Classic Sport Event</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p12640233_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Malvín recibe a Goes en casa en espera de revertir el marcador 90-71 de su último encuentro. Desde el Gimnasio Juan Francisco Canil, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q077S.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias: 3a edición</title>
+    <desc lang="es">Una mirada a las noticias más relevantes en Uruguay y en el mundo.</desc>
+    <date>2023</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24501968_b_h10_aa.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Perspectiva Nacional</title>
+    <desc lang="es">Las noticias políticas más relevantes de la semana y los hechos que afectan a la comunidad hispana de Estados Unidos.</desc>
+    <date>2012</date>
+    <category lang="es">Politics</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9129368_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230070000 +0000" stop="20261230090000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Aguada se enfrenta a Malvín. Desde el Estadio Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYZZ.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias: 3a edición</title>
+    <desc lang="es">Una mirada a las noticias más relevantes en Uruguay y en el mundo.</desc>
+    <date>2023</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24501968_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">La noche del Pela</title>
+    <desc lang="es">Un programa de humor y entrevistas con el querido comediante y actor.</desc>
+    <credits>
+      <actor>Nelson Burgos</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Comedy</category>
+    <category lang="es">Interview</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20476207_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Perspectiva Nacional</title>
+    <desc lang="es">Las noticias políticas más relevantes de la semana y los hechos que afectan a la comunidad hispana de Estados Unidos.</desc>
+    <date>2012</date>
+    <category lang="es">Politics</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9129368_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261230140000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Nacional se enfrenta a Larrañaga. Desde el Estadio La Blanqueada.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYZT.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Ferias y mercados</title>
+    <desc lang="es">Un programa que tiene como tema central los negocios, el comercio, la industria y las exportaciones, así como la generación de empleo y la salud laboral.</desc>
+    <credits>
+      <actor>Marcelo Gil</actor>
+      <actor>Karen Gil</actor>
+      <actor>Carlos Lemos</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Bus./financial</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15285323_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Valor agregado</title>
+    <desc lang="es">Espacio de información agropecuaria, económica, empresarial y tecnológica pensado en atender la necesidad de información de un sector integrado al mundo de los negocios agropecuarios.</desc>
+    <credits>
+      <actor>Martín Olaverry</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Bus./financial</category>
+    <category lang="es">Agriculture</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15287553_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias mediodía</title>
+    <desc lang="es">Las noticias de Uruguay y el mundo, con un equipo periodístico de primer nivel que analiza la información. Las actividades políticas, sociales y culturales, son abordadas de forma objetiva y trasmitidas desde todos los ángulos.</desc>
+    <credits>
+      <actor>Valentina Giménez</actor>
+      <actor>Nicolás Gonzalez Blanc</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15424925_b_h10_aa.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Perspectiva Nacional</title>
+    <desc lang="es">Las noticias políticas más relevantes de la semana y los hechos que afectan a la comunidad hispana de Estados Unidos.</desc>
+    <date>2012</date>
+    <category lang="es">Politics</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9129368_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Defensor Sporting se enfrenta a Peñarol. Desde el Gimnasio Oscar Magurno, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q073B.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261231000000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Nacional se enfrenta a Larrañaga. Desde el Estadio La Blanqueada.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYZT.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Hebraica y Macabi se enfrenta a Peñarol. Desde el estadio Romeo Schinca, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYX9.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Malvín recibe a Goes en casa en espera de revertir el marcador 90-71 de su último encuentro. Desde el Gimnasio Juan Francisco Canil, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q077S.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias: 3a edición</title>
+    <desc lang="es">Una mirada a las noticias más relevantes en Uruguay y en el mundo.</desc>
+    <date>2023</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24501968_b_h10_aa.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261231050000 +0000" stop="20261231070000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Hebraica y Macabi se enfrenta a Peñarol. Desde el estadio Romeo Schinca, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYX9.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias: 3a edición</title>
+    <desc lang="es">Una mirada a las noticias más relevantes en Uruguay y en el mundo.</desc>
+    <date>2023</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p24501968_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Ferias y mercados</title>
+    <desc lang="es">Un programa que tiene como tema central los negocios, el comercio, la industria y las exportaciones, así como la generación de empleo y la salud laboral.</desc>
+    <credits>
+      <actor>Marcelo Gil</actor>
+      <actor>Karen Gil</actor>
+      <actor>Carlos Lemos</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Bus./financial</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15285323_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Perspectiva Nacional</title>
+    <desc lang="es">Las noticias políticas más relevantes de la semana y los hechos que afectan a la comunidad hispana de Estados Unidos.</desc>
+    <date>2012</date>
+    <category lang="es">Politics</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9129368_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Aguada se enfrenta a Malvín. Desde el Estadio Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYZZ.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Twister</title>
+    <desc lang="es">Un magacín orientado a difundir actividades y emprendimientos uruguayos destacados y de interés general con un formato internacional, donde se cuidan tiempos, ritmo, información y estética.</desc>
+    <credits>
+      <actor>Flavia Pintos</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Bus./financial</category>
+    <category lang="es">Newsmagazine</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15285885_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Mano a mano con el plan agropecuario</title>
+    <category lang="es">Agriculture</category>
+    <icon src="http://dtil.tmsimg.com/assets/p27190075_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">El pulso de la semana</title>
+    <sub-title lang="es">Anuario</sub-title>
+    <desc lang="es">Entrevistas íntimas a los protagonistas de la vida política de Jujuy, para analizar profundamente la actualidad y la situación provincial desde un punto de vista crítico y objetivo.</desc>
+    <credits>
+      <actor>Carlos Ferraro</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Politics</category>
+    <category lang="es">Interview</category>
+    <icon src="http://dtil.tmsimg.com/assets/p16150800_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">VTV noticias mediodía</title>
+    <desc lang="es">Las noticias de Uruguay y el mundo, con un equipo periodístico de primer nivel que analiza la información. Las actividades políticas, sociales y culturales, son abordadas de forma objetiva y trasmitidas desde todos los ángulos.</desc>
+    <credits>
+      <actor>Valentina Giménez</actor>
+      <actor>Nicolás Gonzalez Blanc</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15424925_b_h10_aa.jpg?w=960&amp;h=540" />
+    <premiere />
+  </programme>
+  <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231193000 +0000" stop="20261231213000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Hebraica y Macabi se enfrenta a Peñarol. Desde el estadio Romeo Schinca, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYX9.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231213000 +0000" stop="20261231233000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Unión Atlética se enfrenta a Aguada. Desde el Club Atletico Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q077C.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20261231233000 +0000" stop="20270101013000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Aguada se enfrenta a Malvín. Desde el Estadio Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYZZ.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Fechas pasadas</title>
+    <desc lang="es">Una propuesta para disfrutar de los mejores recuerdos de partidos memorables del fútbol uruguayo.</desc>
+    <credits>
+      <actor>Miguel Pastorino</actor>
+    </credits>
+    <category lang="es">Classic Sport Event</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p12640233_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101020000 +0000" stop="20270101040000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Nacional se enfrenta a Larrañaga. Desde el Estadio La Blanqueada.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYZT.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Twister</title>
+    <desc lang="es">Un magacín orientado a difundir actividades y emprendimientos uruguayos destacados y de interés general con un formato internacional, donde se cuidan tiempos, ritmo, información y estética.</desc>
+    <credits>
+      <actor>Flavia Pintos</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Bus./financial</category>
+    <category lang="es">Newsmagazine</category>
+    <icon src="http://dtil.tmsimg.com/assets/p15285885_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101063000 +0000" stop="20270101090000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">La noche del Pela</title>
+    <desc lang="es">Un programa de humor y entrevistas con el querido comediante y actor.</desc>
+    <credits>
+      <actor>Nelson Burgos</actor>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Comedy</category>
+    <category lang="es">Interview</category>
+    <icon src="http://dtil.tmsimg.com/assets/p20476207_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Motores al límite</title>
+    <desc lang="es">Celebridades entusiastas de los automóviles tienen la oportunidad de conducir autos nuevos y vintage en una prueba de manejo.</desc>
+    <credits>
+      <actor>T-Pain</actor>
+      <actor>Brian Vickers</actor>
+      <actor>Mischa Barton</actor>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Reality</category>
+    <category lang="es">Auto</category>
+    <icon src="http://dtil.tmsimg.com/assets/p13392059_b_h10_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="en">Free time</title>
+    <desc lang="es">Un programa que busca un enfoque distinto de las entrevistas y apunta al entretenimiento, a través de consignas y juegos con animación. Además, cobertura de diferentes eventos en Uruguay.</desc>
+    <credits>
+      <actor>Miguel Arispe</actor>
+    </credits>
+    <category lang="en">Entertainment</category>
+    <category lang="en">Interview</category>
+    <icon src="http://dtil.tmsimg.com/assets/p389429_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101140000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Defensor Sporting se enfrenta a Peñarol. Desde el Gimnasio Oscar Magurno, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q073B.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Unión Atlética se enfrenta a Aguada. Desde el Club Atletico Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q077C.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Carnavales del interior</title>
+    <desc lang="es">Un recorrido por todos los rincones del país para conocer cómo se preparan las agrupaciones, cómo son los concursos, lo mejor de los desafíos y cómo vive la gente.</desc>
+    <date>2023</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Event</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26168794_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Todo Uruguay</title>
+    <desc lang="es">Se presentan los lugares más auténticos donde se explora la cultura, las tradiciones y personajes en todo el país.</desc>
+    <credits>
+      <actor>Humberto De Vargas</actor>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Travel</category>
+    <category lang="es">Community</category>
+    <category lang="es">Documentary</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26074996_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101193000 +0000" stop="20270101210000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Sin piedad</title>
+    <desc lang="es">Una propuesta que combina investigaciones, análisis y debate, con una mirada crítica sobre la actualidad nacional, junto con la presencia de un panel.</desc>
+    <credits>
+      <actor>Eduardo Preve</actor>
+      <actor>Diego González</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Entertainment</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Newsmagazine</category>
+    <icon src="http://dtil.tmsimg.com/assets/p30328624_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Aguada se enfrenta a Malvín. Desde el Estadio Aguada, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYZZ.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 13 de la Liga Uruguaya de Básquetbol 2026-27. Malvín recibe a Goes en casa en espera de revertir el marcador 90-71 de su último encuentro. Desde el Gimnasio Juan Francisco Canil, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003Q077S.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Baloncesto Liga Uruguaya</title>
+    <desc lang="es">Jornada 11 de la Liga Uruguaya de Básquetbol 2026-27. Hebraica y Macabi se enfrenta a Peñarol. Desde el estadio Romeo Schinca, en Montevideo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003QXYX9.jpg?w=960&amp;h=540" />
+    <previously-shown />
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Motores al límite</title>
+    <desc lang="es">Celebridades entusiastas de los automóviles tienen la oportunidad de conducir autos nuevos y vintage en una prueba de manejo.</desc>
+    <credits>
+      <actor>T-Pain</actor>
+      <actor>Brian Vickers</actor>
+      <actor>Mischa Barton</actor>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Reality</category>
+    <category lang="es">Auto</category>
+    <icon src="http://dtil.tmsimg.com/assets/p13392059_b_h10_ae.jpg?w=960&amp;h=540" />
+    <previously-shown />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="[VTVMUR].VTV.PLUS.uy">
+    <title lang="es">Buscadores</title>
+    <desc lang="es">Análisis y debate de los temas de mayor relevancia en materia política y social de Uruguay. Un grupo de expertos se encarga de la búsqueda de pluralidad en las opiniones, en las que se vean reflejados todos los puntos de vista de la sociedad.</desc>
+    <credits>
+      <actor>Sergio Gorzy</actor>
+      <actor>Miguel Nogueira</actor>
+      <actor>Fernando Vilar</actor>
+    </credits>
+    <date>2018</date>
+    <category lang="es">News</category>
+    <category lang="es">Debate</category>
+    <category lang="es">Politics</category>
+    <icon src="http://dtil.tmsimg.com/assets/p783367_b_h10_ad.jpg?w=960&amp;h=540" />
+    <previously-shown />
   </programme>
   </tv>
