@@ -82,6 +82,10 @@
     <icon src="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/77/6777674_523AE0ED0219820E.png" />
     <url>http://www.movistar.co</url>
   </channel>
+  <channel id="DHE.HD.co">
+    <display-name lang="es">DHE HD</display-name>
+    <url>http://www.movistar.co</url>
+  </channel>
   <channel id="NTN24.co">
     <display-name lang="es">NTN24</display-name>
     <icon src="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/76/6766263_EF18A52021D069F6.png" />
@@ -405,6 +409,12 @@
     <display-name lang="es">Canal Azteca Uno</display-name>
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png" />
     <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno-mediano.png" />
+    <url>http://www.gatotv.com</url>
+  </channel>
+  <channel id="Canal.Clic.mx">
+    <display-name lang="es">Canal Clic</display-name>
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/clic-mediano.png" />
+    <icon src="https://imagenes.gatotv.com/logos/canales/oscuros/clic-mediano.png" />
     <url>http://www.gatotv.com</url>
   </channel>
   <channel id="Canal.Mexiquense.TV.mx">
@@ -6831,6 +6841,483 @@
     <desc lang="es">Espacio donde se transmiten producciones documentales.</desc>
     <rating system="MJColombia">
       <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229021000 +0000" channel="DHE.HD.co">
+    <title lang="es">Amigos con ventaja</title>
+    <desc lang="es">Un hombre perdidamente enamorado entra en una relación platónica con una mujer que ya está comprometida con alguien más.</desc>
+    <date>2014</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261229021000 +0000" stop="20261229035000 +0000" channel="DHE.HD.co">
+    <title lang="es">Nuestro video prohibido</title>
+    <desc lang="es">Tras diez años de matrimonio y dos hijos, Jay y Annie siguen muy enamorados, aunque la antigua pasión se ha enfriado un poco. Para recuperarla, deciden grabarse en una maratoniana sesión de sexo, pero la grabación ha acabado en las manos equivocadas.</desc>
+    <date>2014</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261229035000 +0000" stop="20261229053500 +0000" channel="DHE.HD.co">
+    <title lang="es">Zombieland: Tiro de gracia</title>
+    <desc lang="es">El grupo de supervivientes del apocalipsis zombi se enfrenta a un nuevo tipo de muertos vivientes mientras viaja desde la Casa Blanca hasta el corazón de los EE. UU.: un zombi evolucionado más inteligente, veloz y resistente.</desc>
+    <date>2019</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261229053500 +0000" stop="20261229071500 +0000" channel="DHE.HD.co">
+    <title lang="es">El francotirador: La última masacre</title>
+    <desc lang="es">La DEA envía a la agente Kate Estrada, quien ha estado siguiendo a Morales durante años, y a un francotirador de la Marina, Brandon Beckett, para contrarrestar la amenaza de El Diablo con la misión de matarlo y llevar a Morales a los EE.UU.</desc>
+    <date>2017</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261229071500 +0000" stop="20261229085500 +0000" channel="DHE.HD.co">
+    <title lang="es">Maligno</title>
+    <desc lang="es">La vida de Sarah se convierte en un infierno cuando Miles, su hijo de 8 años, extremadamente inteligente, empieza a comportarse de manera perturbadora y violenta. Después de consultar a dos expertos, Sarah sospecha que Miles está poseído.</desc>
+    <date>2019</date>
+    <country lang="es">Estados Unidos,Canadá,RAE de Hong Kong (China)</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261229085500 +0000" stop="20261229110000 +0000" channel="DHE.HD.co">
+    <title lang="es">Reporte clasificado</title>
+    <desc lang="es">El agente del FBI Daniel Jones realiza una investigación exhaustiva sobre el uso de la tortura por parte de la CIA contra presuntos terroristas.</desc>
+    <date>2019</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261229110000 +0000" stop="20261229130500 +0000" channel="DHE.HD.co">
+    <title lang="es">Cuarto de guerra</title>
+    <desc lang="es">Con buenos trabajos, una hermosa hija y una casa fantástica, los Jordan parecen tenerlo todo. Sin embargo, su matrimonio hace aguas. Esto es así hasta que la última cliente de la esposa la convence de que a través de la oración podrá salvarlo.</desc>
+    <date>2015</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE229</value>
+    </rating>
+  </programme>
+  <programme start="20261229130500 +0000" stop="20261229150000 +0000" channel="DHE.HD.co">
+    <title lang="es">Sin rastro</title>
+    <desc lang="es">Un padre y su hija de 13 años viven en los bosques de una reserva natural de Oregón sin que nadie lo sepa y sin contacto con el mundo moderno. Un pequeño error pone tras su pista a las autoridades y en riesgo su hasta entonces idílica existencia.</desc>
+    <date>2018</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261229150000 +0000" stop="20261229164000 +0000" channel="DHE.HD.co">
+    <title lang="es">La torre oscura</title>
+    <desc lang="es">Roland Deschain, el último pistolero, persigue a Walter O'Dim, quien pretende destruir la Torre Oscura, un edificio mágico cuya desaparición acarrearía la desintegración del universo. Su batalla representa la lucha definitiva del bien contra el mal.</desc>
+    <date>2017</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261229164000 +0000" stop="20261229183500 +0000" channel="DHE.HD.co">
+    <title lang="es">El círculo</title>
+    <desc lang="es">La empleada de una compañía tecnológica vive un dilema moral cuando se implica en un proyecto que vulnera los límites de la privacidad y daña la libertad de los usuarios de productos tecnológicos.</desc>
+    <date>2017</date>
+    <country lang="es">Emiratos Árabes Unidos,Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>TE</value>
+    </rating>
+  </programme>
+  <programme start="20261229183500 +0000" stop="20261229201000 +0000" channel="DHE.HD.co">
+    <title lang="es">Un caballero y su revólver</title>
+    <desc lang="es">La historia de Forrest Tucker, quien logró fugarse 18 veces de prisión, la última con 70 años, y cometió robos espectaculares. El encargado de perseguirlo fue John Hunt, un agente que quedó cautivado por la maestría de Tucker al dar sus golpes.</desc>
+    <date>2018</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261229201000 +0000" stop="20261229215500 +0000" channel="DHE.HD.co">
+    <title lang="es">Desaparecida</title>
+    <desc lang="es">Después de la muerte de su hija pequeña, una mujer empieza a perder la cordura e imaginar que la niña sigue viva.</desc>
+    <date>2019</date>
+    <country lang="es">Australia,Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261229215500 +0000" stop="20261229234000 +0000" channel="DHE.HD.co">
+    <title lang="es">Premonición</title>
+    <desc lang="es">Dos aviones casi chocan después de que un rayo paraliza al controlador aéreo Dylan Branson durante unos segundos. Suspendido de su empleo, debe descubrir por qué experimenta una repetición de sonidos y sucesos.</desc>
+    <date>2017</date>
+    <country lang="es">Estados Unidos,Australia</country>
+    <rating system="MJColombia">
+      <value>TE</value>
+    </rating>
+  </programme>
+  <programme start="20261229234000 +0000" stop="20261230011000 +0000" channel="DHE.HD.co">
+    <title lang="es">Sentimientos que curan</title>
+    <desc lang="es">En Boston, un individuo bipolar se hace cargo de la responsabilidad exclusiva de sus dos alegres hijas mientras su esposa asiste a una escuela de posgrado en Nueva York.</desc>
+    <date>2014</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261230011000 +0000" stop="20261230025000 +0000" channel="DHE.HD.co">
+    <title lang="es">Las novias de mis amigos</title>
+    <desc lang="es">Las aventuras de tres amigos viviendo ese extraño momento en el que deben decidir a dónde va la relación con las chicas con las que están saliendo. Cuando Mickey es abandonado por su mujer, él y sus amigos deciden pactar que no saldrán con chicas.</desc>
+    <date>2014</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261230025000 +0000" stop="20261230044500 +0000" channel="DHE.HD.co">
+    <title lang="es">Comando especial</title>
+    <desc lang="es">Dos policías deben enfrentar la angustia de la adolescencia una vez más cuando trabajan de forma encubierta como estudiantes de una escuela secundaria.</desc>
+    <date>2012</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261230044500 +0000" stop="20261230062000 +0000" channel="DHE.HD.co">
+    <title lang="es">Slender Man</title>
+    <desc lang="es">Cuatro adolescentes de un pequeño pueblo invocan en un ritual a una criatura alta, delgada y espeluznante llamada Slender Man. Las muchachas se dan cuenta pronto de que la broma ha dejado de tener gracia y que sus vidas corren peligro.</desc>
+    <date>2018</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261230062000 +0000" stop="20261230080000 +0000" channel="DHE.HD.co">
+    <title lang="es">La bonita</title>
+    <desc lang="es">Una mujer tímida y recluida asume en secreto la identidad de su glamorosa hermana gemela después de que ella muere en un accidente automovilístico.</desc>
+    <date>2013</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261230080000 +0000" stop="20261230092500 +0000" channel="DHE.HD.co">
+    <title lang="es">Censor</title>
+    <desc lang="es">En la Inglaterra de 1985, la censora cinematográfica Enid decide investigar la desaparición de su hermana después de ver un extraño video familiar.</desc>
+    <date>2021</date>
+    <country lang="es">Reino Unido</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261230092500 +0000" stop="20261230110000 +0000" channel="DHE.HD.co">
+    <title lang="es">Los intrusos</title>
+    <desc lang="es">Después de que su madre muere, una adolescente intenta descubrir los secretos oscuros de su nuevo hogar.</desc>
+    <date>2015</date>
+    <country lang="es">Canadá</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230123000 +0000" channel="DHE.HD.co">
+    <title lang="es">La familia Hollars</title>
+    <desc lang="es">Un hombre regresa a su pueblo natal luego de enterarse de que su madre tiene un tumor cerebral y debe ser operada.</desc>
+    <date>2016</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261230123000 +0000" stop="20261230143500 +0000" channel="DHE.HD.co">
+    <title lang="es">Red social</title>
+    <desc lang="es">Mark Zuckerberg, un estudiante de Harvard, crea la red social que terminará convirtiéndose en Facebook, pero recibe acusaciones del cofundador y de dos hermanos que sostienen que la idea fue suya.</desc>
+    <date>2010</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261230143500 +0000" stop="20261230162500 +0000" channel="DHE.HD.co">
+    <title lang="es">Life: Vida inteligente</title>
+    <desc lang="es">Seis astronautas descubren indicios de la existencia de vida inteligente en Marte. Cuando comienzan a investigar, se dan cuenta de que esa forma de vida está mucho más evolucionada y es infinitamente más aterradora de lo que habían supuesto.</desc>
+    <date>2017</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE229</value>
+    </rating>
+  </programme>
+  <programme start="20261230162500 +0000" stop="20261230181500 +0000" channel="DHE.HD.co">
+    <title lang="es">Empezar otra vez</title>
+    <desc lang="es">Una talentosa cantante y su productor musical comienzan una relación compleja que les cambiará la vida para siempre.</desc>
+    <date>2013</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE229</value>
+    </rating>
+  </programme>
+  <programme start="20261230181500 +0000" stop="20261230195500 +0000" channel="DHE.HD.co">
+    <title lang="es">La casa torcida</title>
+    <desc lang="es">Cuando la joven Sophia regresa de la guerra a su hogar descubre que su abuelo ha sido envenenado y en la familia todos desconfían de todos. Afortunadamente, su prometido, Charles, es hijo de un agente de Scotland Yard y piensa investigar qué pasó.</desc>
+    <date>2017</date>
+    <country lang="es">Reino Unido</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261230195500 +0000" stop="20261230215500 +0000" channel="DHE.HD.co">
+    <title lang="es">Tres segundos</title>
+    <desc lang="es">Pete Koslow trabaja como informante para el FBI en el seno de la mafia polaca. Sin embargo, una operación se salda con un agente muerto y los jefes de Koslow lo obligan a ingresar en prisión para dirigir el narcotráfico desde allí.</desc>
+    <date>2019</date>
+    <country lang="es">Reino Unido,Estados Unidos,Canadá</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261230215500 +0000" stop="20261231002500 +0000" channel="DHE.HD.co">
+    <title lang="es">Los siete magníficos</title>
+    <desc lang="es">En el Salvaje Oeste, un magnate que desea apropiarse de una mina de oro amenaza a los habitantes de un pueblo. Desesperados, estos recurren a un cazarrecompensas, quien recluta a siete expertos mercenarios para enfrentarse al potentado y sus hombres.</desc>
+    <date>2016</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261231002500 +0000" stop="20261231020500 +0000" channel="DHE.HD.co">
+    <title lang="es">Bill &amp; Ted salvando el universo</title>
+    <desc lang="es">El gobernante del futuro les dice a los mejores amigos Bill y Ted que deben componer una nueva canción para salvar la vida tal y como se conoce. Pero, en lugar de escribirla, deciden viajar en el tiempo para robársela a sus yos mayores.</desc>
+    <date>2020</date>
+    <country lang="es">Estados Unidos,Canadá,Italia,Bahamas</country>
+    <rating system="MJColombia">
+      <value>AGE229</value>
+    </rating>
+  </programme>
+  <programme start="20261231020500 +0000" stop="20261231034500 +0000" channel="DHE.HD.co">
+    <title lang="es">La cruda verdad</title>
+    <desc lang="es">Abby es una productora con unos ideales sobre el amor muy especiales. Todo cambia cuando aparece en su vida Mike, un intrépido periodista que intenta demostrarle que lo que busca no vale tanto, y para ello le hace pasar un test sobre las relaciones.</desc>
+    <date>2009</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261231034500 +0000" stop="20261231052500 +0000" channel="DHE.HD.co">
+    <title lang="es">Todo, todo</title>
+    <desc lang="es">Maddy, una adolescente enferma, pero imaginativa e inteligente, vive confinada en su casa porque si sale de ella podría morir. Maddy se enamora de Olly, su vecino, aunque solo pueden relacionarse a través de la ventana y mediante mensajes.</desc>
+    <date>2017</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>TE</value>
+    </rating>
+  </programme>
+  <programme start="20261231052500 +0000" stop="20261231071000 +0000" channel="DHE.HD.co">
+    <title lang="es">Placeres vespertinos</title>
+    <desc lang="es">Una mujer lleva a su marido a un club de bailarines exóticos para condimentar su matrimonio. Después de que ella recibe un baile privado de un rubio sexy, ella lo invita a trabajar como niñero en su casa.</desc>
+    <date>2013</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261231071000 +0000" stop="20261231085500 +0000" channel="DHE.HD.co">
+    <title lang="es">SIn City 2: Una dama por la cual mataría</title>
+    <desc lang="es">Varias historias se cruzan en las calles de Sin City: Dwight trata de vengarse de la misteriosa Ava Lord, la mujer fatal que lo traicionó; Nancy intenta sobreponerse a la muerte de Hartigan; y Johnny debe matar al villano más peligroso de la ciudad.</desc>
+    <date>2014</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261231085500 +0000" stop="20261231110000 +0000" channel="DHE.HD.co">
+    <title lang="es">El exorcismo de Emily Rose</title>
+    <desc lang="es">Un abogado ateo defiende a un sacerdote acusado de un homicidio por negligencia durante el exorcismo de una estudiante.</desc>
+    <date>2005</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231110000 +0000" stop="20261231123500 +0000" channel="DHE.HD.co">
+    <title lang="es">Un monstruo en París</title>
+    <desc lang="es">Raoul y Emile accidentalmente liberan a un monstruo del excéntrico invernadero de un científico e intentan atraparlo. Pronto descubren que la bestia podría no ser tan amenazante como aparenta e intentan salvarla de un corrupto jefe de policía.</desc>
+    <date>2011</date>
+    <country lang="es">Francia</country>
+    <rating system="MJColombia">
+      <value>TE</value>
+    </rating>
+  </programme>
+  <programme start="20261231123500 +0000" stop="20261231150000 +0000" channel="DHE.HD.co">
+    <title lang="es">Karate Kid</title>
+    <desc lang="es">Las habilidades de lucha de Dre Parker no son rivales para Cheng, el acosador de la escuela. Dre conoce al Sr. Han, un empleado de mantenimiento y maestro de artes marciales. El Sr. Han enseña kung-fu a Dre para que sea capaz de enfrentarse a Cheng.</desc>
+    <date>2010</date>
+    <country lang="es">Estados Unidos,China</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231150000 +0000" stop="20261231164500 +0000" channel="DHE.HD.co">
+    <title lang="es">Buscando</title>
+    <desc lang="es">Después de que su hija de 16 años desaparece, un padre desesperado accede a la computadora portátil de la adolescente en busca de pistas para encontrarla.</desc>
+    <date>2018</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20261231164500 +0000" stop="20261231182000 +0000" channel="DHE.HD.co">
+    <title lang="es">Ovni</title>
+    <desc lang="es">Un estudiante universitario y su profesor de matemáticas investigan una serie de avistamientos de ovnis.</desc>
+    <date>2018</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261231182000 +0000" stop="20261231200500 +0000" channel="DHE.HD.co">
+    <title lang="es">El tipo perfecto</title>
+    <desc lang="es">Leah lo tiene todo en la vida: un trabajo perfecto y un prometido que la ama. Pero conoce al atractivo Carter y se enamora perdidamente de él. Sin embargo, pronto descubre que Carter no es el hombre perfecto que ella creyó, al principio, que era.</desc>
+    <date>2015</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+14</value>
+    </rating>
+  </programme>
+  <programme start="20261231200500 +0000" stop="20261231215000 +0000" channel="DHE.HD.co">
+    <title lang="es">Gloria Bell</title>
+    <desc lang="es">Una divorciada pasa las noches en fiestas en Los Ángeles. Pronto, se encuentra en medio de un romance inesperado, lleno de la alegría del amor y las complicaciones de las citas.</desc>
+    <date>2018</date>
+    <country lang="es">Chile,Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20261231215000 +0000" stop="20261231234000 +0000" channel="DHE.HD.co">
+    <title lang="es">Rescate millonario</title>
+    <desc lang="es">Un grupo de adolescentes ricos y difíciles deben pelear por sus vidas cuando su escuela es secuestrada por criminales peligrosos.</desc>
+    <date>2016</date>
+    <country lang="es">Reino Unido</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20261231234000 +0000" stop="20270101013000 +0000" channel="DHE.HD.co">
+    <title lang="es">El pasajero</title>
+    <desc lang="es">Una mujer ofrece a un empresario cien mil dólares si la ayuda a encontrar a un pasajero oculto en un tren antes de la última parada, convirtiéndolo en una víctima de un chantaje perverso.</desc>
+    <date>2018</date>
+    <country lang="es">Estados Unidos,Reino Unido</country>
+    <rating system="MJColombia">
+      <value>AGE227</value>
+    </rating>
+  </programme>
+  <programme start="20270101013000 +0000" stop="20270101032000 +0000" channel="DHE.HD.co">
+    <title lang="es">Si estuvieras aquí</title>
+    <desc lang="es">Un actor se enfrenta a problemas financieros y encara la inminente muerte de su padre enfermo de cáncer.</desc>
+    <date>2014</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20270101032000 +0000" stop="20270101052000 +0000" channel="DHE.HD.co">
+    <title lang="es">Magic Mike</title>
+    <desc lang="es">Un estríper veterano apoya a un joven principiante y lo instruye en los secretos de la profesión. El dinero fácil, la atención de las mujeres y la vida nocturna seducen al muchacho y cambian su manera de ver el mundo.</desc>
+    <date>2012</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20270101052000 +0000" stop="20270101070000 +0000" channel="DHE.HD.co">
+    <title lang="es">En Islandia</title>
+    <desc lang="es">Un cirujano retirado y su reservado ex-cuñado intentan recapturar su juventud durante un viaje a través de Islandia.</desc>
+    <date>2014</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101090500 +0000" channel="DHE.HD.co">
+    <title lang="es">Reporte clasificado</title>
+    <desc lang="es">El agente del FBI Daniel Jones realiza una investigación exhaustiva sobre el uso de la tortura por parte de la CIA contra presuntos terroristas.</desc>
+    <date>2019</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20270101090500 +0000" stop="20270101110000 +0000" channel="DHE.HD.co">
+    <title lang="es">Mi policía</title>
+    <desc lang="es">Tom, un policía en la década de 1950 en Gran Bretaña, se enamora de un maestro de escuela en la costa de Brighton. Sin embargo, pronto comienza una apasionada aventura entre personas del mismo sexo con el curador de un museo.</desc>
+    <date>2022</date>
+    <country lang="es">Reino Unido,Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101123500 +0000" channel="DHE.HD.co">
+    <title lang="es">Rápido y peludo</title>
+    <desc lang="es">Ozzy es un simpático beagle cuya vida se ve alterada cuando sus dueños deciden dejarlo en lo que piensan que es un idílico balneario canino, el Blue Creek.</desc>
+    <date>2016</date>
+    <country lang="es">España,Canadá</country>
+    <rating system="MJColombia">
+      <value>TE</value>
+    </rating>
+  </programme>
+  <programme start="20270101123500 +0000" stop="20270101142500 +0000" channel="DHE.HD.co">
+    <title lang="es">El último tour</title>
+    <desc lang="es">La historia de la entrevista de cinco días entre el reportero de la revista Rolling Stone, David Lipsky, y el aclamado novelista David Foster Wallace.</desc>
+    <date>2015</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20270101142500 +0000" stop="20270101161500 +0000" channel="DHE.HD.co">
+    <title lang="es">Life: Vida inteligente</title>
+    <desc lang="es">Seis astronautas descubren indicios de la existencia de vida inteligente en Marte. Cuando comienzan a investigar, se dan cuenta de que esa forma de vida está mucho más evolucionada y es infinitamente más aterradora de lo que habían supuesto.</desc>
+    <date>2017</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE229</value>
+    </rating>
+  </programme>
+  <programme start="20270101161500 +0000" stop="20270101190000 +0000" channel="DHE.HD.co">
+    <title lang="es">2012</title>
+    <desc lang="es">Un escritor fracasado intenta llevar a su familia a un lugar seguro, mientras que el mundo se desintegra bajo el efecto de una serie de cataclismos.</desc>
+    <date>2009</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE229</value>
+    </rating>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101204500 +0000" channel="DHE.HD.co">
+    <title lang="es">Casi amigos</title>
+    <desc lang="es">Charlie, antes un prometedor chef y ahora un tipo desmotivado que vive con su madre, trabaja como asistente en un cine, pero cuando se encuentra con la chica de sus sueños y cuando su padre regresa, deberá probar que puede avanzar.</desc>
+    <date>2016</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>AGE228</value>
+    </rating>
+  </programme>
+  <programme start="20270101204500 +0000" stop="20270101223000 +0000" channel="DHE.HD.co">
+    <title lang="es">Desaparecida</title>
+    <desc lang="es">Después de la muerte de su hija pequeña, una mujer empieza a perder la cordura e imaginar que la niña sigue viva.</desc>
+    <date>2019</date>
+    <country lang="es">Australia,Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
+    </rating>
+  </programme>
+  <programme start="20270101223000 +0000" stop="20270102002000 +0000" channel="DHE.HD.co">
+    <title lang="es">Dicha</title>
+    <desc lang="es">Un hombre insatisfecho y una mujer misteriosa creen que están viviendo en una realidad simulada, pero luego deben decidir qué es real y dónde pertenecen realmente.</desc>
+    <date>2021</date>
+    <country lang="es">Estados Unidos</country>
+    <rating system="MJColombia">
+      <value>+18</value>
     </rating>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="NTN24.co">
@@ -45066,6 +45553,435 @@
   </programme>
   <programme start="20270101233000 -0600" stop="20270102003000 -0600" channel="Canal.Azteca.Uno.mx">
     <title lang="es">Los protagonistas</title>
+  </programme>
+  <programme start="20261229010000 -0600" stop="20261229020000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261229020000 -0600" stop="20261229023000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20261229023000 -0600" stop="20261229033000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Ficción</title>
+  </programme>
+  <programme start="20261229033000 -0600" stop="20261229040000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261229040000 -0600" stop="20261229043000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261229043000 -0600" stop="20261229050000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261229050000 -0600" stop="20261229053000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261229053000 -0600" stop="20261229060000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20261229060000 -0600" stop="20261229063000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261229063000 -0600" stop="20261229073000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261229073000 -0600" stop="20261229080000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20261229080000 -0600" stop="20261229083000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261229083000 -0600" stop="20261229090000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261229090000 -0600" stop="20261229093000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261229093000 -0600" stop="20261229100000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261229100000 -0600" stop="20261229110000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261229110000 -0600" stop="20261229113000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Creaciones mágicas</title>
+  </programme>
+  <programme start="20261229113000 -0600" stop="20261229120000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20261229120000 -0600" stop="20261229123000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20261229123000 -0600" stop="20261229130000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261229130000 -0600" stop="20261229133000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261229133000 -0600" stop="20261229140000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mesa y cuchara</title>
+  </programme>
+  <programme start="20261229140000 -0600" stop="20261229150000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261229150000 -0600" stop="20261229160000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261229160000 -0600" stop="20261229163000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20261229163000 -0600" stop="20261229170000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20261229170000 -0600" stop="20261229180000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261229180000 -0600" stop="20261229183000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Pase de abordar</title>
+  </programme>
+  <programme start="20261229183000 -0600" stop="20261229190000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
+  </programme>
+  <programme start="20261229190000 -0600" stop="20261229200000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261229200000 -0600" stop="20261229210000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261229210000 -0600" stop="20261229220000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261229220000 -0600" stop="20261229230000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La revolución de la libertad</title>
+  </programme>
+  <programme start="20261229230000 -0600" stop="20261229233000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20261229233000 -0600" stop="20261230000000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
+  </programme>
+  <programme start="20261230000000 -0600" stop="20261230010000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261230010000 -0600" stop="20261230020000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261230020000 -0600" stop="20261230023000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20261230023000 -0600" stop="20261230033000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261230033000 -0600" stop="20261230040000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261230040000 -0600" stop="20261230043000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261230043000 -0600" stop="20261230050000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261230050000 -0600" stop="20261230053000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261230053000 -0600" stop="20261230060000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20261230060000 -0600" stop="20261230063000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261230063000 -0600" stop="20261230073000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Deportes</title>
+  </programme>
+  <programme start="20261230073000 -0600" stop="20261230080000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20261230080000 -0600" stop="20261230083000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261230083000 -0600" stop="20261230090000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261230090000 -0600" stop="20261230093000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261230093000 -0600" stop="20261230100000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261230100000 -0600" stop="20261230110000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Deportes</title>
+  </programme>
+  <programme start="20261230110000 -0600" stop="20261230113000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Creaciones mágicas</title>
+  </programme>
+  <programme start="20261230113000 -0600" stop="20261230120000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20261230120000 -0600" stop="20261230123000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20261230123000 -0600" stop="20261230130000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261230130000 -0600" stop="20261230133000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261230133000 -0600" stop="20261230140000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mesa y cuchara</title>
+  </programme>
+  <programme start="20261230140000 -0600" stop="20261230150000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Deportes</title>
+  </programme>
+  <programme start="20261230150000 -0600" stop="20261230160000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261230160000 -0600" stop="20261230163000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20261230163000 -0600" stop="20261230170000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20261230170000 -0600" stop="20261230180000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261230180000 -0600" stop="20261230183000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Pase de abordar</title>
+  </programme>
+  <programme start="20261230183000 -0600" stop="20261230190000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
+  </programme>
+  <programme start="20261230190000 -0600" stop="20261230200000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Deportes</title>
+  </programme>
+  <programme start="20261230200000 -0600" stop="20261230210000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261230210000 -0600" stop="20261230220000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261230220000 -0600" stop="20261230230000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La revolución de la libertad</title>
+  </programme>
+  <programme start="20261230230000 -0600" stop="20261230233000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20261230233000 -0600" stop="20261231000000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
+  </programme>
+  <programme start="20261231000000 -0600" stop="20261231010000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261231010000 -0600" stop="20261231020000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261231020000 -0600" stop="20261231023000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20261231023000 -0600" stop="20261231033000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Deportes</title>
+  </programme>
+  <programme start="20261231033000 -0600" stop="20261231040000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261231040000 -0600" stop="20261231043000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261231043000 -0600" stop="20261231050000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261231050000 -0600" stop="20261231053000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261231053000 -0600" stop="20261231060000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20261231060000 -0600" stop="20261231063000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261231063000 -0600" stop="20261231073000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261231073000 -0600" stop="20261231080000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20261231080000 -0600" stop="20261231083000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261231083000 -0600" stop="20261231090000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20261231090000 -0600" stop="20261231093000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261231093000 -0600" stop="20261231100000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20261231100000 -0600" stop="20261231110000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261231110000 -0600" stop="20261231113000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Creaciones mágicas</title>
+  </programme>
+  <programme start="20261231113000 -0600" stop="20261231120000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20261231120000 -0600" stop="20261231123000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20261231123000 -0600" stop="20261231130000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261231130000 -0600" stop="20261231133000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20261231133000 -0600" stop="20261231140000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mesa y cuchara</title>
+  </programme>
+  <programme start="20261231140000 -0600" stop="20261231150000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261231150000 -0600" stop="20261231160000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261231160000 -0600" stop="20261231163000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20261231163000 -0600" stop="20261231170000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20261231170000 -0600" stop="20261231180000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261231180000 -0600" stop="20261231183000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Pase de abordar</title>
+  </programme>
+  <programme start="20261231183000 -0600" stop="20261231190000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
+  </programme>
+  <programme start="20261231190000 -0600" stop="20261231200000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20261231200000 -0600" stop="20261231210000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20261231210000 -0600" stop="20261231220000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20261231220000 -0600" stop="20261231230000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La revolución de la libertad</title>
+  </programme>
+  <programme start="20261231230000 -0600" stop="20261231233000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20261231233000 -0600" stop="20270101000000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
+  </programme>
+  <programme start="20270101000000 -0600" stop="20270101010000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20270101010000 -0600" stop="20270101020000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20270101020000 -0600" stop="20270101023000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20270101023000 -0600" stop="20270101033000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Estilo</title>
+  </programme>
+  <programme start="20270101033000 -0600" stop="20270101040000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20270101040000 -0600" stop="20270101043000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20270101043000 -0600" stop="20270101050000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20270101050000 -0600" stop="20270101053000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20270101053000 -0600" stop="20270101060000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20270101060000 -0600" stop="20270101063000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20270101063000 -0600" stop="20270101073000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Ficción</title>
+  </programme>
+  <programme start="20270101073000 -0600" stop="20270101080000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20270101080000 -0600" stop="20270101083000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20270101083000 -0600" stop="20270101090000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Yoga y tu</title>
+  </programme>
+  <programme start="20270101090000 -0600" stop="20270101093000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20270101093000 -0600" stop="20270101100000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Azteca fit</title>
+  </programme>
+  <programme start="20270101100000 -0600" stop="20270101110000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Ficción</title>
+  </programme>
+  <programme start="20270101110000 -0600" stop="20270101113000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Creaciones mágicas</title>
+  </programme>
+  <programme start="20270101113000 -0600" stop="20270101120000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Hoyo 19</title>
+  </programme>
+  <programme start="20270101120000 -0600" stop="20270101123000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Caza misterios</title>
+  </programme>
+  <programme start="20270101123000 -0600" stop="20270101130000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20270101130000 -0600" stop="20270101133000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Cocinísima</title>
+  </programme>
+  <programme start="20270101133000 -0600" stop="20270101140000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mesa y cuchara</title>
+  </programme>
+  <programme start="20270101140000 -0600" stop="20270101150000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Ficción</title>
+  </programme>
+  <programme start="20270101150000 -0600" stop="20270101160000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20270101160000 -0600" stop="20270101163000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20270101163000 -0600" stop="20270101170000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">FIA: Carolina Rocha</title>
+  </programme>
+  <programme start="20270101170000 -0600" stop="20270101180000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20270101180000 -0600" stop="20270101183000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Pase de abordar</title>
+  </programme>
+  <programme start="20270101183000 -0600" stop="20270101190000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
+  </programme>
+  <programme start="20270101190000 -0600" stop="20270101200000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La entrevista de 24: Ficción</title>
+  </programme>
+  <programme start="20270101200000 -0600" stop="20270101210000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Frente a todo</title>
+  </programme>
+  <programme start="20270101210000 -0600" stop="20270101220000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Documentales</title>
+  </programme>
+  <programme start="20270101220000 -0600" stop="20270101230000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">La revolución de la libertad</title>
+  </programme>
+  <programme start="20270101230000 -0600" stop="20270101233000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Sexo, amor y cachondeo</title>
+  </programme>
+  <programme start="20270101233000 -0600" stop="20270102000000 -0600" channel="Canal.Clic.mx">
+    <title lang="es">Mundo metro</title>
   </programme>
   <programme start="20261229000500 -0600" stop="20261229003000 -0600" channel="Canal.Mexiquense.TV.mx">
     <title lang="es">Mexiquense Noticias</title>
