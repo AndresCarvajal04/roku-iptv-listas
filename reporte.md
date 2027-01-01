@@ -2,26 +2,26 @@
 
 | Lista | Canales | Grupos |
 |---|---:|---:|
-| `roku_espanol.m3u` | 688 | 28 |
-| `super_lista.m3u` | 1615 | 28 |
-| `fast_latino.m3u` | 520 | 8 |
+| `roku_espanol.m3u` | 681 | 28 |
+| `super_lista.m3u` | 1572 | 28 |
+| `fast_latino.m3u` | 613 | 8 |
 | `nba_deportes.m3u` | 46 | 3 |
 
-**Guía:** `epg.xml` 100 canales, `epg_fast.xml` 132 canales
+**Guía:** `epg.xml` 100 canales, `epg_fast.xml` 205 canales
 
-**Chequeo de enlaces:** ok: 2436, muerto: 1176, geo: 129, sin conexion: 263
+**Chequeo de enlaces:** ok: 2474, muerto: 1120, sin conexion: 284, geo: 129
 
 ## Canales por grupo (roku_espanol.m3u)
 
 | Grupo | Canales |
 |---|---:|
-| Colombia | 90 |
+| Colombia | 89 |
 | Noticias | 85 |
 | Novelas y Series | 10 |
 | Cine | 29 |
-| Entretenimiento | 97 |
+| Entretenimiento | 92 |
 | Infantil | 23 |
-| Deportes | 34 |
+| Deportes | 33 |
 | Música | 40 |
 | Cultura y Documentales | 52 |
 | Institucionales | 17 |
